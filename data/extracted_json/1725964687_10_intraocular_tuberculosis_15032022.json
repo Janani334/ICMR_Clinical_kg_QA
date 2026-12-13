@@ -1,0 +1,171 @@
+{
+  "source_pdf": "1725964687_10_intraocular_tuberculosis_15032022.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW) for the Management of\nINTRAOCULAR TUBERCULOSIS\nICD-10-A18.3\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nMarch/ 2022\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are \nbased on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the \ntreating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.\n© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.\n1. Agrawal R, et al.; Collaborative Ocular Tuberculosis Study Consensus Group. Collaborative Ocular Tuberculosis Study Consensus Guidelines on the Management of Tubercular Uveitis-Report 1: \nGuidelines for Initiating Antitubercular Therapy in Tubercular Choroiditis. Ophthalmology. 2021 Feb;128(2):266-276. doi: 10.1016/j.ophtha.2020.01.008. Epub 2020 Jan 11. PMID: 32115264.\n2. Agrawal R, et al.; llaborative Ocular Tuberculosis Study Consensus Group. Collaborative Ocular Tuberculosis Study Consensus Guidelines on the Management of Tubercular Uveitis-Report 2: \nGuidelines for Initiating Antitubercular Therapy in Anterior Uveitis, Intermediate Uveitis, Panuveitis, and Retinal Vasculitis. Ophthalmology. 2021 Feb;128(2):277-287. doi: \n10.1016/j.ophtha.2020.06.052. Epub 2020 Jun 27. PMID: 32603726.\nWhen to suspect\nGranulomatous anterior uveitis\n Examination of the eyes\nOcular Symptoms\n• Blurred vision\n• Redness\n• Photophobia\n• Pain in the eye\n• Floaters\n• Flashes of lights\nClinical signs\n• Assess visual acuity \n• Anterior chamber cells, Keratic precipitates, Synechiae, \nIrregular pupil, RAPD\n• Complicated cataract, high or very low intraocular pressure\n• Vitritis, Pars plana exudates, Retinal vasculitis, Retinitis, \nChoroiditis, Optic nerve head swelling\nINVESTIGATIONS \nInvestigations to rule out other causes of \nclinical presentation\nRefer to Ophthalmologist for \ndetailed examination\nEye Care facility should have: \nMandatory: Slit lamp, ophthalmoscope \n(direct or indirect), intraocular \npressure assessment device \nPreferred: Fundus camera, Fundus \nﬂuorescein angiongram(FFA), Optical \nCoherence Tomography (OCT)\nImaging of eye: Ascertaining diagnosis, \nextent of disease & follow up, \nteleconsultation\nEssential:\nCXR for healed/ \nactive \npulmonary TB \nTREATMENT\nREFERRAL TO HIGHER CENTRE \nOptional: \nCT Chest (if \navailable) for \nhealed/active \npulmonary TB\nDesirable:\nMantoux Test \n(standardised \ntuberculin \nunits): l0 mm \ninduration \nconsidered positive\nRetinal \nphotographs \nusing fundus \ncamera\nOptical \ncoherence \ntomography \nscans (if \navailable)\nFluorescein \nangiograms \n(if available) \n• Not conﬁdent to treat\n• Vision threatening\n• Non-response to treatment\n• Side effects due to treatment\n• Atypical reaction\nMONITORING AND FOLLOW UP\n•  Frequency of follow up: 1-2 weeks in 1st month followed by monthly for 3 months & then 3 monthly\n•  Eye: Clinical grading of inﬂammation using fundus photographs & OCT scans (if available)\n•  Steroids: \n›  Topical: Monitor IOP, cataract and any signs of bacterial/ fungal infection\n›  Systemic steroids: Monitor body weight, blood sugar & blood pressure \nMANAGEMENT\n•  ATT : 2 months of RHEZ + 7 months of RH depending \non clinical response & side effects to treatment \n•  Add pyridoxine 10 mg/day\n•  Corticosteroids : Topical steroids eye drops for \nsevere/anterior chamber inﬂammation\n•  For treatment in children refer to paediatrician\n•  Systemic corticosteroids for severe inﬂammation in \nconsultation with Uveitis expert \nPanuveitis/Posterior uveitis\nRetinal vasculitis\nIntermeditate uveitis\nChoroiditis\nABBREVIATIONS\nATT: Antitubercular treatment \n \nIOP:  Intraocular pressure \n \n \n \nOCT: Optical coherence tomography\nE: Ethambutol \n \n \n \n \nR: Rifampicin  \n \n \n \n \n \nZ: Pyrazinamide \nH: Isoniazid  \n \n \n \n \nRAPD: Relative Afferent Pupilary Defect\nREFERENCES",
+      "extraction": {
+        "disease_name": "Intraocular Tuberculosis",
+        "specialty": "Ophthalmology",
+        "icd_codes": [
+          "ICD-10-A18.3"
+        ],
+        "symptoms": [
+          "Blurred vision",
+          "Redness",
+          "Photophobia",
+          "Pain in the eye",
+          "Floaters",
+          "Flashes of lights"
+        ],
+        "signs": [
+          "Granulomatous anterior uveitis",
+          "Anterior chamber cells",
+          "Keratic precipitates",
+          "Synechiae",
+          "Irregular pupil",
+          "RAPD",
+          "Complicated cataract",
+          "high or very low intraocular pressure",
+          "Vitritis",
+          "Pars plana exudates",
+          "Retinal vasculitis",
+          "Retinitis",
+          "Choroiditis",
+          "Optic nerve head swelling"
+        ],
+        "risk_factors": [],
+        "investigations": [
+          {
+            "name": "CXR",
+            "purpose": "for healed/ active pulmonary TB",
+            "care_level": "essential"
+          },
+          {
+            "name": "CT Chest",
+            "purpose": "for healed/active pulmonary TB",
+            "care_level": "optional"
+          },
+          {
+            "name": "Mantoux Test",
+            "purpose": "standardised tuberculin units",
+            "care_level": "desirable"
+          },
+          {
+            "name": "Retinal photographs using fundus camera",
+            "purpose": "",
+            "care_level": "desirable"
+          },
+          {
+            "name": "Optical coherence tomography scans",
+            "purpose": "",
+            "care_level": "desirable"
+          },
+          {
+            "name": "Fluorescein angiograms",
+            "purpose": "",
+            "care_level": "desirable"
+          }
+        ],
+        "drugs": [
+          {
+            "name": "RHEZ",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "2 months",
+            "indication": "ATT",
+            "population": ""
+          },
+          {
+            "name": "RH",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "7 months",
+            "indication": "ATT",
+            "population": ""
+          },
+          {
+            "name": "pyridoxine",
+            "dose": "10 mg",
+            "route": "",
+            "frequency": "day",
+            "duration": "",
+            "indication": "ATT support",
+            "population": ""
+          },
+          {
+            "name": "Topical steroids eye drops",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "severe/anterior chamber inflammation",
+            "population": "adult"
+          },
+          {
+            "name": "Systemic corticosteroids",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "severe inflammation",
+            "population": "adult"
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Refer to Ophthalmologist for detailed examination",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Investigations to rule out other causes of clinical presentation",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Administer ATT: 2 months of RHEZ + 7 months of RH depending on clinical response & side effects to treatment",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Add pyridoxine 10 mg/day",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "Topical steroids eye drops for severe/anterior chamber inflammation",
+            "care_level": ""
+          },
+          {
+            "order": 6,
+            "action": "Systemic corticosteroids for severe inflammation in consultation with Uveitis expert",
+            "care_level": ""
+          },
+          {
+            "order": 7,
+            "action": "For treatment in children refer to paediatrician",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Not confident to treat",
+          "Vision threatening",
+          "Non-response to treatment",
+          "Side effects due to treatment",
+          "Atypical reaction"
+        ],
+        "red_flags": [],
+        "complications": [],
+        "differential_diagnoses": [],
+        "procedures": [],
+        "patient_advice": []
+      }
+    }
+  ]
+}

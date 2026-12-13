@@ -1,0 +1,209 @@
+{
+  "source_pdf": "1728474671_septic.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW)\nSEPTIC (PYOGENIC) ARTHRITIS\nICD-M00\nSYMPTOMS\nFever with pain, \nswelling and \ninability to move the \njoint\nMalaise and/ or \nlistlessness, irritability, \npoor feeding, \nimmobility and joint \ndysfunction\n∙ Swelling, erythema,  \ntenderness, painful \nlimitation of joint motion, \npainful limp\n∙ Patients may or may not \nappear acutely ill or toxic \n(especially malnourished/ \nimmunocompromised \npatients)\nSIGNS\nSURGICAL TREATMENT\nASSESSMENT\nDetailed medical \nhistory to look for \nprimary focus of \ninfection \nincluding history \nof antecedent \nmild trauma\nWHEN TO SUSPECT \nSEPTIC ARTHRITIS\n• Cloudy or purulent \nsynovial ﬂuid:\n• Synovial ﬂuid white \nblood cell count \n>100,000 cells/ mL \n(neutrophils > 90%) \nand Gram’s staining \n• Synovial ﬂuid glucose \nlevel 50 mg/ dL less \nthan serum glucose \nlevels\n  CLINICAL IMPROVEMENT\n• Re-evaluate clinically and radiologically\n• Repeat arthrotomy \n• Debridement \n• Repeat culture \n• Consider microbiologist opinion\n• Think atypical infection\n NO\n  Continue \nantibiotic\n  YES\n•  Incorrect causative organism - stop antibiotics and \nre-culture\n•  Modiﬁcation of antibiotic treatment - seek microbiological \nadvice\n•  Alternative foci of infection or systemic sepsis\n•  Further imaging (eg, MRI) - osteomyelitis might need \nsurgical intervention\n  Clinical impression of septic arthritis\n  No deﬁnite alternative diagnosis\n  Deﬁnite alternative diagnosis\n• Inﬂammatory arthritis\n• Crystal arthritis\n• Haemarthrosis\n• Trauma\n• Bursitis or cellulitis\n• Transient synovitis\n  Primary Care\n  Refer immediately to \nhigher centre after:\n1.  Adequate analgesia \n2. Immobilisation of   \n    the part\nHigher Centre\n• Same as above, plus  \n• Aspirate and \ninvestigate joint ﬂuid\n• Radiograph of \naffected joint \n        Primary Care\n  Refer immediately to higher centre after:\n1. Adequate analgesia \n2. Immobilisation of the part\n3. First dose IV broad spectrum antibiotic (only if access \nto higher centre will take more than 2-3 hours)\n  Higher Centre\n• Same as above, plus \n• Joint aspiration for Gram stain + C&S\n• Radiograph and ultrasound of affected joint \n• IV antibiotic to be continued, change according to \nC&S report\n• Surgical treatment as mentioned below\n• If requiring repeated surgery or atypical organism \nobtain specialist’s consultation\n• IV antibiotic to be continued for two weeks, \nfollowed by oral antibiotics for four weeks\n• Conversion to oral antibiotics based on\n1. Clinical improvement\n2. Fall in inﬂammatory markers (CRP, ESR levels to\n    be monitored every 2 days during hospital stay)\n3. And resolution of systemic symptoms\n• Consult with microbiologist whenever available\n• Manage complications like DVT, osteomyelitis, \npathological fracture\n  Septic arthritis\n  Treatment as per septic \narthritis protocol\nNOT SEPTIC\n  Treat as appropriate\n If surgery is \ncontraindicated: Serial \naspiration and lavage \npreferably under \nultrasound guidance \n  Surgical decompression: \nArthrotomy + thorough saline \nlavage +/- suction drainage\n1. Mathews CJ, Coakley G. Septic arthritis: current diagnostic and therapeutic algorithm. Curr Opin Rheumatol. 2008 Jul;20(4):457-62\n2. Mathews CJ, Kingsley G, Field M, Jones A, Weston VC, Phillips M, Walker D, Coakley G. Management of septic arthritis: a systematic review. Ann Rheum Dis. 2007 Apr;66(4):440-5\n3. Hassan AS, Rao A, Manadan AM, Block JA. Peripheral Bacterial Septic Arthritis: Review of Diagnosis and Management. J Clin Rheumatol. 2017 Dec;23(8):435-442\n4. Mathews CJ, Weston VC, Jones A, Field M, Coakley G. Bacterial septic arthritis in adults. Lancet. 2010 Mar 6;375(9717):846-55\nREFERENCES\nINADEQUATE RESPONSE TO TREATMENT\nOR\nNO RESOLUTION OF SYMPTOMS\nEssential\n∙ Hemogram with ESR\n∙ C-reactive protein (CRP)\n∙ Blood culture\n∙ Joint ﬂuid aspirate for examination \n(Gram stain, aerobic and anaerobic \nculture and sensitivity (C&S) testing)\n  Desirable\n∙ Plain radiographs of affected joint\n∙ Ultrasound of affected joint \n∙ Doppler to rule out DVT\n∙ Renal and liver function \n∙ ELISA serology for HIV, HBsAg, HCV \n∙ Blood sugar (FBS, PPBS/RBS)\n∙ Synovial ﬂuid for fungal and \nmycobacterial staining with C&S for \nsuspected cases \n∙ Synovial ﬂuid for polarising microscopy\n∙ Synovial ﬂuid examination for synovial \nsugar and protein levels\nINVESTIGATION\n  Optional\n∙ Serum Procalcitonin\n∙ CE-MRI (contrast-enhanced magnetic \nresonance imaging)\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.\n©Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nJuly/ 2020\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nMANAGEMENT\nKEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES",
+      "extraction": {
+        "disease_name": "Septic (Pyogenic) Arthritis",
+        "specialty": "Orthopaedics",
+        "icd_codes": [
+          "ICD-M00"
+        ],
+        "symptoms": [
+          "Fever with pain, swelling and inability to move the joint",
+          "Malaise",
+          "listlessness",
+          "irritability",
+          "poor feeding",
+          "immobility",
+          "joint dysfunction"
+        ],
+        "signs": [
+          "Swelling",
+          "erythema",
+          "tenderness",
+          "painful limitation of joint motion",
+          "painful limp"
+        ],
+        "risk_factors": [
+          "malnourished",
+          "immunocompromised patients"
+        ],
+        "investigations": [
+          {
+            "name": "Hemogram with ESR",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "C-reactive protein (CRP)",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Blood culture",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Joint fluid aspirate for examination (Gram stain, aerobic and anaerobic culture and sensitivity (C&S) testing)",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Plain radiographs of affected joint",
+            "purpose": "Desirable investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Ultrasound of affected joint",
+            "purpose": "Desirable investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Doppler to rule out DVT",
+            "purpose": "Desirable investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Renal and liver function",
+            "purpose": "Desirable investigation",
+            "care_level": ""
+          },
+          {
+            "name": "ELISA serology for HIV, HBsAg, HCV",
+            "purpose": "Desirable investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Blood sugar (FBS, PPBS/RBS)",
+            "purpose": "Desirable investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Synovial fluid for fungal and mycobacterial staining with C&S for suspected cases",
+            "purpose": "Desirable investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Synovial fluid for polarising microscopy",
+            "purpose": "Desirable investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Synovial fluid examination for synovial sugar and protein levels",
+            "purpose": "Desirable investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Serum Procalcitonin",
+            "purpose": "Optional investigation",
+            "care_level": ""
+          },
+          {
+            "name": "CE-MRI (contrast-enhanced magnetic resonance imaging)",
+            "purpose": "Optional investigation",
+            "care_level": ""
+          }
+        ],
+        "drugs": [
+          {
+            "name": "First dose IV broad spectrum antibiotic",
+            "dose": "",
+            "route": "IV",
+            "frequency": "",
+            "duration": "",
+            "indication": "Only if access to higher centre will take more than 2-3 hours",
+            "population": ""
+          },
+          {
+            "name": "IV antibiotic",
+            "dose": "",
+            "route": "IV",
+            "frequency": "",
+            "duration": "two weeks",
+            "indication": "",
+            "population": ""
+          },
+          {
+            "name": "oral antibiotics",
+            "dose": "",
+            "route": "oral",
+            "frequency": "",
+            "duration": "four weeks",
+            "indication": "",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Adequate analgesia",
+            "care_level": "Primary Care"
+          },
+          {
+            "order": 2,
+            "action": "Immobilisation of the part",
+            "care_level": "Primary Care"
+          },
+          {
+            "order": 3,
+            "action": "First dose IV broad spectrum antibiotic (only if access to higher centre will take more than 2-3 hours)",
+            "care_level": "Primary Care"
+          },
+          {
+            "order": 4,
+            "action": "Joint aspiration for Gram stain + C&S",
+            "care_level": "Higher Centre"
+          },
+          {
+            "order": 5,
+            "action": "Radiograph and ultrasound of affected joint",
+            "care_level": "Higher Centre"
+          },
+          {
+            "order": 6,
+            "action": "IV antibiotic to be continued, change according to C&S report",
+            "care_level": "Higher Centre"
+          },
+          {
+            "order": 7,
+            "action": "Surgical treatment as mentioned below",
+            "care_level": "Higher Centre"
+          }
+        ],
+        "referral_criteria": [
+          "Refer immediately to higher centre after adequate analgesia and immobilisation of the part"
+        ],
+        "red_flags": [
+          "Patients may or may not appear acutely ill or toxic"
+        ],
+        "complications": [
+          "DVT",
+          "osteomyelitis",
+          "pathological fracture"
+        ],
+        "differential_diagnoses": [
+          "Inflammatory arthritis",
+          "Crystal arthritis",
+          "Haemarthrosis",
+          "Trauma",
+          "Bursitis or cellulitis",
+          "Transient synovitis"
+        ],
+        "procedures": [
+          "Surgical decompression: Arthrotomy + thorough saline lavage +/- suction drainage",
+          "Serial aspiration and lavage preferably under ultrasound guidance",
+          "Repeat arthrotomy",
+          "Debridement"
+        ],
+        "patient_advice": [
+          "Immobilisation of the part"
+        ]
+      }
+    }
+  ]
+}

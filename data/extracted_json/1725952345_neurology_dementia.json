@@ -1,0 +1,302 @@
+{
+  "source_pdf": "1725952345_neurology_dementia.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nCognitive decline in \nmore than one \ndomain\nNo\nNo dementia\nSuspected dementia\nDelirium or Depression?\nFunctional decline\nYes\nNo\nYes\nTreat\nYes\nNo\n  Follow up and Re-evaluation\nYes\nDementia\n  Typical clinical proﬁle (age, progression, no focal signs)\nYes\nProbable AD\nASHA\nPHC\nCHC\nDH\n  VD/ mixed dementia\n  Lab investigation \nTSH, vit. B12\nNo\nOther causes\n  Medical college \n  Tertiary level centre\nStandard Treatment Workﬂow (STW) for the Management of\nDEMENTIA\nICD 10 - F02,F03,G30\nCLINICAL  \nFEATURES OF \nDEMENTIA\nImpaired memory\nApathy\nAgression\nDepression\nMood ﬂuctuations\nPersonality change\nSleep disturbances\nHallucinations\nIncontinence\nFOLLOW UP OF DIAGNOSED & TREATED PATIENTS INTERVENTION MATRIX FOR DEMENTIA ACROSS PLATFORMS OF CARE \nPRIMARY HEALTH CENTRE (MEDICAL OFFICER)\nDISTRICT HOSPITAL (SPECIALIST- PHYSICIAN/\n GERIATRIC SPECIALIST/ NEUROLOGIST/ \nPSYCHIATRIST) \nEVALUATION OF DEMENTIA\nMEDICATIONS RECOMMENDED FOR USE FOR ALZHIEMERS DEMENTIA\n      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES\nFOR COGNITION\n• Donepezil: 5 mg once after breakfast x 1 month, then 10 mg after breakfast to continue \n  If any side effect/ not tolerating: Rivastigmine to be used start dose 1.5 mg BD / 1 month then 3 \nmg BD x 1 month, then 4.5 mg BD x 1 month, then 6 mg twice after meals only x 1 month.\n• Memantine: in moderate to severe dementia 5 mg BD x 1 month, then 10 mg BD to continue.\n• Galantamine: 8 mg BD if not tolerating 1\nFOR DEPRESSION\n• Escitalopram 10 mg \nFOR AGITATION\n• Identiﬁcation of \ntriggers\n• Non \npharmacological \ninterventions\n  History and \nexamination\n  Lab investigation \nTSH,Vit B12, vit D\n  LFT/RFT/FBS\nNeuropsychiatry \ntesting\n  Optional tests \nbased on clinical \nfeatures\nCT scan/MRI\nAnxiety\n• Not responding to \nadequate dose and \nduration of \nprescribed \n  medications\n• Presence of red ﬂags\n• Diagnose dementia after detailed history\n• Screeing for:\n  - Treatable causes of dementia - thyroid disorders, B-12\n     deﬁciency, subdural hemorrhage.\n  - Depression.\n  - Vascular risk factors\n• Lab investigations- CBC, biochemistry, liver function tests, \nhemogram, lipd proﬁle, TFT, VDRL, vit B12 level, vit D level\n• Referrals for MRI/CT\n• Initiation of treatment/drugs; treatment for co-morbid \nconditions (including depression, vision, hearing deﬁcits \nand gait problems), thyroid, arthritis.\n• Initiate therapy for vascular risk factors\n• Encourage healthy lifestyle\n• Assess for palliative care\n• Learn and share facts about dementia to provide \nimmediate need to the person with severe dementia\n• Follow up and monitor for side effects of drugs/ red ﬂags in \npatient/ signs of danger \n• Follow-up of difﬁcult patients under the guidance of \nhigher centre.\n• Careful evaluation of all the referral patients of dementia\n• Screening for treatable causes for dementia including \nnormal pressure hydrocephalus, B12 deﬁciency, \nhypothyroidism, chronic meningitis\n• Neuroimaging CT/MRI- to rule out subdural hematoma/ \ntumors/ NPH(surgically remediable causes of rapid \ncognitive decline)\n• Lab investigations- CBC, liver function tests, biochemistry, \nhemogram, lipd proﬁle, vit D levels, TFT, VDRL, retrovirus \nafter counselling (whenever feasible and high index of \nsuspicion)\n• All the points mentioned in PHC to be followed if patient \npresents to a DH\n• Upward referral linkages with tertiary care and \ndownward referral with PHC.\n• Encouraging patient and caregiver participation in an \nongoing support program for them.\n• Avoid antipsychotics until necessary\n• Interaction with, training of MOs at PHC/UPHC and \nongoing clinical support and supervision\nREASONS FOR \nREFERRAL\n  RED FLAGS\n• Fever\n• Rapid progression\n• Seizures\n• Recent head \ninjury\n• Alcoholism and \nfalls\nIMPORTANT POINTS TO CONSIDER\n• Dementia is a complex and variable condition\n• No single test will deﬁnitively diagnose dementia\n• The clinical features if present, should be a change from baseline normal functioning in a middle aged to old person\n• Assessment should aim at gathering information about changed behaviours, functional capacity, psychosocial support and medical \ncomorbidities \n• History should be taken from a close caregiver, staying with the patient for a longer duration than the appearance of symptoms\nForgetting learned \nactivities\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nOctober/ 2019\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are \nbased on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the \ntreating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.\n© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nstw.icmr.org.in",
+      "extraction": {
+        "disease_name": "Dementia",
+        "specialty": "Neurology",
+        "icd_codes": [
+          "F02",
+          "F03",
+          "G30"
+        ],
+        "symptoms": [
+          "Impaired memory",
+          "Apathy",
+          "Agression",
+          "Depression",
+          "Mood fluctuations",
+          "Personality change",
+          "Sleep disturbances",
+          "Hallucinations",
+          "Incontinence",
+          "Anxiety",
+          "Forgetting learned activities"
+        ],
+        "signs": [],
+        "risk_factors": [
+          "Vascular risk factors"
+        ],
+        "investigations": [
+          {
+            "name": "TSH",
+            "purpose": "Lab investigation",
+            "care_level": ""
+          },
+          {
+            "name": "vit. B12",
+            "purpose": "Lab investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Vit B12",
+            "purpose": "Lab investigation",
+            "care_level": ""
+          },
+          {
+            "name": "vit D",
+            "purpose": "Lab investigation",
+            "care_level": ""
+          },
+          {
+            "name": "LFT",
+            "purpose": "Lab investigation",
+            "care_level": ""
+          },
+          {
+            "name": "RFT",
+            "purpose": "Lab investigation",
+            "care_level": ""
+          },
+          {
+            "name": "FBS",
+            "purpose": "Lab investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Neuropsychiatry testing",
+            "purpose": "Evaluation",
+            "care_level": ""
+          },
+          {
+            "name": "CT scan",
+            "purpose": "Optional tests based on clinical features",
+            "care_level": ""
+          },
+          {
+            "name": "MRI",
+            "purpose": "Optional tests based on clinical features",
+            "care_level": ""
+          },
+          {
+            "name": "CBC",
+            "purpose": "Lab investigations",
+            "care_level": ""
+          },
+          {
+            "name": "biochemistry",
+            "purpose": "Lab investigations",
+            "care_level": ""
+          },
+          {
+            "name": "liver function tests",
+            "purpose": "Lab investigations",
+            "care_level": ""
+          },
+          {
+            "name": "hemogram",
+            "purpose": "Lab investigations",
+            "care_level": ""
+          },
+          {
+            "name": "lipd profile",
+            "purpose": "Lab investigations",
+            "care_level": ""
+          },
+          {
+            "name": "TFT",
+            "purpose": "Lab investigations",
+            "care_level": ""
+          },
+          {
+            "name": "VDRL",
+            "purpose": "Lab investigations",
+            "care_level": ""
+          },
+          {
+            "name": "vit B12 level",
+            "purpose": "Lab investigations",
+            "care_level": ""
+          },
+          {
+            "name": "vit D level",
+            "purpose": "Lab investigations",
+            "care_level": ""
+          },
+          {
+            "name": "retrovirus",
+            "purpose": "Lab investigations",
+            "care_level": ""
+          }
+        ],
+        "drugs": [
+          {
+            "name": "Donepezil",
+            "dose": "5 mg",
+            "route": "oral",
+            "frequency": "once after breakfast",
+            "duration": "1 month",
+            "indication": "FOR COGNITION",
+            "population": ""
+          },
+          {
+            "name": "Donepezil",
+            "dose": "10 mg",
+            "route": "oral",
+            "frequency": "after breakfast to continue",
+            "duration": "",
+            "indication": "FOR COGNITION",
+            "population": ""
+          },
+          {
+            "name": "Rivastigmine",
+            "dose": "1.5 mg",
+            "route": "oral",
+            "frequency": "BD",
+            "duration": "1 month",
+            "indication": "FOR COGNITION",
+            "population": ""
+          },
+          {
+            "name": "Rivastigmine",
+            "dose": "3 mg",
+            "route": "oral",
+            "frequency": "BD",
+            "duration": "1 month",
+            "indication": "FOR COGNITION",
+            "population": ""
+          },
+          {
+            "name": "Rivastigmine",
+            "dose": "4.5 mg",
+            "route": "oral",
+            "frequency": "BD",
+            "duration": "1 month",
+            "indication": "FOR COGNITION",
+            "population": ""
+          },
+          {
+            "name": "Rivastigmine",
+            "dose": "6 mg",
+            "route": "oral",
+            "frequency": "twice after meals only",
+            "duration": "1 month",
+            "indication": "FOR COGNITION",
+            "population": ""
+          },
+          {
+            "name": "Memantine",
+            "dose": "5 mg",
+            "route": "oral",
+            "frequency": "BD",
+            "duration": "1 month",
+            "indication": "FOR COGNITION",
+            "population": ""
+          },
+          {
+            "name": "Memantine",
+            "dose": "10 mg",
+            "route": "oral",
+            "frequency": "BD to continue",
+            "duration": "",
+            "indication": "FOR COGNITION",
+            "population": ""
+          },
+          {
+            "name": "Galantamine",
+            "dose": "8 mg",
+            "route": "oral",
+            "frequency": "BD",
+            "duration": "",
+            "indication": "FOR COGNITION",
+            "population": ""
+          },
+          {
+            "name": "Escitalopram",
+            "dose": "10 mg",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "FOR DEPRESSION",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Diagnose dementia after detailed history",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Screeing for treatable causes of dementia, depression, and vascular risk factors",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Lab investigations",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Referrals for MRI/CT",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "Initiation of treatment/drugs; treatment for co-morbid conditions",
+            "care_level": ""
+          },
+          {
+            "order": 6,
+            "action": "Initiate therapy for vascular risk factors",
+            "care_level": ""
+          },
+          {
+            "order": 7,
+            "action": "Encourage healthy lifestyle",
+            "care_level": ""
+          },
+          {
+            "order": 8,
+            "action": "Assess for palliative care",
+            "care_level": ""
+          },
+          {
+            "order": 9,
+            "action": "Follow up and monitor for side effects of drugs/ red flags in patient/ signs of danger",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Not responding to adequate dose and duration of prescribed medications",
+          "Presence of red flags"
+        ],
+        "red_flags": [
+          "Fever",
+          "Rapid progression",
+          "Seizures",
+          "Recent head injury",
+          "Alcoholism and falls"
+        ],
+        "complications": [],
+        "differential_diagnoses": [
+          "Delirium",
+          "Depression"
+        ],
+        "procedures": [
+          "Neuroimaging CT/MRI"
+        ],
+        "patient_advice": [
+          "Encourage healthy lifestyle",
+          "Learn and share facts about dementia to provide immediate need to the person with severe dementia",
+          "Encouraging patient and caregiver participation in an ongoing support program for them"
+        ]
+      }
+    }
+  ]
+}

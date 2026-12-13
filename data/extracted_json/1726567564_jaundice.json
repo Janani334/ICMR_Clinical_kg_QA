@@ -1,0 +1,234 @@
+{
+  "source_pdf": "1726567564_jaundice.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nAnorexia/ nausea/ \nvomiting\nViral Prodrome\nPain \nPruritus\nClay coloured stool\nStandard Treatment Workﬂow (STW)\nJAUNDICE\nICD-10-R17\nItching, clay \ncoloured stools\nFever\nViral prodrome\nLoss of \nappetite/ nausea/\nvomiting\nHigh coloured \nurine\nPain\nabdomen\n• Hemolytic anaemia\n• Congenital \nhyperbilirubinemia\n• Hemolytic disease: \n  Start tablet Folic acid 5 mg \nonce a day and refer to a \nhematologist\n• Congenital \n  hyperbilirubinemia: \n  Reassurance & refer to \nhigher center for \nconﬁrmation \n• Normal diet\n• Start IV antibiotics if patient \nhas fever and/or elevated \nTLC for suspected cholangi-\ntis\n• Start IV ﬂuids if patient \ndehydrated\n• Refer to higher centre with \nfacility for CT scan/MRCP for \nfurther work up\n• Rx: ERCP/PTBD/Surgery \n• Normal diet\n• Maintain hydration \n• Symptomatic Rx eg. \nantiemetics\n• Normal diet\n• Treat speciﬁc infectious \n  illness\n• Thiamine for alcoholic \nhepatitis\n• AVOID ALCOHOL AND \nALL NON\n  PRESCRIPTION DRUGS\nBenign:\n• Common bile duct stone\n• Biliary stricture\nMalignant:\n• Carcinoma gall bladder\n• Carcinoma pancreas\n• Peri-ampullary \ncarcinoma\n• Cholangiocarcinoma\nJAUNDICE (ISOLATED \nRAISED BILIRUBIN)\n  OBSTRUCTIVE \nJAUNDICE\nPARENCHYMAL LIVER \nDISEASE\n• Viral hepatitis\n• Alcoholic hepatitis\n• Drug induced hepatitis \n(eg: ATT)\n• Autoimmune hepatitis\nSYSTEMIC INFECTIONS \n(USUALLY WITH FEVER)\n• Complicated malaria\n• Enteric fever\n• Dengue fever\n• Scrub typhus\n• Leptospirosis  \n• Isolated rise in bilirubin \n(indirect bilirubin > direct \nbilirubin)\n• Normal values of SGOT, \nSGPT, SAP, GGT\n• Normal ultrasonography \nof liver & biliary system\n• Signiﬁcantly elevated \nSAP (>4-5 X Upper limit \nof normal)\n• Normal/ mildly elevated  \nSGOT & SGPT\n• Imageing show biliary \nobstruction\n• Elevated SGOT & SGPT \n  (usually >5 x Upper limit \nof normal; < 500 in  \nalcoholic hepatitis)\n• Viral markers/history of \nalcohol/hepatotoxic \ndrugs\n  In appropriate clinical \nsetting:\n• Peripheral  smear for \nmalarial parasite or blood \nculture or widal test/ \nappropriate serology\n• Treat speciﬁc systemic \ninfection\n• Normal diet\nINR >1.5 or rising INR- may \nbe an early indicator of liver \nfailure\nAltered sensorium\nBleeding\nRecurrent vomiting with \ndehydration\nHypotension (systolic BP \n<90 mmHg)\nREFERRAL TRIGGERS\nMANAGEMENT\nSUPPORTIVE LAB EVIDENCE\nATT: Anti tubercular drugs\nBilirubin: Direct=conjugated, \n                   indirect=unconjugated\nERCP: Endoscopic retrograde  \n             cholangiopancreatography \nLFT:  Liver function test\nGGT: gamma-glutamyl transferase\nMRCP: Magnetic resonance cholangiopancreatography\nPTBD: Percutaneous transhepatic biliary drainage \nSAP: Serum Alkaline Phosphatase\nSGOT: Serum Glutamic-Oxaloacetic \n             Transaminase\nSGPT: Serum Glutamic Pyruvic Transaminase\nTLC: Total Leucocyte Count \nUSG: NO BILIARY \nDILATATION\nPARENCHYMAL \nLIVER DISEASE\n(HEPATITIS)\nBILIARY \nOBSTRUCTION\nUSG: BILIARY \nDILATATION\nESSENTIAL TESTS\nSIGNS & SYMPTOMS\nDIFFERENTIAL DIAGNOSIS: COMMON CAUSES\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.\n©Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nSERUM BILIRUBIN > 1.5 mg/DL\nJuly/ 2020\nV\nI\nV\nI\nLFT/SGOT/SGPT      \nSAP  \nV\nI\nV\nI\nV\nI\nLFT/SGOT/SGPT      \nSAP  \nABBREVIATIONS\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nV\nI\nV\nI",
+      "extraction": {
+        "disease_name": "Jaundice",
+        "specialty": "Gastroenterology / Hepatology",
+        "icd_codes": [
+          "ICD-10-R17"
+        ],
+        "symptoms": [
+          "Anorexia",
+          "nausea",
+          "vomiting",
+          "Viral Prodrome",
+          "Pain",
+          "Pruritus",
+          "Clay coloured stool",
+          "Itching",
+          "clay coloured stools",
+          "Fever",
+          "Loss of appetite",
+          "High coloured urine",
+          "Pain abdomen"
+        ],
+        "signs": [
+          "Isolated rise in bilirubin (indirect bilirubin > direct bilirubin)",
+          "Significantly elevated SAP (>4-5 X Upper limit of normal)",
+          "Normal/ mildly elevated SGOT & SGPT",
+          "Elevated SGOT & SGPT (usually >5 x Upper limit of normal; < 500 in alcoholic hepatitis)",
+          "Altered sensorium",
+          "Bleeding",
+          "Recurrent vomiting with dehydration",
+          "Hypotension (systolic BP <90 mmHg)"
+        ],
+        "risk_factors": [
+          "History of alcohol",
+          "Hepatotoxic drugs"
+        ],
+        "investigations": [
+          {
+            "name": "Normal ultrasonography of liver & biliary system",
+            "purpose": "Assess liver and biliary system",
+            "care_level": ""
+          },
+          {
+            "name": "Imaging show biliary obstruction",
+            "purpose": "Show biliary obstruction",
+            "care_level": ""
+          },
+          {
+            "name": "Viral markers",
+            "purpose": "Assess viral hepatitis",
+            "care_level": ""
+          },
+          {
+            "name": "Peripheral smear for malarial parasite",
+            "purpose": "In appropriate clinical setting for systemic infections",
+            "care_level": ""
+          },
+          {
+            "name": "Blood culture",
+            "purpose": "In appropriate clinical setting for systemic infections",
+            "care_level": ""
+          },
+          {
+            "name": "Widal test",
+            "purpose": "In appropriate clinical setting for systemic infections",
+            "care_level": ""
+          },
+          {
+            "name": "Appropriate serology",
+            "purpose": "In appropriate clinical setting for systemic infections",
+            "care_level": ""
+          }
+        ],
+        "drugs": [
+          {
+            "name": "Folic acid",
+            "dose": "5 mg",
+            "route": "tablet",
+            "frequency": "once a day",
+            "duration": "",
+            "indication": "Hemolytic disease",
+            "population": ""
+          },
+          {
+            "name": "IV antibiotics",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "if patient has fever and/or elevated TLC for suspected cholangitis",
+            "population": ""
+          },
+          {
+            "name": "IV fluids",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "if patient dehydrated",
+            "population": ""
+          },
+          {
+            "name": "Thiamine",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "for alcoholic hepatitis",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Start tablet Folic acid 5 mg once a day and refer to a hematologist",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Reassurance & refer to higher center for confirmation",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Normal diet",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Start IV antibiotics if patient has fever and/or elevated TLC for suspected cholangitis",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "Start IV fluids if patient dehydrated",
+            "care_level": ""
+          },
+          {
+            "order": 6,
+            "action": "Refer to higher centre with facility for CT scan/MRCP for further work up",
+            "care_level": ""
+          },
+          {
+            "order": 7,
+            "action": "Rx: ERCP/PTBD/Surgery",
+            "care_level": ""
+          },
+          {
+            "order": 8,
+            "action": "Maintain hydration",
+            "care_level": ""
+          },
+          {
+            "order": 9,
+            "action": "Symptomatic Rx eg. antiemetics",
+            "care_level": ""
+          },
+          {
+            "order": 10,
+            "action": "Treat specific infectious illness",
+            "care_level": ""
+          },
+          {
+            "order": 11,
+            "action": "AVOID ALCOHOL AND ALL NON PRESCRIPTION DRUGS",
+            "care_level": ""
+          },
+          {
+            "order": 12,
+            "action": "Treat specific systemic infection",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Refer to a hematologist",
+          "Refer to higher center for confirmation",
+          "Refer to higher centre with facility for CT scan/MRCP for further work up",
+          "INR >1.5 or rising INR- may be an early indicator of liver failure",
+          "Altered sensorium",
+          "Bleeding",
+          "Recurrent vomiting with dehydration",
+          "Hypotension (systolic BP <90 mmHg)"
+        ],
+        "red_flags": [
+          "INR >1.5 or rising INR- may be an early indicator of liver failure",
+          "Altered sensorium",
+          "Bleeding",
+          "Recurrent vomiting with dehydration",
+          "Hypotension (systolic BP <90 mmHg)"
+        ],
+        "complications": [
+          "Liver failure"
+        ],
+        "differential_diagnoses": [
+          "Hemolytic anaemia",
+          "Congenital hyperbilirubinemia",
+          "Common bile duct stone",
+          "Biliary stricture",
+          "Carcinoma gall bladder",
+          "Carcinoma pancreas",
+          "Peri-ampullary carcinoma",
+          "Cholangiocarcinoma",
+          "Viral hepatitis",
+          "Alcoholic hepatitis",
+          "Drug induced hepatitis (eg: ATT)",
+          "Autoimmune hepatitis",
+          "Complicated malaria",
+          "Enteric fever",
+          "Dengue fever",
+          "Scrub typhus",
+          "Leptospirosis"
+        ],
+        "procedures": [
+          "CT scan",
+          "MRCP",
+          "ERCP",
+          "PTBD",
+          "Surgery"
+        ],
+        "patient_advice": [
+          "Normal diet",
+          "AVOID ALCOHOL AND ALL NON PRESCRIPTION DRUGS"
+        ]
+      }
+    }
+  ]
+}

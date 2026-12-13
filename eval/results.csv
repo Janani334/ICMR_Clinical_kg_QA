@@ -1,0 +1,43 @@
+question,expected,ours_top1,ours_rank,baseline_top1,baseline_rank
+Which controller inhaler is recommended for an adult asthmatic with daily symptoms?,asthma,1725952329_pulmonology_asthma.pdf,1,1725952329_pulmonology_asthma.pdf,1
+How should an acute exacerbation of COPD be managed?,chronic_obstructive,1725952329_pulmonology_chronic_obstructive_pulmonary_disease.pdf,1,1725963734_pulmonology_acute_respiratory_infections.pdf,3
+What are the indications for non-invasive ventilation in acute respiratory failure?,respiratory_failure,1725952328_pulmonology_respiratory_failure.pdf,1,1725963734_pulmonology_acute_respiratory_infections.pdf,2
+Which antibiotic is used for community acquired pneumonia in adults?,acute_respiratory_infections,1725963734_pulmonology_acute_respiratory_infections.pdf,1,1725952336_paediatrics_severe_pneumonia.pdf,2
+What is the first-line medication for moderate depression?,depression,1725952332_psychiatry_depression.pdf,1,1725952332_psychiatry_depression.pdf,1
+How is alcohol withdrawal managed?,alcohol,1725952335_psychiatry_alcohol_use_disorders.pdf,1,1725952335_psychiatry_alcohol_use_disorders.pdf,1
+What antipsychotic is advised for a first episode of psychosis?,psychosis,1725952331_psychiatry_psychosis.pdf,1,1725952331_psychiatry_psychosis.pdf,1
+What are the danger signs of severe pneumonia in a child?,severe_pneumonia,1725952336_paediatrics_severe_pneumonia.pdf,1,1725952336_paediatrics_severe_pneumonia.pdf,1
+How much ORS should a child with some dehydration get?,diarrhea,1725952338_paediatrics_diarrhea.pdf,1,1725952338_paediatrics_diarrhea.pdf,1
+What fluid is given to a child with dengue shock?,dengue,1725952338_paediatrics_dengue_fever.pdf,1,1725952338_paediatrics_dengue_fever.pdf,1
+What is the time window for thrombolysis in acute ischemic stroke?,stroke,1725952342_neurology_stroke.pdf,1,1725952342_neurology_stroke.pdf,1
+Which drug is used to stop status epilepticus?,epilepsy,1725952345_neurology_epilepsy.pdf,1,1725952345_neurology_epilepsy.pdf,1
+What are the red flags in a patient with headache?,headache,1725952344_neurology_headache.pdf,1,1725952344_neurology_headache.pdf,1
+How to manage a nose bleed in the emergency?,epistaxis,1725952351_ent_epistaxis.pdf,1,1726567564_gastrointestinal_bleed_part_a.pdf,
+When are antibiotics needed for a sore throat?,pharyngitis,1725952349_ent_pharyngitis_and_sore_throat.pdf,1,1725952349_ent_pharyngitis_and_sore_throat.pdf,1
+How is a discharging ear managed?,otorrhoea,1725952350_ent_otorrhoea.pdf,1,1725952350_ent_otorrhoea.pdf,1
+When does a newborn with jaundice need phototherapy?,neonatal_jaundice,1726568620_neonatal_jaundice.pdf,1,1726567564_jaundice.pdf,2
+What is the treatment of low blood sugar in a newborn?,hypoglycemia,1726568620_neonatal_hypoglycemia.pdf,1,1726651147_2_critical_heart_disease_in_the_newborn.pdf,
+A child is very thin with swelling of both feet. How to manage?,malnutrition,1725952337_paediatrics_severe_acute_malnutrition.pdf,1,1768800255_scrotalswelling3.pdf,
+What is the treatment for scabies?,scabies,1725967365_scabies.pdf,1,1725967365_scabies.pdf,1
+How is plaque psoriasis treated?,psoriasis,1725967366_psoriasis.pdf,1,1725967366_psoriasis.pdf,1
+What treatment options exist for vitiligo?,vitiligo,1725967363_vitiligo.pdf,1,1725967363_vitiligo.pdf,1
+What is the first oral drug for newly diagnosed type 2 diabetes?,diabetes_mellitus_type_2,1726567245_diabetes_mellitus_type_2.pdf,1,1726567245_diabetes_mellitus_type_2.pdf,1
+What is the starting dose of levothyroxine in hypothyroidism?,hypothyroidism,1726567243_hypothyroidism.pdf,1,1726567243_hypothyroidism.pdf,1
+How should a patient with low serum sodium be approached?,hyponatremia,1726567243_approach_to_hyponatremia.pdf,1,1784807344_chronickidneydisease-updated.pdf,3
+How is an upper GI bleed initially managed?,gastrointestinal_bleed,1726567564_gastrointestinal_bleed_part_b.pdf,1,1726567564_gastrointestinal_bleed_part_a.pdf,1
+What investigation confirms acute appendicitis?,appendicitis,1726567743_appendicitis.pdf,1,1726567743_appendicitis.pdf,1
+When is cholecystectomy recommended for gall stones?,gall_stone,1726567743_common_bile_duct_stone.pdf,2,1726567742_gall_stone_disease.pdf,1
+How is an infected diabetic foot ulcer managed?,diabetic_foot,1726567742_diabetic_foot.pdf,1,1726567742_diabetic_foot.pdf,1
+What investigations are needed for a woman with a breast lump?,breast_cancer,1726568905_breast_cancer.pdf,1,1726568905_breast_cancer.pdf,1
+What is the first-line treatment for primary open angle glaucoma?,glaucoma,1726569102_glaucoma.pdf,1,1726569102_glaucoma.pdf,1
+When is cataract surgery indicated?,cataract,1726569103_cataract.pdf,1,1726569103_cataract.pdf,1
+When should a patient with head injury get a CT scan?,head_injury,1726645069_2_head_injury.pdf,1,1726645069_2_head_injury.pdf,1
+How is acute low back pain managed?,low_back_pain,1726645314_7_low_back_pain.pdf,1,1726645314_7_low_back_pain.pdf,1
+What is the first-line drug for hypertension in adults?,hypertension,1778941063_hypertensioninadults_final.pdf,1,1778941063_hypertensioninadults_final.pdf,1
+What are the causes and investigations of acute kidney injury?,acutekidneyinjury,1784807239_acutekidneyinjury-updated.pdf,1,1784807239_acutekidneyinjury-updated.pdf,1
+Which antibiotic is used for an uncomplicated urinary tract infection?,_uti,1784807340_uti.pdf,1,1784807340_uti.pdf,1
+How are kidney stones smaller than 5 mm managed?,renalandureteric,1768800256_renalanduretericstones3.pdf,1,1768800256_renalanduretericstones3.pdf,1
+A woman is bleeding heavily after delivery. What are the first steps?,postpartumhaemorrhage,1768382528_updatedpostpartumhaemorrhage.pdf,1,1726644012_6_image_guided_management_of_vaginal_bleeding.pdf,3
+How is tuberculous meningitis treated in adults?,tbm|ptb_eptb,1725964688_6_adult_tbm_21032022.pdf,1,1725964680_5_paediatric_tubercular_meningitis.pdf,2
+What is the treatment for Kawasaki disease?,kawasaki,1726651146_4_kawasaki_disease_new.pdf,1,1726651146_4_kawasaki_disease_new.pdf,1
+How is acute rheumatic fever diagnosed?,rheumatic,1726651147_1_acute_rheumatic_fever.pdf,1,1726651147_1_acute_rheumatic_fever.pdf,1

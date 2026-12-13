@@ -1,0 +1,123 @@
+
+===== PAGE 1 =====
+Urinary Tuberculosis 
+• LUTS (frequency, urgency and 
+nocturia) with dysuria and/or 
+haematuria for at least 2 weeks
+• Not responding to a 3–7 day course 
+of antibiotics
+Fever
+Standard Treatment Workﬂow (STW) for the Management of
+GENITOURINARY TUBERCULOSIS
+ICD-A18.10
+PRESENTING SYMPTOMS
+TREATMENT
+INVESTIGATION 
+      References
+1. National TB Elimination Programme, Central TB Division. Training modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India  
+https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  Last access on 11 March, 2022.
+2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, 
+Government of India. https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 11 March, 2022.
+3. Partin, A. W. et al. Edited (2020). Campbell Walsh Wein Urology (12th ed.). Elsevier.
+ABBREVIATIONS
+USG KUB: Ultrasonography Kidney, Ureter and Bladder
+RR: Rifampicin Resistant
+URINE AFB: Urine for Acid-fast Bacillus
+R: Rifampicin
+RFT: Renal Function Test
+NTEP: National Tuberculosis Elimination Programme
+NAAT: Nucleic Acid Ampliﬁcation Test
+MDR: Multi Drug Resistant
+LUTS: Lower Urinary Tract Symptoms
+LFT: Liver Function Test
+IVP: Intravenous Pyelogram
+HDN: Hydronephrosis
+HDUN: Hydroureteronephrosis
+H: Isoniazid
+ESR: Erythrocyte Sedimentation Rate
+E: Ethambutol
+DS-TB: Drug Susceptible Tuberculosis
+DJS: Double J Stent
+CXR: Chest X- Ray
+CBC: Complete Blood Count
+CT: Computed Tomography
+ATT: Anti-tubercular treatment
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+Male Genital Tuberculosis 
+(MGTB)
+• Scrotal pain or swelling for 2 weeks 
+or more
+• Not responding to a 7–14 day course 
+of antibiotics, or
+• Discharging sinuses in the scrotum
+• Rarely infertility
++/- 
+SYSTEMIC 
+SYMPTOMS
+Weight loss
+Night sweats
+Essential
+• CBC 
+• KFT*
+• LFT
+• ESR
+• Chest X ray
+• Urine R/M and Culture
+• Urine for AFB x 3-5 days (early 
+morning, ﬁrst void)
+• Urine Culture for MTB x 3-5 days 
+(early morning, ﬁrst void)
+• NAAT assay (GeneXpert MTB/RIF) 
+• USG KUB**
+• USG Scrotum (for MGTB only)
+FOLLOW UP
+At 8 weeks : Resolution of systemic symptoms, improved urinary symptoms, repeat culture if baseline culture positive
+After completion of ATT: Repeat culture if baseline culture positive
+Repeat imaging: If partial or impending ureteric stricture 
+Watch for the following complications at each Follow-up visit: 
+•  Severe LUTS suggestive of small capacity bladder
+•  Deteriorating renal function
+TYPE OF TB
+DRUG SUSCEPTIBLE TB
+MDR/RR OR XDR-TB
+TYPE OF REGIMEN
+DRUGS
+EXTENSION CRITERIA
+DS-TB REGIMEN
+TREATMENT AS PER NTEP GUIDELINES
+2 MONTHS H,R,E,Z
+4 MONTHS H,R,E
+Extension packets of infection, 
+concurrent  smear positive 
+cavitary pulmonary disease, CNS 
+involvement, Delay in positive 
+cultures converting to negative 
+Duration can be increased up to 
+9 to 12 months
+March/ 2022
+Z: Pyrazinamide
+*Deranged renal function
+**HDN/HDUN
+Refer to higher 
+centre/Urologist
+MTB: Mycobaterium Tuberculosis
+MR: Magnetic Resonance
+XDR: Extensively Drug Resistant
+Speciﬁc Investigations
+• If normal renal function
+›  IVP/CT urography 
+• If deranged Renal Function
+›  MR Urogram
+›  Retrograde Pyelography
+›  Nephrostogram
+Optional ( If other tests are inconclusive 
+with high suspicion of GUTB)
+•  FNAC/ Biopsy- from accessible mass lesions 
+or ﬂuid collections
+•  Cystoscopic biopsy of Genitourinary tract 
+WHEN TO SUSPECT?

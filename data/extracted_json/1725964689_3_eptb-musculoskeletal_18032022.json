@@ -1,0 +1,188 @@
+{
+  "source_pdf": "1725964689_3_eptb-musculoskeletal_18032022.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW) for the Management of\nADULT MUSCULOSKELETAL TUBERCULOSIS\nICD-10-A18.0\n• Persistent localized pain in spine region \n>6 weeks, night pains\n• Local tenderness/cold abscess\n• Recent onset deformity in the back\n• Recent neurological deﬁcit (better to \nrefer*)\n• Persistent heaviness around the \nwaist/Girdle pain\n• Fever, cough, weight loss & night pains\n• History of close contact with TB\nDIAGNOSTIC ALGORITHM\nABBREVIATIONS\nREFERENCES\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are \nbased on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the \ntreating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.\n© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nMarch/ 2022\nSPINE TUBERCULOSIS\n1. National TB Elimination Programme, Central TB Division. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India   \nhttps://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540 Last accessed on 10 March, 2022.\n2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, \nGovernment of India https://tbcindia.gov.in/showﬁle.php?lid=3590 Last accessed on 10 March, 2022.\nTREATMENT\nAFB: Acid-fast Bacillus\nESR: Erythrocyte Sedimentation Rate\nLFT: Liver Function Tests\nATT: Anti-Tubercular Treatment\nCRP: C-Reactive Protein\nHIV: Human Immunodeﬁciency Virus\nHPE: Histopathological examination\nLPA: Line Probe Assay\nNTEP: National TB Elimination Programme\nTB: Tuberculosis\nOTHER JOINTS/BONES\nWHEN TO \nSUSPECT?\n• Persistent localized pain & swelling >6 \nweeks\n• Mono-articular joint involvement\n• Discharging sinus (+/-)\n• Fluctuant swelling with or without \ninﬂammation\n• Painful restriction of involved joint \nmovements\n• Wasting around the area\n• Fever, cough, weight loss & night pains\n• History of close contact with TB\n*Refer to higher centre where advanced diagnostic, & therapeutic facilities including surgical procedures are \navailable.\nNAAT sensitive to \nRifampicin: Start 4 drug \nﬁrst line ATT\nGeneXpert resistant to \nRifampicin: refer*/culture for TB \nand sensitivity to other drugs\nTB +ve on any test\nTB -ve on all tests\nIndex of suspicion \nhigh ESR, CRP raised: \nRefer*\nIndex of suspicion \nlow CRP normal:\nReassurance\nClinical symptoms not improving\nESR, CRP increasing: Refer*\n?Suspected drug resistance\n• Clinical symptoms improvement\n• CRP decreasing continue for standard 12 months regime\n• Intensive 4 drug regime (not more than 4 months)\n• Stop ATT after 12 months if all three parameters clinical, Lab(ESR, CRP) & \nradiological return to normal\n• In case of spine decision to stop ATT to be taken by evaluating healed status on \ncontrast MRI\n• Mildly elevated ESR, CRP (non speciﬁc tests) can be ignored\n• Follow up every month with CRP, LFT during intensive phase\n• Follow up every 3 months during continuation phase with CRP/LFT\n• On treatment worsening of symptoms\n› Early (<3 months): Paradoxical\n› Late (>4 months): ?drug resistance\n• Any aberrance in course such as appearnce of nerual deﬁcit: Refer*\nTreatment should be started & follow-up should be conducted as per NTEP guidelines\nThe following algorithm provides additional guidance for follow-up\nKFT: Kidney Function Tests\nUSG: Ultrason bography\nMRI: Magnetic Resonance Imaging\nFindings S/o TB\n• X-ray ﬁndings(spine): \n› Regional Osteopenia\n› Decreased/obliterated disc space\n› Vertebral erosions +/- reduced vertebral height\n› Paravertebral shadow\n• MRI ﬁndings (Spine):\n› Contagious VB involvement with relatively preserved disc\n› Pre & paravertebral septate collection (Abscess)\n› Epidural encroachment  +/- intraosseous abscess\n• X-ray & MRI Finding (extraspinal):\n› Regional osteoporosis with bone destruction on X-rays\n› Inﬂammation of bone(T1WI & T2WI) +/- abscess on MRI\nFeatures s/o TB\nPresumptive TB\nIn case of psoas abscess or \nsoft tissue abscess: USG \nguided biopsy, bone/joint \nbiopsy (open or percutaneous)\nBiopsy facilities not \navailable: Refer \nLesion not accessible \nfor biopsy : Refer* \nSend samples for: Gram staining & Culture \nsensitivity, AFB staining, HPE, NAAT, Solid & \nliquid mycobacterium culture, LPA if feasible\nESR, CRP, LFT, \nKFT, HIV\nImaging : X-rays spine & \nchest, (MRI, if feasible)\nVB: Vertebral body\nWNL: Within Normal Limits\nObliterated disc \nspace & bone loss \nin X-rays\nMTB +ve\nMTB -ve\nStart ATT\nRefer to higher centre\nT1WI and T2WI images \nbone edema with VB \ndestruction\nT2WI septate \npre/para \nvertebral abscess \nin MRI\nParavertebral \nshadow",
+      "extraction": {
+        "disease_name": "Adult Musculoskeletal Tuberculosis",
+        "specialty": "Orthopaedics / Infectious Diseases",
+        "icd_codes": [
+          "A18.0"
+        ],
+        "symptoms": [
+          "Persistent localized pain in spine region >6 weeks",
+          "Night pains",
+          "Recent onset deformity in the back",
+          "Recent neurological deficit",
+          "Persistent heaviness around the waist/Girdle pain",
+          "Fever",
+          "Cough",
+          "Weight loss",
+          "History of close contact with TB",
+          "Persistent localized pain & swelling >6 weeks",
+          "Mono-articular joint involvement",
+          "Painful restriction of involved joint movements"
+        ],
+        "signs": [
+          "Local tenderness/cold abscess",
+          "Discharging sinus (+/-)",
+          "Fluctuant swelling with or without inflammation",
+          "Wasting around the area"
+        ],
+        "risk_factors": [
+          "History of close contact with TB"
+        ],
+        "investigations": [
+          {
+            "name": "ESR",
+            "purpose": "Inflammatory marker",
+            "care_level": ""
+          },
+          {
+            "name": "CRP",
+            "purpose": "Inflammatory marker",
+            "care_level": ""
+          },
+          {
+            "name": "LFT",
+            "purpose": "Liver function evaluation",
+            "care_level": ""
+          },
+          {
+            "name": "KFT",
+            "purpose": "Kidney function evaluation",
+            "care_level": ""
+          },
+          {
+            "name": "HIV",
+            "purpose": "Screening",
+            "care_level": ""
+          },
+          {
+            "name": "X-rays spine & chest",
+            "purpose": "Imaging",
+            "care_level": ""
+          },
+          {
+            "name": "MRI",
+            "purpose": "Imaging",
+            "care_level": ""
+          },
+          {
+            "name": "USG guided biopsy",
+            "purpose": "Biopsy for psoas abscess or soft tissue abscess",
+            "care_level": ""
+          },
+          {
+            "name": "bone/joint biopsy",
+            "purpose": "Histopathological and microbiological diagnosis",
+            "care_level": ""
+          },
+          {
+            "name": "Gram staining & Culture sensitivity",
+            "purpose": "Microbiology",
+            "care_level": ""
+          },
+          {
+            "name": "AFB staining",
+            "purpose": "Microbiology",
+            "care_level": ""
+          },
+          {
+            "name": "HPE",
+            "purpose": "Histopathological examination",
+            "care_level": ""
+          },
+          {
+            "name": "NAAT",
+            "purpose": "Molecular testing",
+            "care_level": ""
+          },
+          {
+            "name": "Solid & liquid mycobacterium culture",
+            "purpose": "Culture",
+            "care_level": ""
+          },
+          {
+            "name": "LPA",
+            "purpose": "Drug resistance detection",
+            "care_level": ""
+          }
+        ],
+        "drugs": [
+          {
+            "name": "ATT",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "Anti-Tubercular Treatment",
+            "population": ""
+          },
+          {
+            "name": "4 drug first line ATT",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "Tuberculosis",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Start 4 drug first line ATT if NAAT sensitive to Rifampicin",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Intensive 4 drug regime (not more than 4 months)",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Continue for standard 12 months regime if CRP decreasing and clinical symptoms improve",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Stop ATT after 12 months if all three parameters clinical, Lab(ESR, CRP) & radiological return to normal",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Recent neurological deficit",
+          "Index of suspicion high ESR, CRP raised",
+          "Clinical symptoms not improving",
+          "Biopsy facilities not available",
+          "Lesion not accessible for biopsy",
+          "GeneXpert resistant to Rifampicin",
+          "Any aberrance in course such as appearnce of nerual deficit"
+        ],
+        "red_flags": [
+          "Recent neurological deficit",
+          "On treatment worsening of symptoms",
+          "Appearance of neural deficit"
+        ],
+        "complications": [
+          "Cold abscess",
+          "Discharging sinus",
+          "Neurological deficit"
+        ],
+        "differential_diagnoses": [],
+        "procedures": [
+          "USG guided biopsy",
+          "Bone/joint biopsy (open or percutaneous)"
+        ],
+        "patient_advice": [
+          "Follow up every month with CRP, LFT during intensive phase",
+          "Follow up every 3 months during continuation phase with CRP/LFT"
+        ]
+      }
+    }
+  ]
+}

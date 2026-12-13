@@ -1,0 +1,194 @@
+{
+  "source_pdf": "1725952351_ent_epistaxis.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW) for the Management of\nEPISTAXIS\nICD-10-R04.0\n      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES\nESSENTIAL\n1. Hemoglobin level\n2. Coagulation proﬁle\n3. Complete blood count\nDESIRABLE\nCT scan with contrast in cases with no \nobvious cause// suspected benign or \nmalignant lesion\nINVESTIGATIONS\nFOLLOW UP SERVICES\n1. Continued nasal lubrication for 2 weeks with liquid  \nparafﬁn\n2. Repeat anterior rhinoscopy/ endoscopy to \nknow/conﬁm the cause of bleeding\n3. Oral hematinics to  be considered if needed\nCLINICAL \nSCENARIOS\nAcute bleeding from the \nnose after physical \ntrauma/ barotrauma/ nose \npicking/ physical exertion.\nAcute bleeding from the \nnose in hypertensive / \nhematological disorders.\nAcute bleeding from the \nnose without any obvious \ncause.\nFeatures suggestive of \nneoplasia\n. Unilateral bleeding\n. Nasal obstruction\n .Visual/orbital symptoms\n. Obvious mass lesion\nRecurrent profuse bleeding \n- Consider JNA in teenage boys\n- Aneurysmal bleeding (specially \nfollowing trauma) to be ruled out by \nDSA\n- To be managed by appropriate \ntreatment at tertiary level\u001f\nPersistent bleeding despite \nnasal packing\nAltered blood counts/ coagualtion \nproﬁle\nRED FLAG SIGNS\nESSENTIAL\n• Local examination by anterior rhinoscopy/ endoscopy to look for \nsource of bleeding (scanty/moderate).\n• Little’s area bleeder/clot/congestion\n• Sharp septal spur\n• Congested nasal mucosa as in URTI\n• General physical examination to evaluate other systems \n(Cardiovascular/Lower Respiratory/Neurological) clinically.\nQUALITY ASSESSMENT PARAMETERS\n1. Recurrence of episodes\n2. Improvement in hemoglobin level over a period of \ntime.\nPOINTS TO PONDER WHILE MANAGING EPISTAXIS\n1. Epistaxis in children is almost always anterior and from Little’s area, consequent to mucosal drying by dry air. \n2. Epistaxis in adults is often related to hypertension and arises posteriorly from the posterior end of inferior turbinate\n3. Initial non-invasive methods may sufﬁce in a large majority of patients. \nCT: Computerized Tomograms\nURTI: Upper Respiratory Tract Infection\nJNA: Juvenile Nasopharyngeal Angioﬁbroma\nDSA: Digital Subtraction Angiography \nABBREVIATIONS\n STEP-WISE MANAGEMENT PRINCIPLE\n \n1. Ensure patent airway/ avoid aspiration by head down/lateral positioning\n2. Restore hemodynamic stability by intravenous ﬂuid replacement/ transfusion \n3. Control bleeding/bleeder by\n • Bidigital compression of nose for 10 minutes in Trotter’s position (cotton pledgets soaked \nin 4% xylocaine with adrenaline may be used)\n • Short term tab labetalol will take care of uncontrolled hypertension\n • Chemical/electrocauterization of bleeder in Little’s area\n4. Tamponade of bleeders by anterior nasal packing/ epistaxis balloon\n5. Poterior nasal packing if bleeding is not controlled with above measures\n6. Antibiotic prophylaxis and hospitalizarion is recommended after nasal packing\n7. H2blockers/ PPI to be given in case of blood aspiration to avoid gastritis\n8. Persisting bleeding despite nasal packing > consider arterial ligation (sphenopalatine / \nanterior ethmoidal artery).\n9. Selective embolization  is an alternative to surgery\n10. Address identiﬁed etiology, if any\nMANAGEMENT\nTrotter’s \nPosition\nSYSTEMIC ASSESSMENT\nScreen for coagulation disorders/ anticoagulant medications/ \nhematological malignancies\nESSENTIAL CLINICAL EXAMINATION\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nOctober/ 2019\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are \nbased on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the \ntreating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.\n© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nstw.icmr.org.in",
+      "extraction": {
+        "disease_name": "Epistaxis",
+        "specialty": "ENT",
+        "icd_codes": [
+          "R04.0"
+        ],
+        "symptoms": [
+          "Acute bleeding from the nose after physical trauma/ barotrauma/ nose picking/ physical exertion",
+          "Acute bleeding from the nose in hypertensive / hematological disorders",
+          "Acute bleeding from the nose without any obvious cause",
+          "Unilateral bleeding",
+          "Nasal obstruction",
+          "Visual/orbital symptoms"
+        ],
+        "signs": [
+          "Obvious mass lesion",
+          "Little’s area bleeder/clot/congestion",
+          "Sharp septal spur",
+          "Congested nasal mucosa as in URTI"
+        ],
+        "risk_factors": [],
+        "investigations": [
+          {
+            "name": "Hemoglobin level",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Coagulation profile",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Complete blood count",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "CT scan with contrast",
+            "purpose": "In cases with no obvious cause/ suspected benign or malignant lesion",
+            "care_level": "desirable"
+          },
+          {
+            "name": "DSA",
+            "purpose": "Aneurysmal bleeding (specially following trauma) to be ruled out",
+            "care_level": "tertiary level"
+          }
+        ],
+        "drugs": [
+          {
+            "name": "4% xylocaine with adrenaline",
+            "dose": "",
+            "route": "topical",
+            "frequency": "",
+            "duration": "",
+            "indication": "cotton pledgets soaked for bidigital compression",
+            "population": ""
+          },
+          {
+            "name": "labetalol",
+            "dose": "",
+            "route": "",
+            "frequency": "Short term",
+            "duration": "",
+            "indication": "take care of uncontrolled hypertension",
+            "population": ""
+          },
+          {
+            "name": "liquid paraffin",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "2 weeks",
+            "indication": "Continued nasal lubrication",
+            "population": ""
+          },
+          {
+            "name": "Oral hematinics",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "to be considered if needed",
+            "population": ""
+          },
+          {
+            "name": "Antibiotic prophylaxis",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "recommended after nasal packing",
+            "population": ""
+          },
+          {
+            "name": "H2blockers/ PPI",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "in case of blood aspiration to avoid gastritis",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Ensure patent airway/ avoid aspiration by head down/lateral positioning",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Restore hemodynamic stability by intravenous fluid replacement/ transfusion",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Control bleeding/bleeder by bidigital compression of nose for 10 minutes in Trotter’s position",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Chemical/electrocauterization of bleeder in Little’s area",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "Tamponade of bleeders by anterior nasal packing/ epistaxis balloon",
+            "care_level": ""
+          },
+          {
+            "order": 6,
+            "action": "Posterior nasal packing if bleeding is not controlled with above measures",
+            "care_level": ""
+          },
+          {
+            "order": 7,
+            "action": "Antibiotic prophylaxis and hospitalization is recommended after nasal packing",
+            "care_level": ""
+          },
+          {
+            "order": 8,
+            "action": "Arterial ligation (sphenopalatine / anterior ethmoidal artery) if persisting bleeding despite nasal packing",
+            "care_level": ""
+          },
+          {
+            "order": 9,
+            "action": "Selective embolization as an alternative to surgery",
+            "care_level": ""
+          },
+          {
+            "order": 10,
+            "action": "Address identified etiology, if any",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "To be managed by appropriate treatment at tertiary level"
+        ],
+        "red_flags": [
+          "Recurrent profuse bleeding",
+          "Persistent bleeding despite nasal packing",
+          "Altered blood counts/ coagualtion profile"
+        ],
+        "complications": [],
+        "differential_diagnoses": [
+          "Juvenile Nasopharyngeal Angiofibroma",
+          "Benign or malignant lesion"
+        ],
+        "procedures": [
+          "Anterior rhinoscopy/ endoscopy",
+          "Bidigital compression of nose",
+          "Chemical/electrocauterization",
+          "Anterior nasal packing",
+          "Epistaxis balloon",
+          "Posterior nasal packing",
+          "Arterial ligation (sphenopalatine / anterior ethmoidal artery)",
+          "Selective embolization"
+        ],
+        "patient_advice": [
+          "Continued nasal lubrication for 2 weeks with liquid paraffin"
+        ]
+      }
+    }
+  ]
+}

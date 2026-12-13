@@ -1,0 +1,275 @@
+{
+  "source_pdf": "1726567564_gastrointestinal_bleed_part_a.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW)\nACUTE GASTROINTESTINAL BLEED IN ADULTS - PART A\nICD-10-K92.2\nDiagnose Acute GI Bleed if there is history of\nVomiting of blood\n(Hematemesis)\nCLINICAL EVALUATION\nAssess for\nHistory and examination\nPoints towards\nUpper GI bleed\nLower/Upper GI bleed\nSite of bleed\nHematemesis/ blood in NG tube/ melena\nFresh blood per rectum/ maroon stools\nRapid blood loss\nRate of blood \nloss\nLarge volume hematemesis/ fresh blood/ frequent \nmelena/ postural giddiness/ breathlessness/ hypotension\nStop all precipitants\nPrecipitants\nAspirin/ NSAIDs/ antiplatelets/ anticoagulants\nAssess functional status\nCo-morbid \nconditions\nCardiovascular disease/ renal disease/ malignancy\nDiagnosis\nClass of drugs\nAdministration regimen\nInj. Pantoprazole or Esomeprazole 80 mg I.V. stat, followed by 40 mg 12 hourly; if I.V. \nnot available, give oral Pantoprazole/ Esomeprazole. Stop if variceal bleed is documented\nInj Terlipressin* 2 mg I.V. stat, followed by Terlipressin 1 mg 6 hourly X 3-5 days\nOR\nInj. Somatostatin 250 μg I.V. stat, followed by 250 μg/ hr infusion X 3-5 days\nOR\nInj. Octreotide 50 μg stat I.V. followed by 50 μg/ hr infusion X 3-5 days\nPPIs\nVasoconstrictors\nSuspected \nvariceal bleed\nAntibiotics\nAntibiotics\nAll patients\nLower GI bleed \nwith fever\n* Avoid Terlipressin in patients with suspected heart disease or \nperipheral vascular disease. \nif patient is on Terlipressin examine for signs of peripheral/ cardiac ischemia regularly\nInj Ceftriaxone I.V. 1 g 12 hourly x 3-5 days\nOR\nInj Cefotaxime I.V. 1 g 8 hourly X 3-5 days\nInj Ceftriaxone 2g I.V. 12 hourly\nAND\nInj Metronidazole 500 mg I.V. 8 hourly\nBleeding per rectum\n(Hematochezia)\nBlack tarry stools\n(Melena)\nBlood in nasogastric tube \n(NG) (Active GI bleed)\nHemoglobin,\nplatelets, TLC, PTL, INR\nBlood grouping and\ncross matching to\narrange blood\nINVESTIGATIONS\nDesirable Tests:\nProthrombin time/ INR,\nliver function tests,\nblood urea and\ncreatinine,\nHBsAg, Anti HCV\nultrasound abdomen\nX 5 days\nSystolic BP <90 mmHg\nH/O Syncope\nAltered sensorium\nOxygen saturation <90%\nAge >60 years \nand/ or signiﬁcant \nco-morbid conditions\nASSESS FOR HIGH RISK\n(Classify as high risk if any of these are present)\nPulse rate >100/min\nRefer all high risk cases after initial \nresuscitation\nStart supplemental oxygen at 2 L/min \nin high risk cases and those in shock\nPlace a NG tube and \nperform lavage\nStop antiplatelets and anticoagulants. \nIf H/o recent myocardial infarction or \nstent placed, consult a cardiologist\nRESUSCITATE\nPlace atleast one IV cannula \n(minimum 18 G) and start crystalloids \n(Ringer’s lactate or normal saline)\nSystolic BP >90 mmHg\nPulse rate <100/ min\nOxygen saturation >90%\nHemoglobin >7 g/dL \n(in case of heart \ndisease >9g/dL)\nTARGETS\nREFER TO PART B OF TREATMENT WORKFLOW FOR ENDOSCOPIC THERAPY AND/ OR SURGERY\nABBREVIATIONS\nRED\nSTOOLS\nBLACK\nSTOOLS\nPHARMACOTHERAPY\nH/o - alcohol intake/ jaundice/ blood transfusion \nO/E - jaundice/ ascites/ splenomegaly\nH/o epigastric pain/ NSAID intake/ antiplatelets\nIf lower GI Bleed: H/o fever/ diarrhea\nVariceal bleed\nUlcer bleed\nInfective causes\n(eg: Typhoid)\nEtiology\nH/o bleeding per rectum with concomitant yellow stools\nHemorrhoids/ \nrectal lesion\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.\n©Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nJuly/ 2020\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nMANAGEMENT\nBlood transfusion\nGive packed RBC/ whole blood if Hb <7 g/dL\n(or Hb <9 g/dL in case pre-existing heart \ndisease)\nPatient may need ICU care depending on \nthe overall general condition. If patient is in \naltered sensorium and bleeding actively \nsecure airway\nContinue resuscitation\n(As detailed above)\nAll cases of acute GI Bleed must undergo endoscopy within 24 hours of initial stabilisation.\nPatients with active ongoing bleed may require an earlier endoscopy.\nAppropriate informed consent to be taken prior to endoscopy. \nHCV: Hepatitis C virus \nINR: International normalized ratio\nNG: Nasogastric\nNSAID: Nonsteroidal anti-inﬂammatory drugs\nPPIs: Proton pump inhibitors\nPTL: Platelet count\nRBC: Red blood cell\nTLC: Total leukocyte count",
+      "extraction": {
+        "disease_name": "Acute Gastrointestinal Bleed",
+        "specialty": "Gastroenterology",
+        "icd_codes": [
+          "K92.2"
+        ],
+        "symptoms": [
+          "Vomiting of blood (Hematemesis)",
+          "Fresh blood per rectum",
+          "Maroon stools",
+          "Postural giddiness",
+          "Breathlessness",
+          "Bleeding per rectum (Hematochezia)",
+          "Black tarry stools (Melena)",
+          "Blood in nasogastric tube (NG) (Active GI bleed)"
+        ],
+        "signs": [
+          "Hypotension",
+          "Systolic BP <90 mmHg",
+          "H/O Syncope",
+          "Altered sensorium",
+          "Oxygen saturation <90%",
+          "Pulse rate >100/min",
+          "Jaundice",
+          "Ascites",
+          "Splenomegaly"
+        ],
+        "risk_factors": [
+          "Aspirin",
+          "NSAIDs",
+          "Antiplatelets",
+          "Anticoagulants",
+          "Cardiovascular disease",
+          "Renal disease",
+          "Malignancy",
+          "Age >60 years",
+          "Alcohol intake",
+          "Blood transfusion"
+        ],
+        "investigations": [
+          {
+            "name": "Hemoglobin",
+            "purpose": "",
+            "care_level": ""
+          },
+          {
+            "name": "platelets",
+            "purpose": "",
+            "care_level": ""
+          },
+          {
+            "name": "TLC",
+            "purpose": "",
+            "care_level": ""
+          },
+          {
+            "name": "PTL",
+            "purpose": "",
+            "care_level": ""
+          },
+          {
+            "name": "INR",
+            "purpose": "",
+            "care_level": ""
+          },
+          {
+            "name": "Blood grouping and cross matching",
+            "purpose": "",
+            "care_level": ""
+          },
+          {
+            "name": "Prothrombin time/ INR",
+            "purpose": "",
+            "care_level": ""
+          },
+          {
+            "name": "liver function tests",
+            "purpose": "",
+            "care_level": ""
+          },
+          {
+            "name": "blood urea and creatinine",
+            "purpose": "",
+            "care_level": ""
+          },
+          {
+            "name": "HBsAg",
+            "purpose": "",
+            "care_level": ""
+          },
+          {
+            "name": "Anti HCV",
+            "purpose": "",
+            "care_level": ""
+          },
+          {
+            "name": "ultrasound abdomen",
+            "purpose": "",
+            "care_level": ""
+          }
+        ],
+        "drugs": [
+          {
+            "name": "Inj. Pantoprazole or Esomeprazole",
+            "dose": "80 mg",
+            "route": "I.V.",
+            "frequency": "stat",
+            "duration": "",
+            "indication": "PPIs",
+            "population": ""
+          },
+          {
+            "name": "Pantoprazole/ Esomeprazole",
+            "dose": "40 mg",
+            "route": "I.V. / oral",
+            "frequency": "12 hourly",
+            "duration": "",
+            "indication": "PPIs",
+            "population": ""
+          },
+          {
+            "name": "Inj Terlipressin",
+            "dose": "2 mg",
+            "route": "I.V.",
+            "frequency": "stat",
+            "duration": "",
+            "indication": "Suspected variceal bleed",
+            "population": ""
+          },
+          {
+            "name": "Terlipressin",
+            "dose": "1 mg",
+            "route": "I.V.",
+            "frequency": "6 hourly",
+            "duration": "X 3-5 days",
+            "indication": "Suspected variceal bleed",
+            "population": ""
+          },
+          {
+            "name": "Inj. Somatostatin",
+            "dose": "250 μg",
+            "route": "I.V.",
+            "frequency": "stat",
+            "duration": "",
+            "indication": "Suspected variceal bleed",
+            "population": ""
+          },
+          {
+            "name": "Somatostatin",
+            "dose": "250 μg/ hr",
+            "route": "I.V.",
+            "frequency": "infusion",
+            "duration": "X 3-5 days",
+            "indication": "Suspected variceal bleed",
+            "population": ""
+          },
+          {
+            "name": "Inj. Octreotide",
+            "dose": "50 μg",
+            "route": "I.V.",
+            "frequency": "stat",
+            "duration": "",
+            "indication": "Suspected variceal bleed",
+            "population": ""
+          },
+          {
+            "name": "Octreotide",
+            "dose": "50 μg/ hr",
+            "route": "I.V.",
+            "frequency": "infusion",
+            "duration": "X 3-5 days",
+            "indication": "Suspected variceal bleed",
+            "population": ""
+          },
+          {
+            "name": "Inj Ceftriaxone",
+            "dose": "1 g",
+            "route": "I.V.",
+            "frequency": "12 hourly",
+            "duration": "x 3-5 days",
+            "indication": "Antibiotics",
+            "population": ""
+          },
+          {
+            "name": "Inj Cefotaxime",
+            "dose": "1 g",
+            "route": "I.V.",
+            "frequency": "8 hourly",
+            "duration": "X 3-5 days",
+            "indication": "Antibiotics",
+            "population": ""
+          },
+          {
+            "name": "Inj Ceftriaxone",
+            "dose": "2g",
+            "route": "I.V.",
+            "frequency": "12 hourly",
+            "duration": "X 5 days",
+            "indication": "Antibiotics for lower GI bleed with fever",
+            "population": ""
+          },
+          {
+            "name": "Inj Metronidazole",
+            "dose": "500 mg",
+            "route": "I.V.",
+            "frequency": "8 hourly",
+            "duration": "X 5 days",
+            "indication": "Antibiotics for lower GI bleed with fever",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Stop all precipitants (Aspirin/ NSAIDs/ antiplatelets/ anticoagulants)",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Place atleast one IV cannula (minimum 18 G) and start crystalloids (Ringer’s lactate or normal saline)",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Place a NG tube and perform lavage",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Start supplemental oxygen at 2 L/min in high risk cases and those in shock",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "Refer all high risk cases after initial resuscitation",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Refer all high risk cases after initial resuscitation"
+        ],
+        "red_flags": [
+          "Systolic BP <90 mmHg",
+          "H/O Syncope",
+          "Altered sensorium",
+          "Oxygen saturation <90%",
+          "Age >60 years and/ or significant co-morbid conditions",
+          "Pulse rate >100/min"
+        ],
+        "complications": [],
+        "differential_diagnoses": [
+          "Variceal bleed",
+          "Ulcer bleed",
+          "Infective causes (eg: Typhoid)",
+          "Hemorrhoids/ rectal lesion"
+        ],
+        "procedures": [
+          "Endoscopy",
+          "Surgery"
+        ],
+        "patient_advice": [
+          "Appropriate informed consent to be taken prior to endoscopy."
+        ]
+      }
+    }
+  ]
+}

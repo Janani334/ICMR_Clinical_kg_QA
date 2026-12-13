@@ -1,0 +1,13 @@
+pymupdf
+requests
+beautifulsoup4
+python-dotenv
+pydantic
+neo4j
+langchain
+langgraph
+langchain-google-genai
+google-genai
+truststore
+streamlit
+tqdm

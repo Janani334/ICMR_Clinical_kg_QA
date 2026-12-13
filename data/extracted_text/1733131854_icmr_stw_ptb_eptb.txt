@@ -1,0 +1,3516 @@
+
+===== PAGE 1 =====
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+P A R T N E R
+Central TB Division
+Ministry of Health and Family Welfare
+Government of India
+SPECIAL EDITION ON
+PAEDIATRIC AND
+EXTRAPULMONARY TUBERCULOSIS
+===== PAGE 2 =====
+Suggested 
+Citation: 
+Standard 
+Treatment 
+Workﬂows of India, 2022, Special Edition on 
+Paediatric 
+and 
+Extrapulmonary 
+Tuberculosis, 
+Indian Council of Medical Research, Department of 
+Health Research, Ministry of Health and Family 
+Welfare, Government of India
+©ICMR
+All rights reserved. No part of these workﬂows may 
+be transmitted or reproduced in any form or by any 
+means 
+without 
+prior 
+permission 
+from 
+the 
+organization.
+Printed in India
+===== PAGE 3 =====
+of India
+Special Edition on
+Paediatric and
+Extrapulmonary Tuberculosis
+===== PAGE 4 =====
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+These STWs have been prepared by national experts of India with 
+feasibility considerations for various levels of healthcare system in 
+the country. These broad guidelines are advisory, and are based on 
+expert opinions and available scientiﬁc evidence. There may be 
+variations in the management of an individual patient based on 
+his/her speciﬁc condition, as decided by the treating physician. 
+There will be no indemnity for direct or indirect consequences. 
+Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health 
+Research, Ministry of Health & Family Welfare, Government of India.
+===== PAGE 5 =====
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+• INTRODUCTION
+• SPECIALITIES COVERED IN THIS EDITION
+Paediatric Tuberculosis
+Paediatric Abdominal Tuberculosis
+Paediatric Intrathoracic Tuberculosis
+Paediatric Lymph node Tuberculosis
+Paediatric Osteoarticular Tuberculosis
+Paediatric Tubercular Meningitis
+Adult Extrapulmonary Tuberculosis
+Adult Abdominal Tuberculosis
+Adult Lymph Node Tuberculosis
+Adult Musculoskeletal Tuberculosis
+Adult Pericardial Tuberculosis
+Adult Pleural Tuberculosis
+Adult Tubercular Meningitis
+Cutaneous Tuberculosis
+Female Genital Tuberculosis
+Genitourinary Tuberculosis
+Intraocular Tuberculosis
+Investigations & Treatment 
+Microbiological Workup for Adult Extrapulmonary TB
+ATT Drug Dosages
+ATT Hepatitis
+• CONTRIBUTORS
+===== PAGE 6 =====
+COMMITTEE 
+INTRODUCTION
+GOAL
+OBJECTIVES
+METHODOLOGY
+PROCESS OVERVIEW
+• Prevalence studies
+• Global burden of 
+diseases studies 
+• HBP of AB-PMJAY
+• Existing guidelines
+• Review by Editorial Committee 
+• 16 Meetings 
+• Participation also from 
+Public Health Specialists 
+Search Strategists 
+Clinical Scientists 
+TOPIC 
+PRIORITIZATION
+  DEVELOP STWS
+ & 
+CONVERT THEM 
+INTO 
+INFOGRAPHICS
+REVIEW OF 
+CURRENT 
+GUIDELINES & 
+FEASIBILITY AS 
+PER HEALTH 
+SYSTEM 
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+To empower the primary, secondary and tertiary care 
+physicians/surgeons of all specialties towards achieving the goal 
+of TB elimination by increasing detection of Paediatric TB and 
+Extrapulmonary TB with disease management protocols and 
+pre-deﬁned referral mechanisms.
+• To formulate comprehensive algorithms for detection and 
+management of Paediatric and Extrapulmonary TB at primary, 
+secondary and tertiary level health care system 
+• To improve implementation of the National TB Elimination 
+Programme guide lines by doctors working in peripheral health 
+care and also guide the National Programme to put resources 
+optimally for the management of these conditions
+Graphic Designers
+DESIGN TEAM
+EDITORIAL BOARD
+ICMR STW TEAM
+ICMR TB UNIT
+EXPERT GROUPS COMMITTEES
+EDITORIAL COMMITTEE
+===== PAGE 7 =====
+Paediatric Tuberculosis
+===== PAGE 8 =====
+Standard Treatment Workﬂow (STW) for the Management of
+PAEDIATRIC ABDOMINAL TUBERCULOSIS
+ICD-10-A18.31
+EXAMINATION FINDINGS
+PERITONEAL TB
+NODAL TB
+• Pain abdomen
+• Fever
+• Palpable abdominal lump
+INTESTINAL TB
+VISCERAL TB (LIVER, 
+SPLEEN, PANCREAS)
+• Abdominal pain, distension
+• Fever
+• Weight loss
+TREATMENT
+• Start treatment & follow-up as per NTEP 
+• ATT  for 6 months (2HRZE + 4HRE)
+• Pyridoxine supplementation- 10 mg/day
+• Steroids- not useful & not recommended
+• Supportive treatment- Management of 
+SAM/Malnutrition as per national guidelines
+• Surgical treatment:
+› Acute intestinal obstruction, Bowel 
+perforation
+› Persistence of obstructive symptoms 
+despite conservative management & ATT
+• DO NOT start Empirical ATT with isolated:
+› Recurrent/Chronic abdominal pain without 
+red ﬂag signs
+› Chronic diarrhoea without proper evaluation
+› Failure to gain weight
+WHEN TO REFER?         
+• Diagnosis is uncertain & 
+additional 
+investigations are 
+required
+• Acute intestinal 
+obstruction or bowel 
+perforation
+• DR TB
+• No response to 
+appropriate treatment
+• Oral drug (ATT) 
+intolerance/cannot be 
+given
+MONITORING
+• Assessment of response to treatment: 
+› Clinical follow up - every month during 
+treatment & after that every 3 months
+› Radiologically by USG - At the end of 
+treatment or if worsening or non response to 
+treatment
+› Microbiological - If worsening or non 
+response to treatment
+• Pointers towards DR TB investigation:
+› Non response to treatment or Worsening or 
+deterioration of constitutional symptoms 
+after initial improvement. Consider possibility 
+of Inﬂammatory Bowel disease after ruling 
+out Crohn's disease
+• Obstructive symptoms may persist or 
+worsen despite treatment with ATT
+• Monitor for 
+› Adherence to treatment (ATT)
+› Adverse drug reactions- ATT induced 
+1. National TB Elimination Programme, Central TB Division. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India. 
+https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  Last access on 10 March, 2022.
+2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India accessed at 
+https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 10 March, 2022.
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+March/ 2022
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+• Anthropometry
+• General physical & 
+systemic examination 
+• Look for peripheral LAP, 
+ascites, 
+hepatosplenomegaly,  
+doughy feel of abdomen, 
+palpable abdominal 
+  lump, visible peristalsis
+• Presence of Fever >2 weeks
+• Anorexia 
+• Unexplained weight loss* or no 
+weight gain in last 3 months
+• History of contact with TB 
+patient 
+• With one or more of following
+› Recurrent/chronic 
+abdominal pain in presence 
+   of red ﬂag signs
+› Abdominal distension/mass
+› Altered bowel habits
+*Constitutional symptoms may 
+or may not be present in 
+suspected case of Abdominal 
+TB
+• Recurrent intestinal colic
+• Altered bowel habits
+• Chronic diarrhoea
+• Partial/complete intestinal 
+obstruction
+• Weight loss, anorexia
+• Palpable abdominal lump
+• Lower gastrointestinal 
+bleeding
+• Abdominal pain
+• Fever
+• Jaundice
+• Weight loss
+• Anorexia
+• Hepatomegaly
+• Splenomegaly
+• Hepatic abscess
+• Palpable 
+abdominal lump
+• Abnormal LFTs
+WHEN TO SUSPECT? 
+CLINICAL FEATURES SPECIFIC TO TYPE OF ABDOMINAL TB
+  RED FLAGS 
+• Pain abdomen waking 
+child from sleep
+• Chronic, severe, or 
+nocturnal diarrhea
+• Gastrointestinal blood 
+loss
+• Localized distension or 
+mass
+ESSENTIAL
+• Ultrasound abdomen
+Ascites
+Essential
+• If exudative ascites, ascitic ﬂuid 
+for NAAT, TB culture
+• No role of ADA
+Enlarged Abdominal LN 
+(SAD>15 mm)
+Desirable
+• USG guided Abdominal LN-FNA 
+for cytology, NAAT, TB culture
+Optional
+• USG/CT guided core biopsy of LN 
+for histology, NAAT, TB culture
+Intestinal involvement
+Desirable
+• If Ileocaecal thickening with enlarged nearby 
+LN
+• USG guided Abdominal LN-FNA for cytology, 
+NAAT, culture
+• Isolated ileocaecal thickening/LN sampling 
+not feasible
+• CECT Abdomen/CT enterography
+Optional
+• Ileocolonoscopy, tissue biopsy (HPE, NAAT)
+• Laparoscopy, tissue biopsy for HPE, NAAT
+INVESTIGATIONS
+MANAGEMENT
+ABBREVIATIONS
+REFERENCES
+DIAGNOSTIC ALGORITHM
+SPECIFIC FINDINGS
+• Abdominal LN : 
+measuring >15 mm in 
+short axis, conglomerate 
+and/or central necrosis
+• Omental/mesenteric 
+thickening >15 mm with 
+increased echogenicity
+• Ileocaecal wall 
+thickening
+NON SPECIFIC FINDINGS
+•  Intraabdominal ﬂuid 
+(free or loculated) or 
+Inter-loop ascites
+•  Ascitic ﬂuid with 
+multiple septations
+•  Abdominal LAP with 
+SAD <15 mm in 
+absence of red ﬂag 
+signs
+If abdominal TB suspected
+Look for peripheral nodes, get CXR and Abdominal USG
+USG suggestive of TB
+USG  normal
+CXR abnormal
+Peripheral nodes +
+No peripheral nodes CXR Normal
+Evaluate for other causes/
+ Refer to higher centre
+Sputum/GA/IS for NAAT/TB 
+culture 
+Start treatment
+Start treatment
+Ascites
+FNA for  NAAT/TB 
+culture/Cytopathology
+Lymphadenopathy
+Ileocecal TB*
+Start treatment
+Start treatment
+Positive
+Positive
+Positive
+Negative*
+Negative*
+Ascitic ﬂuid aspiration - 
+Cytology, protein, sugar 
+If Exudative with lymphocytic predominance, 
+ascitic ﬂuid for NAAT/TB culture
+FNA for NAAT/TB 
+culture/Cytopathology*
+CECT Abdomen/CT 
+enterography#
+Positive
+*Consider USG guided FNA from abdominal nodes/ refer to higher centre if not available or feasible 
+#Consider CECT Abdomen/CT enterography if Isolated ileocaecal thickening or LN sampling not 
+feasible/Refer to higher centre if not available  
+• Chest X Ray 
+• sputum/GA/IS (If CXR abnormal) for NAAT, TB culture
+• Ascitic ﬂuid (If present) for cytology, protein & albumin
+• Peripheral LN-FNA (If size >2 cm) for cytology, NAAT, TB 
+culture
+ATT- Antitubercular treatment 
+ 
+CECT- Contrast Enhanced Computed Tomography
+CT- Computed Tomography
+CXR- Chest X-Ray
+DR-TB- Drug Resistant tuberculosis
+E- Ethambutol 
+ 
+FNA- Fine Needle Aspiration 
+ 
+GA- Gastric Aspirate
+H- Isoniazid
+HPE- Histopathological Examination
+IS- Induced Sputum
+LAP: Lymphadenopathy  
+ 
+LN- Lymph Node 
+MGIT- Mycobacteria Growth Indicator Tube 
+NAAT- Nucleic Acid Ampliﬁcation Test 
+R- Rifampicin 
+ 
+SAD- Sagittal Abdominal Diameter 
+ 
+SAM- Severe Acute Malnutrition
+USG- Ultrasonography  
+Z- Pyrazinamide
+===== PAGE 9 =====
+Unexplained docu-
+mented weight loss 
+of  ≥ 5% in last 3 
+months
+• Temperature, Weight, Mid Arm Circumference (MAC), Lymphadenopathy, cold abscess, discharging sinus
+• Chest examination ﬁndings depend upon underlying pathology like consolidation, pleural effusion etc.
+Unremitting cough for 
+2 weeks or more
+Documented, persistent unex-
+plained fever for 2 weeks or more 
+No weight gain 
+despite adequate 
+nutrition
+Unexplained loss of 
+appetite
+Standard Treatment Workﬂow (STW) for the Management of
+PAEDIATRIC INTRATHORACIC TUBERCULOSIS 
+ (PULMONARY, PLEURAL, MEDIASTINAL) 
+ICD-10-A15
+EXAMINATION
+INVESTIGATIONS
+DIAGNOSTIC ALGORITHM 
+      REFERENCES
+1. National TB Elimination Programme, Central TB Division. Training Modules for Programme managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India  
+https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  Last access on 06 March, 2022.
+2. Guidelines for Programmatic Management of Drug Resistant Tuberculosis in India March 2021.  National TB elimination programme, Central TB Division, Ministry of Health & Family Welfare, Government of India 
+https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 06 March, 2022.
+Essential
+• Chest x-ray 
+› TB suggestive: Hilar/ paratracheal lymph 
+nodes, ﬁbrocavitory disease, Miliary pattern 
+›  Non Speciﬁc : effusion, consolidation, 
+bronchopneumonia, other shadows etc.
+• Sputum/Induced Sputum/Gastric Lavage/ 
+Aspirate /pleural ﬂuid for NAAT 
+ • Smear examination (if NAAT unavailable) 
+ • If facilities exist, send aliquot of sample for 
+culture, if NAAT negative for MTB
+ • Pleural tap**: Gross, Cytology, Biochemistry, 
+NAAT, MGIT/LJ, ZN if NAAT not available
+**If can’t be done at primary level then refer
+  Desirable
+• Chest x-ray of family members
+  Optional (to be done in institutions)
+• CECT scan
+• Pleural Biopsy (caseating 
+granulomas with Langerhans 
+giant cells, epithelioid cells & 
+lymphocytes)
+• Image guided (USG/CT) 
+mediastinal LN biopsy
+•  Bronchoscopy & BAL
+ABBREVIATIONS
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+March/2022
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+Chest pain  (speciﬁc to 
+pleural effusion)
+Contact with TB patients in past 
+2 years
+DO NOT DO
+• TST/Mantoux test 
+› Overemphasized, supportive 
+only
+› Not to diagnose TB or to start 
+ATT on basis of +ve TST ONLY
+• Serological tests- IGRA 
+(Quantiferon/Quantiferon-Gold etc)
+• Pleural ﬂuid ADA 
+ Do HIV testing for all cases with TB
+ALGORITHM FOR PEDIATRIC INTRATHORACIC TB  AMONG CHILDREN WITH NO RISK FACTORS FOR DRUG RESISTANCE
+• Persistent Fever ≥2weeks, without  a known cause  and/or
+• Unremitting cough for ≥2weeks  and/or
+• Weight loss  ≥5%; or no weight gain in past 3 months despite adequate nutrition; or 
+failure of nutritional rehabilitation in babies with SAM
+• With or without contact with patient with Pulmonary TB in past 2 years
+  Chest X-ray
+CXR suggestive
+  CXR Non speciﬁc shadows
+  CXR Normal
+Give antibiotics (Amoxyclav  
+or Amoxicillin & avoid 
+quinolones, linezolid)
+Skip if already taken
+  Persistent shadow & 
+symptoms
+• Check  for EPTB
+• Needs detailed 
+investigation for TB/ 
+alternate diagnosis. 
+May need CECT 
+chest / other 
+investigations as per 
+symptoms
+• Consider referral to 
+higher center for 
+further 
+investigations
+Sputum/GA/IS for 
+approved NAAT for 
+MTB
+MTB +ve
+Microbiologically 
+conﬁrmed TB case
+Rif resistance 
++ve follow 
+DRTB pathway
+• Look for signiﬁcantly enlarged peripheral LN & 
+test LN aspirate for MTB
+• Repeat NAAT with good sample/ alternative 
+sample (BAL/aspirate) as per feasibility
+• May seek review from a higher centre
+Rif resistance -ve 
+Give 1st line ATT
+MTB -ve or if repeat 
+test not feasible
+No alternative diagnosis 
+treat as clinically diagnosed 
+probable TB case
+PEDIATRIC TB  FURTHER WORK-UP ALGORITHM UNDER U-DST
+NAAT
+MTB  -ve
+Clinically diagnosed 
+TB case with no risk 
+factors for DRTB
+  MTB +ve
+  Treat with 
+standard 
+regime  
+2HRZE/4RHE
+Add Pyridoxine 
+10 mg/day 
+Rif resistance -ve
+Rif resistance +ve$
+Repeat NAAT
+FL-LPA  
+SL - LPA*
+Reinvestigate  
+for nonresponse 
+including  for 
+DRTB 
+Rif resistance -ve
+H Resistant (inhA and/or 
+KatG mutation)
+Eto resistance (inhA 
+mutation)
+FQ and/or SLI 
+Resistance
+ FL-LPA**
+No response  
+in 4 weeks   
+H Resistant
+Not detected
+Presumed  TB 
+cases
+WHEN TO 
+SUSPECT?
+ISONIAZID (H)
+RIFAMPICIN (R)
+PYRAZINAMIDE (Z)
+ETHAMBUTOL (E)
+7-15 mg/kg (maximum dose 300mg/day)
+10-20 mg/kg (maximum dose 600mg/day)
+30-40 mg/kg (maximum 2000mg/day)
+15-25 mg/kg (maximum 1500mg/day)
+TYPE OF PATIENTS
+Microbiologically conﬁrmed RS 
+Pulmonary TB
+2HRZE + 4HRE
+TB TREATMENT 
+REGIMENS
+Clinically diagnosed Pulmonary TB
+Drug sensitive previously treated TB 
+(recurrent, failure, treatment after 
+default)*
+*DR TB algorithm-DST
+WEIGHT 
+BAND
+Number of tablets (dispersible FDCs)
+HRZ
+50/75/15
+Continuation phase
+E
+100
+HR
+50/75
+E
+100
+4-7 kg
+8-11 kg
+12-15 kg
+16-24 kg
+25-29 kg
+30-39 kg
+1
+2
+3
+4
+3 + 1A*
+2 + 2A*
+1
+2
+3
+4
+3 
+2 
+1
+2
+3
+4
+3 + 1A*
+2 + 2A*
+1
+2
+3
+4
+3
+2
+Intensive phase
+• Consider steroids in miliary 
+TB with hypoxia, 
+Endobronchial TB
+• Prednisone dose 2 mg/kg 
+daily or Dexamethasone 0.6 
+mg/kg/day for 4 weeks
+• Reduce dose gradually over 
+next 4 weeks before stopping
+• Pyridoxine 10 mg/day for 6 
+months
+• Nutritional support
+• Treat co-morbid conditions: 
+HIV, SAM
+ABBREVIATIONS
+MONITORING
+  When to assess
+• 2 weeks: For adherence,  correct dose, combination & tolerance to drugs
+• Then every month till completion of treatment
+  What to assess
+• Appropriateness of therapy: 
+• Correct combination, acceptance/tolerance
+• Counsel about need to complete & not miss on doses (Inform, if doses are missed)
+• Response to therapy:
+• Clinical (symptoms, adverse effects, weight, dose revision)
+• X-ray at end of therapy
+• Do X-ray for worsening at any time OR slow resolution OR persistent symptoms at end of IP
+• NAAT is not appropriate follow up tool for monitoring progress of disease
+• Smear examination at end of treatment (to declare outcome)
+• Repeat microbiological test (smear, MGIT, NAAT) at end of IP & at end of therapy, if still 
+symptomatic or any deterioration/failure to respond
+• After treatment completion, follow up patients clinically at end of 6, 12, 18 & 24 months
+*A=Adult FDC (HRZE = 75/150/400/275; HRE = 75/150/275)
+MANAGING TREATMENT INTERRUPTIONS (NON-ADHERENCE)
+Interruption up to 4 weeks
+Resume therapy
+(Restart if missed within 1st 4 weeks)
+Reinvestigate for DRTB
+Rif resistance not detected
+Rif resistance detected
+Treat as MDRTB
+Retreat with 1st line drugs and
+Check for INH resistance and treat 
+• In case interruption happens in CP & on retrieval, the patient has 
+no clinical evidence of active disease & tests for DRTB are 
+negative, the remaining treatment course to be completed
+• Resons for interruption should always be evaluated & addressed 
+in all cases (Educate & address myths/fear or any intolerance)
+Interruption over 4 weeks
+Fibrocavitary shadows 
+Suggestive of TB
+Miliary Shadows 
+Suggestive of TB
+Hilar LN enlargement 
+Suggestive of TB
+Paratracheal LN Suggestive 
+of TB
+Pleural Effusion 
+Pleural ﬂuid for NAAT, 
+cytology, biochemistry 
+& Sputum/GA/IS for 
+NAAT for MTB
+Microbiologically 
+conﬁrmed TB case
+Straw colored, exudative 
+effusion
+MTB -ve
+MTB +ve
+MTB -ve
+MTB 
++ve
+$RR detected in new case with no risk factors for DRTB needs retesting if only 
+MTB detected is very low as it makes Rif resistance detection less reliable
+* SLLPA may be done directly if smear +ve else send for MGIT followed  by  
+SLLPA or  LC DST (Mfx 2.0, Km, Cm, Lzd)
+**LPA may be done directly if smear +ve else send for MGIT followed by  FLPA 
+to evaluate for  H (inhA and/ or KatG mutn) and Eto (inhA) resistance   
+ADA: Adenosine Deaminase
+BAL: Broncho-alveolar lavage
+CBNAAT: Cartidge-based Nucleic Acid 
+Ampliﬁcation test
+CECT: Contrast enhanced CT
+CP: Continuation phase
+CT: Computed tomography
+DRTB: Drug resistant TB
+DST: Drug sensitivity test
+EPTB: Extra-pulmonary TB
+ETO: Ethionamide
+FDC: Fixed dose combination
+FL-LPA: First line - Line probe assay
+FQ: Fluoroquinolones
+GA: Gastric aspirate
+H: Isoniazid
+HIV: Human Immunodeﬁciency virus
+HRZE: Isoniazid; Rifampicin; Pyrazinamide; Ethambutol
+IGRA: Interferon Gamma Release assay
+IS: Induced sputum
+LN: Lymph node
+MAC: Mid Arm Circumference
+MTB: Mycobacterium Tuberculosis
+NAAT: Nucleic acid ampliﬁcation test
+PPD: Puriﬁed Protein Derivative
+RIF: Rifampicin
+SAM: Severe acute malnutrition
+SLI: Second line injectables
+SL-LPA: Second line - Line probe assay
+TST: Tuberculin skin test
+USG: Ultrasonography
+ZN: Ziehl Neelson
+===== PAGE 10 =====
+Standard Treatment Workﬂow (STW) for the Management of
+PAEDIATRIC LYMPH NODE TUBERCULOSIS 
+ICD-10-A18.2
+WHEN TO SUSPECT?
+• Persistent enlargement of lymph node for >2 
+weeks in one or more areas in cervical/axillary 
+/inguinal regions 
+› Size > 2 cm or matted lymph nodes ± 
+chronic sinus
+• With/without associated systemic symptoms: 
+fever, cough, poor appetite, weight loss
+• With no evidence of recent scalp/skin lesions 
+of draining area
+DIAGNOSTIC
+CHEST X-RAY
+MATTED LN/COLD ABSCESS/SINUS
+• Aspirate pus from sinus or pus from 
+ﬂuctuating lymph node. 
+• If no pus, do FNAC
+• Send for NAAT, AFB smear, Cytopathology 
+• Send MGIT if indicated
+ABBREVIATIONS
+      REFERENCES
+Mtb or AFB detected
+Choose appropriate 
+regimen based on 
+NAAT result
+If chest x-ray abnormal: Get 
+Sputum /Induced sputum/GA 
+for NAAT and AFB
+TB is unlikely if: the lymphnodes are 
+few, small (< 2 cm) and are persistent 
+for a long time (months to years) 
+without any systemic symptoms 
+Peripheral Lymph node > 2cm in one or more sites
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+March/ 2022
+INVESTIGATIONS
+  Essential
+• Lymphnode aspirate:
+› Send for NAAT (also MGIT culture, 
+particularly if the patient is at risk of DRTB)
+› Smear for AFB 
+  Desirable
+• Lymphnode cytopathology (If NAAT and smear 
+negative)
+• Lymphnode Biopsy (Core/Excision) 
+• Chest X-ray
+• Hemogram with peripheral smear
+• Cytopathology
+Antibiotics Amoxycillin/ Amoxycillin- 
+Clavulanate are recommended (Avoid 
+Linezolid & quinolones)
+TREATMENT AND MANAGEMENT
+TREATMENT AND RESPONSE
+• Treatment should be started and follow-up should be 
+conducted as per NTEP guidelines
+• Treat with 2 HRZE + 4 HRE (standard doses) if new case & 
+RIfampicin resistance not detected or not known
+• If retreatment case or any other risk factor for DRTB, detailed & 
+swift investigations for DRTB are advised before starting 
+treatment
+• Disappearance of constitutional symptoms with decrement or  
+no increment in lymph node size suggests response to 
+treatment
+• Increment in lymph node size with disappearance of 
+constitutional symptoms may suggest paradoxical reaction, 
+provided drug resistance has been ruled out
+• Increment in lymph node size without disappearance of 
+constitutional symptoms suggests drug resistant TB/alternate 
+cause
+WHEN TO REFER TO AN EXPERT?
+• Diagnosis is not established with FNAC/NAAT 
+• Surgical facility is not available to do excision or core 
+biopsy
+• DR is suspected due to any reason including 
+non-response and the facility for DRTB testing are not 
+available
+• If there is any pointer towards possible malignancy e.g. 
+skin or mucosal bleed or signiﬁcant pallor or generalised 
+adenopathy irrespective of the size or associated 
+hepato-splenomegaly
+BCG LYMPHADENITIS
+• Age is usually < 2 years
+• Axillary and or supraclavicular lymphnode on the same 
+side as BCG vaccination (usually given on the left)
+• No systemic symptoms in immunocompetent children
+• Treatment:
+• Wait and watch if small
+• If large and suppurative, repeated aspiration or rarely  
+incision and drainage is required 
+*NAAT or AFB smear positivity can not differentiate between 
+BCG and MTB
+• 
+• Do not treat for TB based on only positive 
+mantoux test or FNAC suggestive of reactive 
+lymph node with negative NAAT/AFB on smear
+• Children with disappearance of constitutional 
+symptoms with no increase in lymphnode size at 
+the end of 6 months therapy, can be kept on 
+follow-up with no extension of therapy
+If no response
+AFB detected on smear and/or Mtb 
+detected on NAAT and/or suggestive 
+cytopathology like caseation or 
+epitheloid granuloma present 
+Excision/core biopsy if facility 
+available  and send for NAAT, AFB 
+smear, histopathology & TB culture
+AFB on smear/ positive NAAT/caseous 
+granuloma(if any of these positive)
+Refer or investigate appropriately. Excision 
+Biopsy may be needed
+Look if
+No
+Yes
+Yes
+Yes
+No
+No
+Review after 2 
+weeks
+1. National TB Elimination Programme, Central TB Division. Training modules for programme managers & Medical oﬃcers. Ministry of Health and Family Welfare, Government of India  accessed at 
+https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  on 24  February, 2022.
+2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB elimination programme, Central TB division, Ministry of Health and Family Welfare, 
+Government of India accessed at https://tbcindia.gov.in/showﬁle.php?lid=3590 on 10 February, 2022.
+AFB: Acid fast bacillus
+BCG: Bacille Calmette Guerin vaccine
+DR: Drug resistant
+FNAC: Fine needle aspiration cytology
+HRZE: Isoniazid; Rifampicin; Pyrazinamide; Ethambutol
+MGIT: Mycobacteria Growth Indicator Tube
+NAAT: Nucleic acid ampliﬁcation test
+NTEP: National TB Elimination Programmet
+TB: Tuberculosis
+===== PAGE 11 =====
+Standard Treatment Workﬂow (STW) for the Management of
+PAEDIATRIC OSTEOARTICULAR TUBERCULOSIS
+ICD-10-18.0
+DIAGNOSTIC ALGORITHM
+MANAGEMENT
+REFERENCES
+1. National TB Elimination Programme, Central TB Division. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India. 
+https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  Last access on 12 March, 2022.
+2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India 
+accessed at https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 12 March, 2022.
+3. Sharma SK, Ryan H, Khaparde S, Sachdeva KS, Singh AD, Mohan A, et al., Index-TB guidelines: guidelines on extrapulmonary tuberculosis for India, Indian J Med Res. 2017;145(4):448–6
+ABBREVIATIONS
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+March/ 2022
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+WHEN TO SUSPECT
+POTTʼS SPINE 
+(COMMONEST, 50% OF OSTEOARTICULAR TB)
+DACTYLITIS 
+(SHORT BONES)
+ARTHRITIS 
+(LARGE JOINTS-HIP/KNEE COMMONEST)
+• Insidious onset back pain for >6 weeks 
+(Commonest thoracic > lumbar >cervical) 
+• Localized/Referred root pain
+• TB Symptoms: Fever/anorexia/weight loss
+• CNS complications like Paraparesis 
+(20-50%), cauda equina syndrome, 
+paraspinal muscle wasting, severe pain
+• Examination: Local tenderness/deformity
+• Swelling of short tubular bones of 
+hands & feet (Proximal phalanx or 
+metacarpals of index/middle/ring 
+ﬁngers are commonly affected)
+• In children multiple or consecutive 
+bones are involved, compared to a 
+single bone in adults
+• May present without pyrexia or signs 
+of inﬂammation
+• Insidious onset joint pain, swelling
+• Monoarticular arthritis
+• Commonly associated with 
+pulmonary or lymph node TB 
+• 
+TREATMENT & MONTORING 
+• Start treatment for microbiologically /Lab confirmed TB and probable TB
+• Regimen : 2HRZE + 10HRE (Standard doses) + Pyridoxine 10 mg/day
+• Follow up every month during treatment & subsequently every 3 months: Pott’s 
+spine with X-ray or MRI & Tubercular dactylitis or arthritis with plain X-ray
+• Monitor on each visit : 
+a.  Symptomatic improvement, weight gain, side effects of medicines 
+b. Microbiology : sputum/GA if CXR abnormal at end of IP. Site samples like 
+aspiration of pus from lesions including psoas abscess (if worsening of 
+symptoms/poor response) 
+• Imaging: MRI/CT/X ray of affected parts: at end of treatment or early if worsening
+BOX A: Risk factors for TB
+• Contact history with TB case
+• Immunocompromised
+• HIV
+BOX B: Clinical manifestation of Spinal TB (STB) /TB arthritis (TBA)
+• Insidious onset back pain for >6 weeks (STB)
+• Spine deformity/Kyphoscoliosis/Gibbus/Paraplegia/Sensory loss/Autonomic 
+dysfunction (STB)
+• Insidious onset pain and swelling in joints for >6 weeks (TBA) 
+• TB Symptoms: Persistent Fever, Anorexia, Weight loss (>5% in last 3 months)
+Suspect if symptoms of STB/TBA present with/without constitutional symptoms of TB  (Box B) and/or risk factors of TB 
+• 
+• X-ray of Spine (AP/Lateral): May show end plate erosions, narrow 
+/collapsed joint space, reduced vertebral height, paravertebral 
+soft tissue shadow. Early stage X-ray may be normal 
+• X-ray joints (AP/Lateral): Erosions, sclerosis, calciﬁcation or 
+narrow joint space
+• USG abdomen for Iliopsoas Abscess
+• USG  joints for joint effusion and diagnostic aspiration
+• Chest X-ray, ESR, blood sugar, HIV 
+• Radiological ﬁndings s/o osteoarticular TB  and/or TB at additional site- can be labeled as clinically diagnosed 
+Osteoarticular TB
+• Refer patients to higher centre for biopsy (Percutaneous CT-guided biopsy-preferred  or open biopsy) of lesion for 
+cytopathology/ biopsy to conﬁrm diagnosis & DST and to rule out other diseases. (Laboratory conﬁrmed  osteoarticular 
+TB) (Risks and beneﬁts of obtaining a biopsy must be considered)
+• MRI Spine(100% sensitive): indicated in all cases: may show
+› Marrow edema
+› Destruction of intervertebral disc, adjacent vertebral bodies & 
+opposing end plates
+› Prevertebral, paravertebral and/or epidural abscesses 
+• MRI Joints: Synovial proliferation with periarticular picture s/o TBA
+• 
+• 
+ESSENTIAL
+• X-ray Spine 
+› In early stage X-ray may be normal
+› May show end plate erosions, joint space 
+narrowing/collapse, decreased vertebral 
+height, paravertebral soft tissue shadow
+• MRI Spine preferred, if not feasible do CT
+› Marrow edema
+› Destruction of intervertebral disc, 
+adjacent vertebral bodies & opposing 
+end plates
+› Pre/para vertebral or epidural abscess
+• Sputum/GA for NAAT, MGIT/LJ (if CXR 
+abnormal)
+• FNAC (if peripheral lymphnodes enlarged) 
+for Cytology, NAAT & MGIT/LJ
+DESIRABLE
+• Image guided (USG/CT)  aspiration of 
+abscess (if feasible) for NAAT & MGIT/LJ. 
+INVESTIGATION
+WHEN TO REFER 
+• Suspected osteoarticular disease if essential investigations are not 
+available
+• Diagnosis (microbiological or probable) not established by investigations
+• Surgery needed: imaging suggest compressive myelopathy, motor deficits
+• No improvement with appropriate treatment
+• DR TB : diagnosed or high suspiscion
+OTHER INFORMATION
+• In case of synovial fluid or cold abscess aspiration (against gravity), send 
+samples for confirmation of TB in following 3 ways 
+› Two dry slide for demonstration of AFB  (ZN staining) 
+› Two samples in formalin for histopathological examination
+› Two samples in saline for culture* followed by DST and/or NAAT
+• Confirmed cases to undergo HIV/blood sugar testing/parent counselling
+*MGIT/LJ (if MGIT not available) 
+Surgical Indications in Potts Spine
+• Progressive neurological deficit
+• Paraplegia of recent onset or severe paraplegia
+• Persistent pain with spinal instability
+• Spinal deformity-severe kyphotic deformity at presentation, or in 
+children (<10 years of age) at high risk of progression of kyphosis with 
+growth after healing of disease
+ESSENTIAL
+• Plain X-ray of involved parts 
+›  Diaphyseal expansile lesion
+›  Periosteal reaction is uncommon
+›  Healing is by sclerosis (usually 
+gradual)
+• X-ray ﬁlm of chest
+› Sputum/GA for NAAT & MGIT/LJ, if 
+CXR abnormal
+• FNAC (if peripheral lymphnodes 
+enlarged) for Cytology, NAAT & 
+MGIT/LJ 
+DESIRABLE
+• Image guided (USG/CT) aspirate from 
+involved bones for NAAT & MGIT/LJ. 
+ESSENTIAL
+• Plain X-ray: A triad of X-ray abnormalities 
+(Phemister's triad) includes
+› Peri-articular osteoporosis
+› Peripherally located osseous erosion
+› Gradual joint space narrowing
+• Early stage synovitis & arthritis imaging 
+may show wide joint space  due to effusion
+• Bony ankylosis development is rare in TB 
+arthritis in contrast to Pyogenic arthritis
+• USG/ MRI of joint
+• X-ray ﬁlm of chest
+• Sputum/GA for NAAT, MGIT(if CXR abnormal)
+• FNAC (if peripheral lymphnodes 
+enlarged) for Cytology, NAAT & MGIT/LJ
+DESIRABLE
+• Image guided (USG/CT) aspirate from 
+joint ﬂuid for NAAT & MGIT/LJ.
+Conﬁrm microbiologically in all cases, if possible, before ATT
+AFB: Acid fast bacillus
+AP: Antero-Posterior
+CT: Computed Tomography
+CXR: Chest X-ray
+DR: Drug Resistant TB
+DST: Drug Sensitivity Test
+ESR: Erythrocyte Sedimentation Rate
+FNAC: Fine Needle Aspiration Cytology
+GA: Gastric Aspirate
+HIV: Human Immunodeﬁciency Virus
+HRZE: Isoniazid; Rifampicin; Pyrazinamide; Ethambutol
+IP: Intensive Phase
+LJ: Lowenstein Jensen
+MGIT: Mycobacteria Growth Indicator Tube
+MRI: Magnetic Resonance Imaging
+NAAT: Nucleic Acid Ampliﬁcation Test
+s/o: Suggestive of
+STB: Spinal TB
+TBA: TB Arthritis
+USG: Ultrasonography
+ZN: Ziehl Neelson
+===== PAGE 12 =====
+• Fever with one or 
+more of the following
+› Headache
+› Vomiting
+› Seizures
+› Irritability/Lethargy/ 
+Drowsiness
+› Loss of function e.g. 
+recent onset deviation of 
+eyes/mouth  and/or 
+weakness of arm/leg 
+and/or altered mentation
+› Malaise, Anorexia, 
+Weight loss
+• Symptoms are usually 
+of 5 to 7 days duration 
+with insidious onset, 
+particularly with 
+history of exposure to 
+infectious TB in past 2 
+years
+Standard Treatment Workﬂow (STW) for the Management of
+PAEDIATRIC TUBERCULAR MENINGITIS  
+ICD-10-A17.0
+INVESTIGATIONS
+DIAGNOSTIC ALGORITHM 
+1.  National TB Elimination Programme, Central TB Division. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India 
+https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  Last access on 05 March, 2022.
+2. Guidelines for Programmatic Management of Drug Resistant Tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family 
+Welfare, Government of India https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 05 March, 2022.
+• Assessment of 
+sensorium*
+• Full/bulging anterior 
+fontanelle
+• Meningeal irritation- 
+Neck stiffness, Kernig’s 
+sign & Brudzinski’s sign
+• Examine eye, if feasible 
+for papillodema/ 
+choroid tubercles/ optic 
+atrophy
+• Cranial nerves
+• Motor system including 
+power, reﬂexes & 
+plantar responses
+• Peripheral lymph nodes
+• Chest examination for 
+signs of pulmonary 
+involvement
+*Use any standardized scale 
+including Glasgow Coma 
+scale/ AVPU scale 
+Essential
+• CBC
+• CSF examination 
+   › Cell count and differential 
+    › Sugar (with simultaneous blood sugar) 
+    › Protein
+    › NAAT* 
+    › MGIT culture
+    › Bacterial culture
+• HIV
+• Contrast enhanced CT scan of head 
+• CXR
+• Gastric lavage/ Induced sputum in 
+patients where CXR is abnormal 
+and CSF NAAT is negative
+*ICMR/NTEP approved NAAT test, use 3-5 ml 
+CSF if possible
+Desirable
+• MRI brain with contrast when 
+CECT head is not contributory
+ABBREVIATIONS
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+March/ 2022
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+Optional
+• CSF cryptococcal antigen
+• Contrast CT chest/abdomen to look for 
+extracranial sites of infection
+TREATMENT
+EXAMINATION
+• Cases should be managed at least at 
+a district hospital
+• Early referral to Medical College/ 
+higher centre to be considered if
+› Unresponsive child/rapid deterioration 
+indicating need for intensive care  
+› No diagnosis after initial evaluation
+› Surgical treatment needed
+› MDR TB meningitis
+› No improvement/deterioration after 
+2-4 weeks of treatment 
+• Need for ICU care
+SUSPECTED TBM? 
+• Immediate investigations
+• CBC, HIV
+• CECT head
+• CSF: Cell count including differential, CSF sugar (with 
+blood sugar), protein, NAAT, bacterial culture
+• CXR
+Criterion 1
+≥3 of the following
+• ≥5 days of symptoms
+• TLC < 15,000/ cumm
+• CSF WBC 10-500/ cumm
+• CSF sugar < 50% of 
+blood sugar
+• CSF lymphocytes >50%
+• Neuroimaging ﬁnding 
+of (one or more) :
+› Basal exudates
+› Hydrocephalus
+› Infarct
+› Tuberculoma
+Criterion 2- 2 or more risk factors for TBM
+• HIV infection
+• Severe acute malnutrition
+• Recent contact with infectious TB
+Criterion 3
+• Evidence of TB elsewhere
+AFB seen/CSF NAAT +ve 
+(Microbiologically 
+conﬁrmed TBM)
+Start treatment 
+2 or more criteria met
+Continue investigations & management for partially 
+treated bacterial meningitis 
+IF NOT BETTER
+•  Repeat LP after 48-72 hours 
+•  Expand search for TB elsewhere
+•  Consider MRI contrast if not done earlier 
+Yes
+Re-review criterion 1, 2 & 3 and see if  ≥ 2 criterion fulﬁlled
+Yes
+Continue 
+evaluation
+No
+No
+•  Does patient have falling CSF glucose/dropping sensorium?
+•  Have new focal deﬁcit?
+Yes
+No
+•  Treatment should be started & follow-up 
+to be done as per NTEP guidelines
+•  Anti TB drug regimen 
+› 2 HRZE and 10 HRE (in appropriate doses)
+› Pyridoxine 10 mg/day
+•  Corticosteroids
+› Prednisolone 2 mg/kg/day for 4 weeks & 
+then taper over 4 weeks*
+› Slower taper needed in some patients
+•  Other supportive therapy
+› Care of unconscious child
+› Nasogastric feeding, if indicated
+› Anti edema measures (mannitol/ 
+hypertonic saline/glycerol/ 
+acetazolamide)
+› Anticonvulsants, if seizures
+•  Surgical therapy, if indicated
+› External ventricular drain
+› VP shunt
+*Equivalent dose of another steroid formulation 
+may be used either injectable/oral
+NEUROIMAGING IN TB
+CECT showing
+•  Hydrocephalus 
+(ventricular dilatation)
+•  Thick basal exudates
+•  Tuberculoma
+WHEN TO SUSPECT?
+AFB: Acid-fast Bacillus
+CBC: Complete Blood Count
+CECT: Contrast Enhanced Computed Tomography
+CSF: Cerebro-spinal Fluid
+CT: Computed Tomography
+CXR: Chest X-ray
+HIV: Human Immunodeﬁciency Virus
+HRZE: Isoniazid; Rifampicin; Pyrazinamide; Ethambutol
+ICU: Intensive Care Unit
+LP: Lumbar Puncture
+MDR: Multi-drug Resistant
+MGIT: Mycobacteria Growth Indicator Tube
+MRI: Magnetic Resonance Imaging
+NAAT: Nucleic Acid Ampliﬁcation Test
+NTEP: National TB Elimination Programme
+TB: Tuberculosis
+TBM: Tubercular Meningitis
+TLC: Total Leucocyte Count
+VP: Ventriculo-peritoneal
+WBC: White Blood Cells
+REFERENCES
+===== PAGE 13 =====
+Adul t Extrapulmonary 
+Tuberculosis
+===== PAGE 14 =====
+Standard Treatment Workﬂow (STW) for the Management of
+ADULT ABDOMINAL TUBERCULOSIS
+ICD-10-A18.3
+FOLLOW UP
+EVALUATION FOR SUSPECTED ABDOMINAL TUBERCULOSIS 
+REFERENCES
+ABBREVIATIONS
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+March/ 2022
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+WHEN TO SUSPECT 
+PERITONEAL 
+INTESTINAL 
+ESOPHAGEAL
+GASTRO-DUODENAL
+PERIANAL
+HEPATO-BILIARY 
+PANCREATIC
+• Abdominal 
+distension
+• Pain abdomen
+• Fever
+• Recurrent intestinal 
+colic
+• Partial/ incomplete 
+intestinal obstruction
+• Chronic diarrhoea 
+• Weight loss
+• Palpable mass 
+abdomen 
+• Lower 
+gastrointestinal 
+bleeding
+• Dysphagia 
+• Odynophagia
+• Hematemesis
+• Constitutional 
+symptoms
+• Gastric outlet 
+obstruction
+• Gastrointestinal 
+bleed
+• Simple/ 
+Complex 
+peri-anal ﬁstula
+• Persistent 
+discharge
+• Fistulae which 
+recur after 
+multiple 
+surgeries
+• Abdominal pain 
+• Obstructive 
+jaundice 
+• Dilated 
+pancreatic or 
+bile duct with 
+(peri)-pancreatic 
+mass or cyst 
+• Constitutional 
+symptoms
+• FUO
+• Hepatomegaly 
+• Jaundice  
+• Elevated ALP 
+• SOL
+• Hepatic abscess
+Any organ in abdominal cavity, including gut lumen & peritoneum may be affected
+TREATMENT: 
+• Start treatment & follow-up as 
+per NTEP guidelines 
+• 1st line treatment for adults & 
+children with abdominal TB: 
+2HRZE/4HRE 
+• Extend duration of treatment in 
+cases of inadequate response 
+• Refer for surgical management  
+for complications [intestinal 
+obstruction (due to strictures), 
+perforation]. Consider 
+endoscopic dilatation for 
+treatment for accessible 
+strictures
+• Refer for biliary drainage in case 
+of Jaundice due to biliary 
+obstruction (hepatobiliary 
+obstruction/pancreatic TB)
+Deﬁnitive Abdominal TB
+(Microbiological positive, Caseating 
+granulomas) 
+Clinically Diagnosed Abdominal TB
+(Consistent clinical/radiological picture, 
+Elevated ascitic ADA, granuloma on his-
+tology, exclusion of differential diagnosis)
+Clinical Assessment (4 & 8 weeks)
+• No fever/pain, disappearance of abdominal distension, weight gain
+• Assess ATT induced hepatotoxicity with serial LFTs
+• 
+Assessment for clinically diagnosed cases
+• Peritoneal TB: Ultrasound for ascites (4-8 weeks)
+• Intestinal TB: Ileo-colonoscopy (8-12 weeks) 
+Complete ATT
+Refer 
+(Exclude MDR) 
+Refer 
+(Exclude alternative diagnosis) 
+Complete ATT
+• End of therapy: Document mucosal healing in colonic & upper GI TB 
+  • Imaging in small bowel disease to document healing 
+START ATT (2HRZE, 4HRE) 
+No 
+Improvement  
+at 8 weeks 
+Improvement + 
+Improvement + 
+No 
+Improvement
+Peritoneal TB 
+Gastrointestinal TB
+Pancreatic
+Hepatobiliary TB
+Perianal TB 
+Ascitic tap
+• Cytology (lymphocyte 
+predominance, absence 
+of malignant cells)
+• SAAG: <1.1 gram/dL
+• Culture, NAAT
+• Ascitic ADA: >39 U/L 
+Imaging
+• Ultrasound: Ascites, 
+lymph nodes, bowel 
+thickening, for tissue 
+acquisition for cytology & 
+microbiology
+• Imaging: 
+› CT or MR enterography (preferred): bowel 
+thickening, strictures, necrotic LN 
+› CT chest may also be done 
+• Endoscopic biopsies: UGIE for 
+esophageal/gastroduodenal/ileo-colonoscopy 
+for intestinal TB is mandatory to acquire tissue
+• Histology: Caseating granuloma speciﬁc; 
+conﬂuent granuloma & ulcers lined by 
+histiocytes suggestive 
+• Microbiology: Culture, NAAT
+• Barium studies: if endoscopy/CT unavailable
+• Uncommon 
+• Imaging: MRI 
+pelvis/Endoanal 
+ultrasound/EUS 
+• Tissue acquisition 
+for histology & 
+microbiology 
+• Malignancy more 
+important concern 
+• Needs imaging/ 
+Endoscopic 
+ultrasound guided 
+tissue acquisition
+• Refer to higher 
+centre 
+If diagnosis unclear
+Refer for Laparoscopy
+If diagnosis unclear
+Refer for further evaluation (differentiating Crohn’s disease is challenging)
+ Trial of Anti tubercular therapy with careful follow-up 
+• 
+1. National TB Elimination Programme, Central TB Division. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India. https://tb-
+cindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  Last access on 08 March, 2022.
+2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, 
+Government of India accessed at https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 08 March, 2022.
+HIV & blood sugar test should be done in all suspected patients as per NTEP 
+guidelines
+ADA: Adenosine Deaminase
+ALP: Alkaline phosphatase
+ATT: Anti-Tubercular treatment
+CT: Computed Tomography
+EUS: Endoscopic ultrasound
+FUO: Fever of Unknown Origin
+GI: Gastro-intestinal
+HRZE: Isoniazid; Rifampicin; 
+             Pyrazinamide; Ethambutol
+LFT: Liver function tests
+MDR: Multi-drug resistance
+MR: Magnetic Resonance
+Mtb: Mycobacterium Tuberculosis
+NAAT: Nucleic Acid Ampliﬁcation Test
+NTEP: National TB Elimination
+             Programme
+Rif: Rifampicin
+SOL: Space occupying Lesion
+SAAG: Serum Ascites Albumin Gradient
+UGIE: Upper gastrointestinal endoscopy
+===== PAGE 15 =====
+Standard Treatment Workﬂow (STW) for the Management of
+ADULT LYMPH NODE TUBERCULOSIS  
+ICD-10-A18.2
+• Swelling (>1 cm) in neck, armpit or groin (>2 cm) +/- redness, ﬂuctuation, sinus 
+discharge
+• May or may not be associated with fever, weight loss, night sweats or cough
+• History of similar swelling in the past / past history of tuberculosis
+• History of contact with a patient with a diagnosis of TB
+DIAGNOSTIC ALGORITHM
+ABDOMINAL/MEDIASTINAL (INACCESSIBLE)
+ABBREVIATION
+REFERENCES
+Send for NAAT#
++ve
+FNAC / LN aspirate
+Lymphnode enlargement > 1cm ± systemic symptoms*
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+March/ 2022
+WHEN TO SUSPECT?
+1. National TB Elimination Programme, Central TB Division. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India.   
+https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  Last accessed on 11 March, 2022.
+2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India. 
+https://tbcindia.gov.in/showﬁle.php?lid=3590 Last accessed on 11 March, 2022.
+3. Gaikwad P, Samuel VM, Rupali P. Tb or not Tb. Paradoxical response and the role of selective lymphadenectomy in tuberculous cervical lymphadenitis. Indian J of Applied Research, October 2016; Vol 6(10): 40-43.
+4. Alsultan A, Peloquin CA. Therapeutic drug monitoring in the treatment of tuberculosis: an update. Drugs, 2014 Jun; 74(8):839-54. Erratum in: Drugs. 2014 Jun; 74(9):2061. 
+COMPLICATIONS
+• Abscess formation
+• Rupture may lead to sinus formation
+REFER TO HIGHER CENTRE IF
+• Non responders
+• Needs treatment for Drug Resistance
+• Large Nodal Mass/Abscess requiring 
+surgical intervention
+• 
+-ve
+Treat as LN TB
+LN biopsy (refer if indicated)
+LN tissue for
+• NAAT
+•  Cultures$/ LPA
+Send for NAAT#
++ve
+Sputum / induced sputum
+-ve
+Treat as LN TB
+Refer for FNAB 
+Tissue for
+• NAAT
+•  Cultures/ LPA
+*Tender LN, ﬂuctuation, pain, fever, weight loss, night sweats
+#Xpert/TrueNat/ ICMR or CTD approved test
+$MGIT/LJ 
+ASSESS RESPONSE TO THERAPY AT 3-4 MONTHS
+• Resolution: Decrease in size of LN with 
+settling of systemic symptoms 
+• Delayed response -Paradoxical reaction: 
+Increase in size of LN or new signs of 
+inﬂammation (up to 3 months of starting 
+treatment) OR appearance of new LN at  
+same/other site
+• May require tissue cultures, if not done, to 
+rule out treatment failure/resistance
+• Therapeutic drug monitoring to ensure 
+adequate drug levels
+• If cultures reveal susceptible TB it is likely 
+due to paradoxical worsening: May require 
+anti-inﬂammatory agents (inaccessible)/ 
+surgical removal (accessible)
+Response to therapy at 3 months
+Yes
+No
+Symptom resolution
+Continue ATT
+Increase in size of LN ± 
+signs of inﬂammation
+Constitutional 
+symptoms persist
+Check old culture report 
+Send new cultures if not 
+available
+R/o alternate 
+diagnosis
+Susceptible TB
+Drug resistant TB
+Paradoxical 
+worsening
+Therapeutic drug 
+monitoring
+Refer to higher centre
+Refer to DOTS 
+plus centre
+ATT: Anti Tubercular Treatment
+BCG: Bacille Calmette Guerin
+CTD: Central TB Division
+DOT: Directly Observed Treatment  
+           Short-course
+LPA:   Line Probe Assay
+MGIT: Mycobacterial Growth Indicator  
+            Tube  
+MTB:   Mycobacterium Tuberculosis
+NAAT: Nucleic Acid Ampliﬁcation Test
+NTEP: National TB Elimination 
+             Programme
+PCR: Polymerase Chain Reaction
+TB: Tuberculosis
+Treatment : As per NTEP Guidelines
+BCG LYMPHADENITIS
+• Age is usually < 2 years
+• Axillary and/or supraclavicular LN on same side as BCG 
+vaccination (usually given on left)
+• No systemic symptoms in immunocompetent children
+• Treatment:
+• Wait & watch if small
+• If large & suppurative, repeated aspiration or rarely  
+incision & drainage is required 
+NAAT/AFB smear positivity can not differentiate between BCG & MTB
+FNAB: Fine Needle Aspiration Biopsy
+FNAC: Fine Needle Aspiration  
+              Cytology
+LJ: Lowenstein Jensen
+LN: Lymph Node
+WHEN TO 
+SUSPECT?
+===== PAGE 16 =====
+Standard Treatment Workﬂow (STW) for the Management of
+ADULT MUSCULOSKELETAL TUBERCULOSIS
+ICD-10-A18.0
+• Persistent localized pain in spine region 
+>6 weeks, night pains
+• Local tenderness/cold abscess
+• Recent onset deformity in the back
+• Recent neurological deﬁcit (better to 
+refer*)
+• Persistent heaviness around the 
+waist/Girdle pain
+• Fever, cough, weight loss & night pains
+• History of close contact with TB
+DIAGNOSTIC ALGORITHM
+ABBREVIATIONS
+REFERENCES
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+March/ 2022
+SPINE TUBERCULOSIS
+1. National TB Elimination Programme, Central TB Division. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India   
+https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540 Last accessed on 10 March, 2022.
+2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, 
+Government of India https://tbcindia.gov.in/showﬁle.php?lid=3590 Last accessed on 10 March, 2022.
+TREATMENT
+AFB: Acid-fast Bacillus
+ESR: Erythrocyte Sedimentation Rate
+LFT: Liver Function Tests
+ATT: Anti-Tubercular Treatment
+CRP: C-Reactive Protein
+HIV: Human Immunodeﬁciency Virus
+HPE: Histopathological examination
+LPA: Line Probe Assay
+NTEP: National TB Elimination Programme
+TB: Tuberculosis
+OTHER JOINTS/BONES
+WHEN TO 
+SUSPECT?
+• Persistent localized pain & swelling >6 
+weeks
+• Mono-articular joint involvement
+• Discharging sinus (+/-)
+• Fluctuant swelling with or without 
+inﬂammation
+• Painful restriction of involved joint 
+movements
+• Wasting around the area
+• Fever, cough, weight loss & night pains
+• History of close contact with TB
+*Refer to higher centre where advanced diagnostic, & therapeutic facilities including surgical procedures are 
+available.
+NAAT sensitive to 
+Rifampicin: Start 4 drug 
+ﬁrst line ATT
+GeneXpert resistant to 
+Rifampicin: refer*/culture for TB 
+and sensitivity to other drugs
+TB +ve on any test
+TB -ve on all tests
+Index of suspicion 
+high ESR, CRP raised: 
+Refer*
+Index of suspicion 
+low CRP normal:
+Reassurance
+Clinical symptoms not improving
+ESR, CRP increasing: Refer*
+?Suspected drug resistance
+• Clinical symptoms improvement
+• CRP decreasing continue for standard 12 months regime
+• Intensive 4 drug regime (not more than 4 months)
+• Stop ATT after 12 months if all three parameters clinical, Lab(ESR, CRP) & 
+radiological return to normal
+• In case of spine decision to stop ATT to be taken by evaluating healed status on 
+contrast MRI
+• Mildly elevated ESR, CRP (non speciﬁc tests) can be ignored
+• Follow up every month with CRP, LFT during intensive phase
+• Follow up every 3 months during continuation phase with CRP/LFT
+• On treatment worsening of symptoms
+› Early (<3 months): Paradoxical
+› Late (>4 months): ?drug resistance
+• Any aberrance in course such as appearnce of nerual deﬁcit: Refer*
+Treatment should be started & follow-up should be conducted as per NTEP guidelines
+The following algorithm provides additional guidance for follow-up
+KFT: Kidney Function Tests
+USG: Ultrason bography
+MRI: Magnetic Resonance Imaging
+Findings S/o TB
+• X-ray ﬁndings(spine): 
+› Regional Osteopenia
+› Decreased/obliterated disc space
+› Vertebral erosions +/- reduced vertebral height
+› Paravertebral shadow
+• MRI ﬁndings (Spine):
+› Contagious VB involvement with relatively preserved disc
+› Pre & paravertebral septate collection (Abscess)
+› Epidural encroachment  +/- intraosseous abscess
+• X-ray & MRI Finding (extraspinal):
+› Regional osteoporosis with bone destruction on X-rays
+› Inﬂammation of bone(T1WI & T2WI) +/- abscess on MRI
+Features s/o TB
+Presumptive TB
+In case of psoas abscess or 
+soft tissue abscess: USG 
+guided biopsy, bone/joint 
+biopsy (open or percutaneous)
+Biopsy facilities not 
+available: Refer 
+Lesion not accessible 
+for biopsy : Refer* 
+Send samples for: Gram staining & Culture 
+sensitivity, AFB staining, HPE, NAAT, Solid & 
+liquid mycobacterium culture, LPA if feasible
+ESR, CRP, LFT, 
+KFT, HIV
+Imaging : X-rays spine & 
+chest, (MRI, if feasible)
+VB: Vertebral body
+WNL: Within Normal Limits
+Obliterated disc 
+space & bone loss 
+in X-rays
+MTB +ve
+MTB -ve
+Start ATT
+Refer to higher centre
+T1WI and T2WI images 
+bone edema with VB 
+destruction
+T2WI septate 
+pre/para 
+vertebral abscess 
+in MRI
+Paravertebral 
+shadow
+===== PAGE 17 =====
+Standard Treatment Workﬂow (STW) for the Management of
+ADULT PERICARDIAL TUBERCULOSIS
+ICD-10-A18.84
+Constrictive pericarditis: Clinical 
+signs for recognition include 
+• Kussmaul's sign (lack of an 
+inspiratory decline in jugular venous 
+pressure) 
+• Elevated & distended jugular veins 
+with a prominent Y descent (second 
+inward deﬂection of internal jugular 
+pulse due to diastolic inﬂow of blood 
+into the right ventricle)
+• Pericardial knock (rare)
+SYMPTOMS
+• Cough, fever, breathlessness or 
+pleuritic chest pain
+• May be associated with weight loss, 
+night sweats or difﬁculty lying 
+down
+• Past history or a history of contact 
+with a patient with a diagnosis of 
+tuberculosis 
+• Examination reveals tachycardia, 
+increased jugular venous pressure, 
+hepatomegaly, ascites, & peripheral 
+edema 
+• A pericardial friction rub and 
+distant heart sounds present on 
+cardiovascular examination
+• If clinical picture +/- heart US 
+suggest pericarditis or pericardial 
+effusion refer for echo-cardiogram
+DIAGNOSIS
+CXR & ECG
+SUSPICION OF PERICARDIAL TUBERCULOSIS
+Cardiomegaly or Pericardial 
+calciﬁcation 
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+March/2022
+Cardiac tamponade: Clinical 
+signs include 
+• Sinus tachycardia
+• Hypotension with a narrow pulse 
+pressure
+• Elevated JVP jugular venous 
+pressure
+• Mufﬂed heart sounds
+• Pulsus paradoxus (a decrease in 
+systolic blood pressure by >10 
+mmHg on inspiration)
+• Ascites
+Other complications:
+• Myopericarditis: Abnormal ejection 
+fraction with evidence of myocarditis 
+and pericarditis (elevated cardiac 
+enzymes & ST elevation on ECG)
+• Effusive constrictive pericarditis: 
+Mixed clinical picture. Main clue is 
+elevated JVP clinically & right atrial 
+pressure on ECHO in spite of removal 
+of pericardial ﬂuid
+  Essential tests: 
+• Chest X-ray
+• ECG
+• Echocardiogram
+  Desirable: 
+• Cardiac enzymes
+• CT/MRI of Thorax
+• Pericardiocentesis
+• Pericardial biopsy
+INVESTIGATION
+COMPLICATIONS
+WHEN TO SUSPECT
+ABBREVIATION
+MANAGEMENT
+TREATMENT 
+• Antitubercular therapy is advised as per NTEP
+• Steroids are recommended in large pericardial 
+effusions, prominent pleocytosis & pericardial ﬂuid 
+with high inﬂammatory markers or early 
+constriction
+• Give Prednisolone 60 mg/day for 4 weeks, 30 
+mg/day for 4 weeks, 15 mg/day for 2 weeks &
+ 5 mg/day for 1 week
+• Total duration of systemic steroids is 11 weeks
+NON RESPONSE TO STEROIDS & ATT 
+• Should prompt a referral to a specialist center for 
+conﬁrmation of diagnosis
+• Should prompt an evaluation for alternative causes of 
+effusio-constrictive pericarditis: viral infections, 
+systemic lupus erythematosus, primary effusion 
+lymphomas or pericardial malignancies
+• Non response of cardiac symptoms to anti-tuberculous 
+therapy cardiac surgical evaluation may be required
+ADA: Adenosine Deaminase
+ATT: Antituberculous Therapy
+CXR: Chest X-ray
+ECG: Electrocardiogram
+ECHO: Echocardiogram
+JVP: Jugular Venous Pressure
+NTEP: National Tuberculosis Elimination Programme
+TB: Tuberculosis
+CXR normal, ECG: ST elevation
+CXR & ECG Normal
+ECHO ± CT thorax
+Pericardial effusion
+Constrictive physiology + 
+pericardial thickness >4 mm 
+Pericardiocentesis
+Pericardial ﬂuid
+- TC, DC, LDH, sugar, protein
+- ADA, TB NAAT
+- AFB C/s
+Exudate + TB NAAT +ve 
+OR  Exudate ± ADA ≥ 40 U/L
+Likely Pericardial TB
+Start ATT
+ATT + steroids
+Response at 11 weeks
+Refer for pericardiectomy
+Pericardial tissue for TB NAAT,
+AFB C/s, Histopathology
+Granulomas ± caseation 
+TB NAAT +/-
+Exudate with pleocytosis 
+but TB NAAT –ve
+OR ADA <40 U/L
+HIV
+Look for features 
+of lymphoma
+R/o viral 
+pericarditis
+Symptomatic 
+treatment
+Therapeutic 
+trial of ATT
+Look for alternate diagnosis
+Stop steroids but 
+continue ATT
+Yes
+No
++ve
++ve
+- ve
+- ve
+REFERENCES
+Continue ATT and check response
+1. National TB Elimination Programme, Central TB Division. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India  accessed at 
+https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540 Last access on 15 March, 2022.
+2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, 
+Government of India  https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 15 March, 2022.
+3. Nahid P, Dorman SE, Alipanah N, et al. Oﬃcial American Thoracic Society/Centers for Disease Control and Prevention/Infectious Diseases Society of America Clinical Practice Guidelines: Treatment 
+of Drug-Susceptible Tuberculosis. Clin Infect Dis. 2016 Oct 1;63(7):e147-e195. doi: 10.1093/cid/ciw376. Epub 2016 Aug 10.
+===== PAGE 18 =====
+Standard Treatment Workﬂow (STW) for the Management of
+ADULT PLEURAL TUBERCULOSIS
+ICD-10-A15.6
+WHEN TO 
+SUSPECT?
+HISTORY
+• Fever
+• Pleuritic chest pain
+• Cough
+• Breathlessness
+• Anorexia
+• Weight loss
+• History of TB contact
+EXAMINATION
+• Dullness to percussion 
+• Decreased/absent 
+breath sound
+ESSENTIAL
+• CXR (to conﬁrm pleural 
+effusion)
+• Sputum for AFB/NAAT
+• Refer immediately for pleural 
+tap
+• Thoracentesis 
+(ultrasound-assisted)
+• Pleural ﬂuid analysis : 
+› Cell count (total and differential)
+› Protein
+› Glucose
+› Gram stain
+› Bacterial cultures
+› Stain for acid-fast bacilli
+› Adenosine deaminase (ADA)
+› NAAT
+› Cytology evaluation
+ABBREVIATIONS
+MANAGEMENT
+INVESTIGATIONS
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+March/ 2022
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+DIAGNOSTIC
+DESIRABLE
+• CT chest (before 
+pleural biopsy)
+• Pleural biopsy 
+(image-guided/thorac
+oscopic) (If diagnosis 
+is uncertain)
+• Histopathology 
+• MGIT
+Pleural effusion
+Yes
+Sputum examination and 
+thoracentesis
+Alternate etiology: 
+transudative, exudative 
+(bacterial, malignancy)
+Treat accordingly
+Sputum or pleural ﬂuid 
+positive for AFB or NAAT
+Pleural ﬂuid ADA
+40-69 U/L
+< 40 U/L
+≥70 U/L
+Pleural biopsy
+Treat based on results of 
+biopsy and microbiological 
+examination
+Age <40 years, fever, non-smoker, 
+alternate etiology unlikely
+Initiate empiric anti-TB therapy
+If no response in 4 weeks
+Initiate empiric anti-TB 
+therapy
+Start anti-TB treatment
+No
+No
+Yes
+TREATMENT AND RESPONSE
+• As per NTEP
+• Therapeutic pleural tap can be done under 
+ultrasound assistance if the effusion is large, and 
+the patient is breathless
+WHEN TO REFER?
+• Facility for ultrasound assistance is not available
+• Diagnosis is not established after thoracentesis and 
+facilities for pleural biopsy is not available
+• Drug-resistant TB is detected: according to NTEP
+• Worsening pleural effusion on follow up
+FOLLOW UP
+• Most patients who respond to treatment will have 
+improvement in their general condition by 2 
+weeks, and signiﬁcant improvement in pleural 
+effusion by 4-8 weeks 
+• Disappearance of constitutional symptoms with 
+decrease in pleural effusion suggests 
+responsiveness to treatment
+• Increase in pleural effusion can suggest 
+› Paradoxical reaction or 
+› Drug-resistant TB or
+› Alternative etiology
+• A follow up CXR at 4-8 weeks after starting ATT is 
+useful to assess progress
+      REFERENCES
+1. National TB Elimination Programme, Central TB Division. Training modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India  
+https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  Last access on 11 March, 2022.
+2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, 
+Government of India. https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 11 March, 2022.
+3. Sharma SK, Ryan H, Khaparde S, et al. Index-TB guidelines: Guidelines on extrapulmonary tuberculosis for India. Indian J Med Res. 2017;145(4):448-463. doi:10.4103/ijmr.IJMR_1950_16
+4. Lo Cascio CM, Kaul V, Dhooria S, Agrawal A, Chaddha U. Diagnosis of tuberculous pleural eﬀusions: A review. Respir Med. 2021;188:106607. doi:10.1016/j.rmed.2021.106607.
+5. Light RW. Update on tuberculous pleural eﬀusion. Respirology. 2010 Apr;15(3):451-8. doi: 10.1111/j.1440-1843.2010.01723.x.
+AFB: Acid-fast Bacilli
+CT: Computed Tomography
+CXR: Chest Radiograph
+MGIT: Mycobacterial Growth Indicator Tube
+NAAT: Nucleic Acid Ampliﬁcation Test
+NTEP: National Tuberculosis Elimination Programme
+TB: Tuberculosis
+ATT: Anti Tubercular Treatment
+ADA: Adenosine Deaminase
+===== PAGE 19 =====
+• Fever (Duration of 5 days or more#†)
+• Headache & Vomiting
+• Altered sensorium 
+• Cranial nerve palsy
+• Hemiparesis/any limb weakness
+• Seizures
+• Neck pain and stiffness
+• Constitutional symptoms 
+• Active TB elsewhere 
+• Past history of TB & ATT
+• Contact with TB patient
+• HIV seropositivity
+• Low socio-economic status
+• High endemic area 
+Standard Treatment Workﬂow (STW) for the Management of
+ADULT TUBERCULAR MENINGITIS
+ICD-10-17.0
+      REFERENCES
+ABBREVIATIONS
+SUSPECT TBM WITH 
+FOLLOWING CLINICAL FEATURES
+ ALWAYS ENQUIRE FOR 
+ASSOCIATED FEATURES
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+March/ 2022
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+Refer to a centre where facility of evaluation (at least Lumbar puncture & CT scan) is available.
+IF TBM SUSPECTED
+CLINICAL HISTORY & EXAMINATION
+IMAGING
+CSF
+• Symptoms type & duration, onset & 
+progression 
+• Headache, altered sensorium, focal 
+deficits
+• Neck rigidity, Kernig’s sign
+• Cranial nerve palsy 
+• Fundus examination - papilledema
+• CBC, ESR, CRP
+• LFT, RFT, Electrolytes
+• Blood sugar, HIV
+• Chest X Ray- PA view
+• USG whole abdomen 
+• Mantoux (optional)
+LABORATORY EVALUATION  
+• NCCT/CECT head- Preferred as 
+initial investigation
+• MRI brain (and spine if 
+indicated) in selective cases
+• Mandatory-  Should be sent for 
+essential analysis (Box 1)
+• Prudent to perform CT head prior to 
+CSF in presence of papilledema  & /or 
+focal deficits
+EVALUATION AT CENTRE OF CARE 
+Hydrocephalus and raised ICP: Worsening of headache with 
+vomitings and/or altered sensorium 
+Optico-chiasmatic arachnoiditis: Complaints of vision loss in one or 
+both eyes with or without headache
+Myelitis and or arachnoiditis: Development of paraparesis or 
+quadriparesis with/without sensory disturbances, bladder 
+involvement
+Epidural abscess/Pottʼs spine: Complaints of back pain and/or 
+weakness in one/ both lower limbs/ bladder/ bowel disturbances 
+Tuberculoma: Seizures, new onset focal focal deﬁcits, worsening 
+headache 
+Seizures: Consider tuberculoma/electrolyte or metabolic 
+imbalance/ cerebral infarction  
+Cerebral infarction and stroke: Sudden onset weakness of one half 
+of body, new onset confusion, altered mental status, seizures
+Hyponatremia, SIADH: Persistent or worsening mental status 
+CSF FINDINGS IN TBM AND OTHER MENINGITIS
+ MENINGITIS 
+TYPE
+CELL COUNT
+PREDOMINANT CELL TYPE
+PROTEIN
+SUGAR
+SPECIFIC TESTS FOR 
+CONFIRMATION
+Tubercular
+Pyogenic
+Fungal
+Viral 
+Usually <500
+In thousands
+Variable 
+50-500
+Lymphocytic  
+Neutrophilic in some acute cases
+Neutrophilic
+Lymphocytic 
+Lymphocytic
+High
+Moderately High
+High
+Normal to 
+marginally high 
+Low
+Very low 
+Low
+Normal
+AFB smear & culture
+NAAT*ф
+Gram stain, culture 
+India Ink, Fungal Culture, 
+Cryptococcal antigen
+PCR for speciﬁc virus
+ANTI-TUBERCULAR TREATMENT
+• Intensive Phase: 2 months of RHZE or RHZS
+• Continuation phase: 3 drugs: RHZ# for at least 10 
+months*
+MANAGEMENT
+STEROIDS
+• Preferably Dexamethasone 0.4 mg/kg/day 
+intravenously in 3-4 divided doses during hospital 
+stay 
+• If not feasible, give oral Dexamethasone 
+0.4 mg/kg/day in divided doses or oral Prednisolone 
+1 mg/kg/day in single morning dose
+• Discharge on oral steroids on tapering doses for a 
+total duration of 8-12 weeks
+• Regular follow up is 
+essential every month for at 
+least first 3 months & can be 
+increased thereafter till 
+treatment is stopped
+• Monitor liver function tests 
+& any other features of drug 
+toxicity
+• Observe for clinical 
+improvement or any 
+deterioration
+• Closely observe for 
+development of any 
+complications
+FOLLOW UP 
+SUSPECT COMMON COMPLICATIONS
+*treatment duration may be increased in some cases as per the 
+clinician decision
+#This is as per strong recommendations of concerned specialty 
+experts in view of high toxicity of Ethambutol on TBM. These 
+recommendations have been sent to NTEP
+*A negative NAAT result does not rule out TBM. The decision to give ATT should be based on clinical features and CSF proﬁle. 
+фNAAT: Xpert/TrueNat
+1. Thwaites G, Fisher M, Hemingway C, Scott G, Solomon T, Innes J; British Infection Society. British Infection Society guidelines for the diagnosis and treatment of tuberculosis of the central nervous system in adults and children. J Infect. 2009;59:167-87. 
+2. Thwaites GE, Chau TT, Stepniewska K, Phu NH, Chuong LV, Sinh DX, White NJ, Parry CM, Farrar JJ. Diagnosis of adult tuberculous meningitis by use of clinical and laboratory features. Lancet. 2002;360:1287-92. 
+3. Vibha D, Bhatia R, Prasad K, Srivastava MV, Tripathi M, Kumar G, Singh MB. Validation of diagnostic algorithm to diﬀerentiate between tuberculous meningitis and acute bacterial meningitis. Clin Neurol Neurosurg. 2012;114:639-44.
+4. Modi M, Prabhakar S. Fever and altered sensorium. In Singh MB, Bhatia R eds. Emergencies in Neurology. 2nd edition. 2021. 91-106.
+5. INDEX-TB guidelines. https://tbcindia.gov.in/showﬁle.php?lid=3245 Last access on 05/03/2022.
+#This is to increase sensitivity for diagnosis of TBM. The duration could be variable from days to weeks to months.
+†Clinical judgement & evaluation of other conditions is also required as fever can be associated with headache in 
+other medical conditions. Delaying work up for meningitis is not recommended.
+• Cell count & type
+• Protein 
+• Sugar (& Correspon-
+ding blood sugar)
+• NAAT
+• Grams stain
+• Bacterial culture
+• AFB stain
+• AFB culture/sensitivity
+• India Ink**
+• Cryptococcal antigen**
+01
+ESSENTIAL
+02
+DESIRABLE
+• Fungal smear & culture
+• Cytopathology# 
+03
+*CSF samples should be sent to the lab as soon as possible for examination of cells, protein, sugar and cytology.
+**Cryptococcal meningitis should be excluded wherever possible as it is a close differential diagnosis of TBM. 
+#In ideal settings, it may be prudent to exclude a diagnosis of carcinomatous meningitis.
+†Especially in patients with HIV.
+CSF EVALUATION* 
+Basal exudates and Hydrocephalus
+Tuberculomas
+COMMON NEUROIMAGING FINDINGS IN TBM 
+Infarction
+Arachnoiditis
+Pott’s spine 
+ATT: Antitubercular therapy
+CBC: Complete Blood Count
+CECT: Contrast Enhanced CT
+CRP: C Reactive Protein
+CSF: Cerebrospinal Fluid
+E: Ethambutol
+ESR: erythrocyte sedimentation rate
+H: Isoniazid
+ICP: Intracranial pressure
+LFT: Liver function tests
+MRI: Magnetic resonance imaging
+NAAT: Nucleic Acid Ampliﬁcation Test
+NCCT: Non-contrast CT
+NTEP: National TB Elimination Programme
+PCR: Polymerase Chain Reaction
+R: Rﬁmapicin
+RFT: Renal function tests
+S: Streptomycin
+SIADH: Syndrome of inappropriate antidiuretic hormone
+TBM: Tubercular meningitis
+Z: Pyrazinamide
+OPTIONAL
+• Wet mount
+• VDRL
+• Toxoplasma PCR†
+• Viral PCR
+If some tests are not available at site, 
+store sample in sterile container, keep in  
+refrigerator & transport in icebox to other 
+facility
+===== PAGE 20 =====
+Standard Treatment Workﬂow (STW) for the Management of
+CUTANEOUS TUBERCULOSIS
+ICD-A18.4
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+March/2022
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+1. National TB Elimination Programme, Central TB Division. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India 
+https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540 Last access on 15 March, 2022.
+2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India 
+https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 15 March, 2022.
+OTHER FEATURES
+• Extracutaneous involvement  
+• Lymph node & lungs involvement
+• Other organ systems involvement 
+(bones, GIT & CNS)
+WHEN TO SUSPECT
+• Presence of ulcer or discharging 
+sinus over lymph node, bone & 
+joints
+• Persistent asymptomatic reddish/ 
+reddish brown lesion of >6 months 
+duration which may show scarring
+• Persistent warty or verrucous 
+lesion of >6 months duration
+CASE DEFINITION
+A) Conﬁrmed case: 
+› M.tuberculosis complex 
+identiﬁed by either culture or 
+NAAT or histology shows typical 
+morphology 
+› Full course of ATT which led to 
+complete clearance of lesions 
+B) Probable case:
+› Typical skin lesion with no 
+positive features/investigation as 
+mentioned above (A)
+INVESTIGATIONS
+• Histopathology: Granulomas 
+with epithelioid histiocytes & 
+Langerhans - type giant cells 
+• FNAC: If indicated
+• IGRA/PCR: Not 
+recommended for diagnosis
+Skin biopsy* for histopathology ± culture + CXR
+Refer to dermatologist with expertise in cutaneous TB
+Histology diagnostic 
+and/or culture +ve
+Treat for cutaneous TB
+Positive (often strong)
+Negative
+Do not Treat
+Histology equivocal 
+and culture -ve
+Histology negative & 
+culture -ve
+• Examination:
+› Lymph node to be examined (FNAC)
+ › Other organ system can be done if 
+indicated
+• Essential: 
+› Chest X-ray 
+› FNAC from the indurated part of lesion
+• Desirable:
+› Histopathology 
+› Culture from biopsy sample (Not swab)
+• Primary Inoculation tuberculosis
+• Tuberculosis verrucosa cutis
+• Lupus vulgaris
+• Scrofuloderma
+• Acute miliary tuberculosis
+• Oriﬁcial tuberculosis 
+• Metastatic tuberculous
+• Abscess (tuberculousgumma)
+• Normal primary complex–like reaction
+• Postvaccination
+• Perforating regional adenitis 
+• Lichen scrofulosorum
+• Papulonecrotictuberculid
+• Facultative tuberculids
+• Nodular vasculitis & Erythema nodosum
+TYPES OF CLINICAL DISEASE
+Verrucous TB
+Verrucous TB
+Scrofuloderma
+Scrofuloderma
+Lupus Vulgaris
+Lupus Vulgaris
+INVESTIGATION
+DIAGNOSTIC ALGORITHM
+ABBREVIATION
+TREATMENT
+• Similar to Pulmonary TB as per NTEP
+• DR -TB to be kept in mind
+• No role of steroids, oral or topical, in 
+management of CT
+FOLLOW UP
+• 1st follow-up after 4-6 weeks; majority improves
+• If no response after 8 weeks
+• Alternate diagnosis/DR-TB; refer to higher centre
+Suspected TB case based on presence of clinical signs
+• Ulcers/discharging sinuses over sites of LN, bones & joints
+• Persistent, asymptomatic raised reddish/reddish brown lesion of >6 months’ which may show scarring at one end 
+• Persistent, warty skin lesion of >6 months’ 
+MANAGEMENT
+• Strong clinical suspicion 
+› Start ATT
+*FNAC can be done if facilities for 
+skin biopsy are not available
+REFERENCES
+SCREENING FOR SYSTEMIC INVOLVEMENT
+ETIOLOGY
+• M.tuberculosis
+• M.bovis
+• NTM
+• BCG (rarely)
+Mantoux Test
+ATT: Anti-Tubercular treatment
+BCG: Bacille Calmette Guerin vaccine
+CNS: Central Nervous system
+CT: Cutaneous Tuberculosis
+CXR: Chest X-ray
+DR-TB: Drug resistant Tuberculosis
+FNAC: Fine needle aspiration cytology
+GIT: Gastro-intestinal tract
+IGRA: Interferon Gamma Release assay
+LN: Lymph node
+NAAT: Nucleic acid ampliﬁcation test
+NTEP: National TB Elimination Programme
+NTM: Non-Tuberculous Mycobacterium
+PCR: Polymerase chain reaction test
+TB: Tuberculosis
+===== PAGE 21 =====
+Standard Treatment Workﬂow (STW) for the Management of
+FEMALE GENITAL TUBERCULOSIS 
+ICD-10-A18.17 
+1. National TB Elimination Programme, Central TB Division. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India. https://tb-
+cindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  Last access on 08 March, 2022.
+2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, 
+Government of India accessed at https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 08 March, 2022.
+3. Sharma JB, Sharma E, Sharma S, Dharmendra S. Recent advances in diagnosis and management of female genital tuberculosis. J Obstet Gynaecol India. 2021;71:1-12.
+      REFERENCES
+SUSPECT
+Consider following symptoms 
+in history :
+• H/O infertility (primary or 
+secondary)
+• Chronic lower abdominal or 
+pelvic pain
+• Amenorrhoea or other 
+menstrual disturbances
+• Abnormal vaginal discharge
+• Constitutional symptoms of 
+TB (low grade fever, weight 
+loss etc.)
+• Other symptoms related to 
+extra-genital TB (abdominal, 
+CNS, bone and lymph nodes 
+etc.)
+WHEN TO 
+SUSPECT?
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+March/ 2022
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+Clinical Examination
+• General Physical Examination
+• Pelvic Examination (cervical growth, uterine 
+size and mobility, adnexal tenderness & mass) 
+Abdominal and Pelvic USG (TVS)
+• Uterus, adnexa & pelvis to be evaluated 
+preferably by transvaginal scan 
+• Endometrial cavity & vascularity to be 
+looked carefully with colour Doppler
+Speciﬁc Investigations
+• Endometrial sampling or biopsy with Pipelle 
+device or Karman cannula (4 mm) for 
+microbiological & histopathological 
+examination
+• Endoscopy : 
+› Hysteroscopy & laparoscopy to evaluate 
+uterus, adnexa & other pelvic organs along 
+with lower abdomen 
+› Laparoscopic biopsy from peritoneum or ab-
+dominal/pelvic lesions
+• MTB diagnosis from biopsy specimen 
+(endometrium & other tissues) by 
+› Smear microscopy (AFB smear) & culture
+› Gene Xpert or other NAAT
+› HPE of biopsy specimen
+In addition, standard 
+investigations for TB to 
+be carried out 
+FEMALE GENITAL TB (STEPWISE DECISION)
+• Clinical history
+• General physical and pelvic examination
+• Pelvic ultrasound 
+• HSP as indicated in infertility HSG
+Deﬁnite FGTB needing ATT if any of the following tests are positive
+• AFB microscopy positive 
+• AFB culture positive 
+• Gene Xpert  or other NAAT +ve
+• Histopathological demonstration of epithelioid granuloma
+Probable FGTB needing ATT if any of following positive
+• Clinical ﬁndings/suspicion of TB with tubo-ovarian masses on 
+imaging studies
+• Clinical ﬁndings/suspicion of TB with laparoscopic ﬁndings of  
+beaded tubes, caseous nodules, tubercles, adhesions, hydrosalpinx & 
+pyosalpinx etc.
+• Clinical ﬁndings/suspicion of TB with hysteroscopic ﬁndings of  
+tubercles, caseous nodules, pale endometrium, intrauterine 
+adhesions etc.
+Negative FGTB : No ATT
+• No microbiological, histological,  radiological, laparoscopic & 
+hysteroscopic evidence of FGTB
+Menstrual  blood  should not be used for  NAAT.  
+SUGGESTIVE FINDINGS IN FGTB
+Imaging and Radiological
+• HSG : to be avoided in acute phase 
+Findings : blocked fallopian tubes, 
+usually cornual; tobacco pouch 
+appearance of the tubes; beaded 
+tubes; ﬁlling defect in the uterine 
+cavity (Asherman syndrome)
+• USG : cogwheel appearance of tubes; 
+uterine cavity may show thin diffuse 
+endometrium with irregular borders
+• CT/MRI : can be used for tubo-ovarian 
+mass 
+Endoscopy 
+• Hysteroscopy : To look for tubercles, 
+pale endometrium & endometrial 
+adhesions
+• Laparoscopy : Direct visualization of 
+tubercle like lesions on the uterus, 
+tubes and other pelvic organs 
+including peritoneum, & caseous 
+nodules
+TREATMENT
+• Treatment of FGTB should be as per NTEP
+• Patients requiring speciﬁc treatment such 
+as infertility, Asherman syndrome & 
+tubo-ovarian mass etc. should be referred 
+to higher centres
+FOLLOW UP
+Follow-up of the patient should be ﬂexible depending on 
+the clinical presentation and response to ATT
+• 1 month : Clinical Evaluation (General & Gynaecological)
+• 3 months : Clinical Evaluation (General & Gynaecological)
+• 6 months : Clinical Evaluation & Investigations (endometrial 
+biopsy, hystero-laparoscopy & USG as needed)
+MANAGEMENT
+DIAGNOSIS
+ABBREVIATION
+AFB: Acid-Fast Bacilli
+ATT: Anti-Tuberculosis Therapy
+CNS: Central Nervous System
+CT: Computed Tomography
+FGTB: Female Genital TB
+FNAC: Fine-needle Aspiration Cytology
+HSE: Histopathology Examination
+HSG: Hysterosalpingography
+MRI - Magnetic Resonance Imaging
+MTB: Mycobacterium Tuberculosis
+NAAT: Nucleic Acid Ampliﬁcation Test
+NTEP: National Tuberculosis Elimination 
+Programme
+PCR: Polymerase Chain Reaction 
+TB: Tuberculosis
+TVS: Transvaginal Scan
+USG: Ultrasonography
+===== PAGE 22 =====
+Urinary Tuberculosis 
+• LUTS (frequency, urgency and 
+nocturia) with dysuria and/or 
+haematuria for at least 2 weeks
+• Not responding to a 3–7 day course 
+of antibiotics
+Fever
+Standard Treatment Workﬂow (STW) for the Management of
+GENITOURINARY TUBERCULOSIS
+ICD-A18.10
+PRESENTING SYMPTOMS
+TREATMENT
+INVESTIGATION 
+      References
+1. National TB Elimination Programme, Central TB Division. Training modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India  
+https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  Last access on 11 March, 2022.
+2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, 
+Government of India. https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 11 March, 2022.
+3. Partin, A. W. et al. Edited (2020). Campbell Walsh Wein Urology (12th ed.). Elsevier.
+ABBREVIATIONS
+USG KUB: Ultrasonography Kidney, Ureter and Bladder
+RR: Rifampicin Resistant
+URINE AFB: Urine for Acid-fast Bacillus
+R: Rifampicin
+RFT: Renal Function Test
+NTEP: National Tuberculosis Elimination Programme
+NAAT: Nucleic Acid Ampliﬁcation Test
+MDR: Multi Drug Resistant
+LUTS: Lower Urinary Tract Symptoms
+LFT: Liver Function Test
+IVP: Intravenous Pyelogram
+HDN: Hydronephrosis
+HDUN: Hydroureteronephrosis
+H: Isoniazid
+ESR: Erythrocyte Sedimentation Rate
+E: Ethambutol
+DS-TB: Drug Susceptible Tuberculosis
+DJS: Double J Stent
+CXR: Chest X- Ray
+CBC: Complete Blood Count
+CT: Computed Tomography
+ATT: Anti-tubercular treatment
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+Male Genital Tuberculosis 
+(MGTB)
+• Scrotal pain or swelling for 2 weeks 
+or more
+• Not responding to a 7–14 day course 
+of antibiotics, or
+• Discharging sinuses in the scrotum
+• Rarely infertility
++/- 
+SYSTEMIC 
+SYMPTOMS
+Weight loss
+Night sweats
+Essential
+• CBC 
+• KFT*
+• LFT
+• ESR
+• Chest X ray
+• Urine R/M and Culture
+• Urine for AFB x 3-5 days (early 
+morning, ﬁrst void)
+• Urine Culture for MTB x 3-5 days 
+(early morning, ﬁrst void)
+• NAAT assay (GeneXpert MTB/RIF) 
+• USG KUB**
+• USG Scrotum (for MGTB only)
+FOLLOW UP
+At 8 weeks : Resolution of systemic symptoms, improved urinary symptoms, repeat culture if baseline culture positive
+After completion of ATT: Repeat culture if baseline culture positive
+Repeat imaging: If partial or impending ureteric stricture 
+Watch for the following complications at each Follow-up visit: 
+•  Severe LUTS suggestive of small capacity bladder
+•  Deteriorating renal function
+TYPE OF TB
+DRUG SUSCEPTIBLE TB
+MDR/RR OR XDR-TB
+TYPE OF REGIMEN
+DRUGS
+EXTENSION CRITERIA
+DS-TB REGIMEN
+TREATMENT AS PER NTEP GUIDELINES
+2 MONTHS H,R,E,Z
+4 MONTHS H,R,E
+Extension packets of infection, 
+concurrent  smear positive 
+cavitary pulmonary disease, CNS 
+involvement, Delay in positive 
+cultures converting to negative 
+Duration can be increased up to 
+9 to 12 months
+March/ 2022
+Z: Pyrazinamide
+*Deranged renal function
+**HDN/HDUN
+Refer to higher 
+centre/Urologist
+MTB: Mycobaterium Tuberculosis
+MR: Magnetic Resonance
+XDR: Extensively Drug Resistant
+Speciﬁc Investigations
+• If normal renal function
+›  IVP/CT urography 
+• If deranged Renal Function
+›  MR Urogram
+›  Retrograde Pyelography
+›  Nephrostogram
+Optional ( If other tests are inconclusive 
+with high suspicion of GUTB)
+•  FNAC/ Biopsy- from accessible mass lesions 
+or ﬂuid collections
+•  Cystoscopic biopsy of Genitourinary tract 
+WHEN TO SUSPECT?
+===== PAGE 23 =====
+Standard Treatment Workﬂow (STW) for the Management of
+INTRAOCULAR TUBERCULOSIS
+ICD-10-A18.3
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+March/ 2022
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+1. Agrawal R, et al.; Collaborative Ocular Tuberculosis Study Consensus Group. Collaborative Ocular Tuberculosis Study Consensus Guidelines on the Management of Tubercular Uveitis-Report 1: 
+Guidelines for Initiating Antitubercular Therapy in Tubercular Choroiditis. Ophthalmology. 2021 Feb;128(2):266-276. doi: 10.1016/j.ophtha.2020.01.008. Epub 2020 Jan 11. PMID: 32115264.
+2. Agrawal R, et al.; llaborative Ocular Tuberculosis Study Consensus Group. Collaborative Ocular Tuberculosis Study Consensus Guidelines on the Management of Tubercular Uveitis-Report 2: 
+Guidelines for Initiating Antitubercular Therapy in Anterior Uveitis, Intermediate Uveitis, Panuveitis, and Retinal Vasculitis. Ophthalmology. 2021 Feb;128(2):277-287. doi: 
+10.1016/j.ophtha.2020.06.052. Epub 2020 Jun 27. PMID: 32603726.
+When to suspect
+Granulomatous anterior uveitis
+ Examination of the eyes
+Ocular Symptoms
+• Blurred vision
+• Redness
+• Photophobia
+• Pain in the eye
+• Floaters
+• Flashes of lights
+Clinical signs
+• Assess visual acuity 
+• Anterior chamber cells, Keratic precipitates, Synechiae, 
+Irregular pupil, RAPD
+• Complicated cataract, high or very low intraocular pressure
+• Vitritis, Pars plana exudates, Retinal vasculitis, Retinitis, 
+Choroiditis, Optic nerve head swelling
+INVESTIGATIONS 
+Investigations to rule out other causes of 
+clinical presentation
+Refer to Ophthalmologist for 
+detailed examination
+Eye Care facility should have: 
+Mandatory: Slit lamp, ophthalmoscope 
+(direct or indirect), intraocular 
+pressure assessment device 
+Preferred: Fundus camera, Fundus 
+ﬂuorescein angiongram(FFA), Optical 
+Coherence Tomography (OCT)
+Imaging of eye: Ascertaining diagnosis, 
+extent of disease & follow up, 
+teleconsultation
+Essential:
+CXR for healed/ 
+active 
+pulmonary TB 
+TREATMENT
+REFERRAL TO HIGHER CENTRE 
+Optional: 
+CT Chest (if 
+available) for 
+healed/active 
+pulmonary TB
+Desirable:
+Mantoux Test 
+(standardised 
+tuberculin 
+units): l0 mm 
+induration 
+considered positive
+Retinal 
+photographs 
+using fundus 
+camera
+Optical 
+coherence 
+tomography 
+scans (if 
+available)
+Fluorescein 
+angiograms 
+(if available) 
+• Not conﬁdent to treat
+• Vision threatening
+• Non-response to treatment
+• Side effects due to treatment
+• Atypical reaction
+MONITORING AND FOLLOW UP
+•  Frequency of follow up: 1-2 weeks in 1st month followed by monthly for 3 months & then 3 monthly
+•  Eye: Clinical grading of inﬂammation using fundus photographs & OCT scans (if available)
+•  Steroids: 
+›  Topical: Monitor IOP, cataract and any signs of bacterial/ fungal infection
+›  Systemic steroids: Monitor body weight, blood sugar & blood pressure 
+MANAGEMENT
+•  ATT : 2 months of RHEZ + 7 months of RH depending 
+on clinical response & side effects to treatment 
+•  Add pyridoxine 10 mg/day
+•  Corticosteroids : Topical steroids eye drops for 
+severe/anterior chamber inﬂammation
+•  For treatment in children refer to paediatrician
+•  Systemic corticosteroids for severe inﬂammation in 
+consultation with Uveitis expert 
+Panuveitis/Posterior uveitis
+Retinal vasculitis
+Intermeditate uveitis
+Choroiditis
+ABBREVIATIONS
+ATT: Antitubercular treatment 
+ 
+IOP:  Intraocular pressure 
+ 
+ 
+ 
+OCT: Optical coherence tomography
+E: Ethambutol 
+ 
+ 
+ 
+ 
+R: Rifampicin  
+ 
+ 
+ 
+ 
+ 
+Z: Pyrazinamide 
+H: Isoniazid  
+ 
+ 
+ 
+ 
+RAPD: Relative Afferent Pupilary Defect
+REFERENCES
+===== PAGE 24 =====
+Investigations 
+& 
+Treatment
+===== PAGE 25 =====
+Standard Treatment Workﬂow (STW) of
+MICROBIOLOGICAL WORK-UP FOR ADULT EXTRAPULMONARY TUBERCULOSIS
+• Collect Samples for Microbiological work-up in sterile containers before 
+treatment is started. (Mention date & time of collection)
+• Specimens to be sent in sterile saline (NOT in formalin)
+• Establish linkages between peripheral centres, District centres and 
+Tertiary centre/medical colleges/ IRL. Specify details of person to be 
+contacted, department and contact number during referrals
+• Transportation at 2-8 0C
+• Maximum time for transportation in cold chain should be 5 days from 
+time of collection 
+• Quantity of sample mentioned is only for microbiological work-up. Tests 
+like histopathology, cytology, ADA, glucose, protein, etc will require 
+additional sample
+• Microbiological tests for TB (smear, molecular tests, culture) will be 
+performed as per availability and preparedness of site
+• PHC and CHC should perform smear microscopy and molecular 
+diagnostic tests. If sample less than 500 µl, refer directly to Tertiary 
+centre/medical colleges/IRL for culture. Residual sample in the needle 
+and syringe used to collect the specimen can be used for smear
+• MGIT to be used for culture. However, if MGIT is not available, LJ medium 
+should be used
+ABBREVIATIONS
+REFERENCES
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+March/2022
+1. National TB Elimination Programme, Central TB Division. Training Modules for programme managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India. 
+https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  Last access on 15 March, 2022.
+2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021. National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India accessed 
+at https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 15 March, 2022.
+ADA: Adenosine Deaminase
+AFB: Acid fast bacilli
+CHC: Community Health Centre
+• Unlabelled samples (All specimens 
+MUST be labelled & have a unique 
+patient identiﬁer)
+• Have no collection date indicated
+• Insufﬁcient quantity - No specimen in 
+container
+• Damaged - Specimen leaked or 
+broken in transit
+• Samples greater than 3 days old at 
+room  temperature and more than 5 
+days in refrigeration are unreliable 
+specimens for testing
+ 
+Precious samples should  be 
+transported to IRL.
+LOGISTICS INVOLVED IN SAMPLE COLLECTION AND TRANSPORTATION
+REJECTION OF SAMPLES
+MICROBIOLOGICAL GUIDANCE FOR COMMON TYPES OF EXTRAPULMONARY TUBERCULOSIS
+Diagnostic algorithm of NTEP to be 
+followed in the Microbiology labs
+• Sample: Tissue, pus, synovial ﬂuid
+• Sample amount: Biopsy: Specimen material 1 cm x 1 cm 
+biopsies. Any caseous area should be sampled. Add 0.5-2 ml 
+sterile saline to biopsy depending on its size to avoid drying of 
+tissue specimen
+• Optimum ﬂuid/pus: 2-3ml. 
+• Swabs are sub-optimal samples
+Processing: 
+• Preferably immediately. If 
+not possible- store/transport 
+at 2-8 0C 
+• If sample is adequate, 
+attempt molecular testing 
+at that site
+• If biopsy is not possible or at 
+an inaccessible site, refer 
+patient to the next higher 
+centre immediately where 
+appropriate test can be 
+done
+• If sample obtained at a 
+centre is inadequate, send 
+directly to nearest Tertiary 
+centre/medical colleges/IRL
+Microbiological 
+procedures :
+• AFB Smear Microscopy 
+except in GI TB
+• NAAT
+• Culture (MGIT. If MGIT is not 
+available  LJ medium 
+should be used)
+• Drug susceptibility testing, 
+if culture is positive
+• Sample: Pleural ﬂuid
+• Sample amount: 10-15 ml
+• Sample: CSF:
+• Sample amount: 3-5 ml
+• Sample: FNA/ Biopsy
+• Sample amount: Specimen material 1 cm x 1 cm biopsy. Add 
+0.5-2 ml sterile saline to biopsy depending on its size to avoid 
+drying of tissue specimen
+• Optimum FNA sample: 2 ml 
+• Sample: urine
+• Sample amount: Entire early morning urine sample 
+(3-5 days)
+• Sample: Endometrial curettage/biopsy
+• Sample amount: Biopsy: Specimen material  1cm x 1 cm 
+biopsies. Any caseous area should be sampled. Add 0.5-2 ml 
+sterile saline to biopsy depending on its size to avoid drying 
+of tissue specimen
+• Sample: Tissue, pus, peritoneal ﬂuid
+• Sample amount: Biopsy: Specimen material 1 cm X 1 cm 
+biopsy (Atleast 6 biopsies for microbiological diagnosis 
+including any caseous area). Any caseous area should be 
+sampled. Add 0.5-2 ml sterile saline to biopsy depending on 
+its size to avoid drying of  tissue specimen
+• Optimum ﬂuid/pus: 5-10ml
+OSTEOARTICULAR/ 
+MUSCULOSKELETAL
+PLEURAL 
+MENINGITIS
+LYMPHADENITIS
+UROGENITAL
+FEMALE GENITAL 
+GASTROINTESTINAL 
+FNA: Fine needle aspirate
+LJ medium: Lowenstein Jensen medium
+MGIT: Mycobacteria Growth Indicator tube (Liquid culture medium for mycobacteria)
+NAAT: Nucleic Acid Ampliﬁcation Tests-Xpert MTB/RIF/TrueNat
+PHC: Primary health Centre
+TB: Tuberculosis 
+IRL: Intermediate Reference   
+        laboratory
+===== PAGE 26 =====
+Standard Treatment Workﬂow (STW) Guidelines for 
+DRUG SENSITIVE-TB TREATMENT AS PER NTEP
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+March/ 2022
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+1. National TB Elimination Programme, Central TB Division. Training modules for programme managers & Medical oﬃcers. Ministry of Health and Family Welfare, Government of India  accessed at 
+https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  on 24  February, 2022.
+REFERENCES
+ABBREVIATIONS
+• For all TB patients whether being treated in public or private sector, clinicians should follow Standards for TB care in India guidelines
+• In NTEP, the principle of TB treatment (except conﬁrmed DR-TB) is to administer daily FDC of 1st line ATT in appropriate weight bands, 
+under direct observation 
+• For patients being treated in private sector, FDCs may be provided by NTEP whenever requested
+Regimen for Drug-Sensitive TB cases: 2HRZE/4HRE
+• This regimen is for H & R sensitive TB cases and cases where the sensitivity pattern can not be established 
+• Treatment is given in two phases:
+1. Intensive phase consists of 8 weeks (56 doses) of isoniazid (H), rifampicin (R), pyrazinamide (Z) and ethambutol (E) given under 
+direct observation in daily dosages as per weight band categories 
+2. Continuation phase consists of 16 weeks (112 doses) of isoniazid, rifampicin and ethambutol in daily dosages. Only pyrazinamide 
+will be stopped in the continuation phase. The CP needs to be extended upto 24 weeks in certain forms of TB like CNS TB, 
+Skeletal TB. In disseminated TB or slow response treating physician may extend on case to case basis. 
+Drug dosages for ﬁrst-line anti- TB drugs
+*Streptomycin is administered only in certain situations, 
+like TB meningitis or if any ﬁrst line drug need to be 
+replaced due to ADR as per weight of the patient
+Pyridoxine may be given at a dosage of 10 mg per day
+CP
+4 HRE
+Regimen for DS-TB
+Drugs
+Doses
+IP
+2 HRZE
+56
+112
+Drugs
+Isoniazid (H)
+Rifampicin (R)
+Pyrazinamide (Z)
+Ethambutol (E)
+Streptomycin (S)*
+Doses
+5 mg/kg daily (4 to 6 mg/kg)
+10 mg/kg daily (8 to 12 mg/kg)
+25 mg/kg daily (20 to 30 mg/kg)
+15 mg/kg daily (12 to 18 mg/kg)
+15 mg/kg daily (15 to 20 mg/kg)
+Number of tablets (FDCs)
+Weight 
+category
+Intensive Phase
+H: 75mg; R: 150 
+mg; Z: 400 mg; E: 
+275 mg)
+Continuation 
+Phase
+H: 75mg; R: 150 mg; 
+E: 275 mg)
+25 to 34 kg
+35 to 49 kg
+50 to 64 kg
+65 to 75 kg
+> 75 kg
+2
+3
+4
+5
+6
+2
+3
+4
+5
+6
+ADULT TB TREATMENT
+• Fixed Dose Combinations (FDCs) refer to products 
+  containing two or more active ingredients in ﬁxed 
+  doses, used for a particular indication(s)
+• In NTEP, for Adults: 4-FDC (given in IP) consists of 
+  HRZE and 3-FDC (given in CP) consists of HRE
+• During treatment if weight of the patient increases 
+  by > 5 kg and crosses the next weight band 
+  then patient should be given the next higher weight 
+ band FDC drugs
+Special considerations for Adult TB 
+Meningitis
+• Intensive Phase: 2 months of RHZE or 
+  RHZS
+• Continuation phase: 3 drugs-RHE for at 
+  least 10 months*
+• STEROIDS
+*treatment duration may be increased in 
+some cases as per the clinician decision
+› Preferably Dexamethasone 0.4 
+   mg/kg/day intravenously in 3-4 
+   divided doses during hospital stay
+› If not feasible, give oral 
+   Dexamethasone 0.4 mg/kg/day in 
+   divided doses or oral Prednisolone 1 
+   mg/kg/day in a single morning dose
+› Discharge on oral steroids on tapering 
+   doses for total duration of 8-12 weeks   
+› Regular follow up is essential every 
+   month for at least first 3 months & 
+   can be increased thereafter till 
+   treatment is stopped
+› Monitor liver function tests & any 
+   other features of drug toxicity
+› Observe for clinical improvement or 
+   any deterioration
+› Closely observe for development of 
+   any complications
+Special considerations for Adult 
+abdominal TB
+• Extend duration of treatment in 
+   cases of inadequate response
+• Refer for surgical management for 
+  complications [intestinal obstruction 
+  (due to strictures), perforation]
+• Consider endoscopic dilatation for 
+  treatment for accessible strictures
+• Refer for biliary drainage in case of 
+  Jaundice due to biliary obstruction 
+  (hepatobiliary obstruction/pancreatic 
+  TB)
+Special considerations for 
+intra-ocular TB
+PAEDIATRIC TB TREATMENT
+• ATT : 2 months of RHEZ + 7 months
+  of RH depending on clinical response
+  & side effects to treatment
+• Add pyridoxine 10 mg/day
+• Corticosteroids : Topical steroids eye 
+  drops for severe/anterior chamber 
+  inflammation
+• For treatment in children refer to
+  paediatrician
+• Systemic corticosteroids for severe
+  inflammation in consultation with
+  Uveitits expert
+Special considerations for 
+paediatric Abdominal TB
+• Steroids- Not recommended
+• Supportive treatment- 
+  Management of SAM/Malnutrition 
+  as per national guidelines
+• Surgical treatment:
+› Acute intestinal obstruction,   
+  Bowel perforation
+› Persistence of obstructive 
+  symptoms despite conservative  
+  management & ATT
+• DO NOT start Empirical ATT with 
+  isolated:
+› Recurrent/Chronic abdominal  
+  pain without danger signs
+› Chronic diarrhoea without 
+  proper evaluation
+ADR: Adverse drug reaction
+ATT: Anti-Tubercular treatment
+CNS: Central Nervous system
+CP: Continuation phase
+DR-TB: Drug resistant Tuberculosis
+DS-TB: Drug sensitive Tuberculosis
+E: Ethambutol
+FDC: Fixed dose combination
+H: Isoniazid
+IP: Intensive phase
+MRI: Magnetic Resonance imaging TB: Tuberculosis
+NTEP: National TB Elimination Programme
+R: Rifampicin
+S: Streptomycin
+SAM: Severe acute 
+           malnutrition
+Z: Pyrazinamide
+• Paediatric cases are to be treated under NTEP in 
+  daily dosages as per 6 weight band categories
+• Children & adolescents up to 18 years of age 
+  weighing less than 39 kg, are to be treated using 
+  paediatric weight bands. Those weighing 
+  more than 39 kg to be treated  with adult 
+  weight bands.
+Available paediatric dispersible FDCs and loose 
+drugs 
+1. Dispersible FDC, flavoured
+   • Rifampicin 75 mg + Isoniazid 50 mg + 
+     Pyrazinamide 150 mg
+   • Rifampicin 75 mg + Isoniazid 50 mg
+2. Dispersible Loose drugs
+   • Ethambutol 100 mg
+   • Isoniazid 100 mg
+• *A=Adult FDC (HRZE = 75/150/400/275; HRE = 
+   75/150/275). It is added in higher weight band 
+   categories i.e. > 25 kg as these children may be able to 
+   swallow tablets
+• Pyridoxine may be given at a dosage of 10 mg per day 
+Special considerations for 
+paediatric osteoarticular TB
+• Regimen : 2HRZE + 10HRE 
+• Follow up every month during 
+  treatment & subsequently every 
+  3 months: Potts spine 
+  with X-ray or MRI & Tubercular 
+  dactylitis or arthritis with plain 
+  X-ray
+Special considerations for paediatric TB 
+meningitis
+ATT for paediatric TB Meningitis
+ › 2 HRZE and 10 HRE (in appropriate doses)
+Corticosteroids
+ › Prednisolone 2 mg/kg/day for 4 weeks &  
+   then taper over 4 weeks*
+› Slower taper needed in some patients
+*Equivalent dose of another steroid formulation may 
+be used either injectable/oral
+Isoniazid (H)
+Rifampicin (R)
+Pyrazinamide (Z)
+Ethambutol (E)
+7-15 mg/kg 
+(maximum dose 300 mg/day)
+10-20 mg/kg
+(maximum dose 600 mg/day)
+30-40 mg/kg
+ (maximum 2000 mg/day)
+15-25 mg/kg
+(maximum 1500 mg/day)
+Drug dosages for first-line anti- TB drugs
+Number of tablets (dispersible FDCs) 
+Intensive phase
+4-7 kg
+8-11 kg
+12 -15 kg
+16 -24 kg
+25 -29 kg
+30-39 kg
+HRZ
+50/75/150
+1
+2
+3
+4
+3 + 1A
+*
+2 + 2A *
+E
+100
+1
+2
+3
+4
+3
+2
+Continuation phase
+HR
+50/75
+1
+2
+3
+4
+3 + 1A
+*
+2 + 2A *
+E
+100
+1
+2
+3
+4
+3
+2
+Weight 
+Band
+===== PAGE 27 =====
+Standard Treatment Workﬂow (STW) for the Management of
+ANTITUBERCULAR THERAPY RELATED HEPATITIS
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+March/ 2022
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+1. National TB Elimination Programme, Central TB Division. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India 
+accesshttps://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540 Last access on 17 March, 2022.
+2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India 
+https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 17 March, 2022.
+3. Satsangi S., Randev S., Taneja S. (2022) Antitubercular Therapy-Related Hepatitis. In: Sharma V. (eds) Tuberculosis of the Gastrointestinal system. Springer, Singapore. https://doi.org/10.1007/978-981-16-9053-2_23
+PATIENT TO BE STARTED ON ATT
+ATT SELECTION FOR UNDERLYING LIVER DISEASE 
+CHILD PUGH (CTP) SCORE 
+REINTRODUCTION OF ATT: IF AST AND ALT < 2 ULN
+ABBREVIATIONS
+Risk factors for ATT Hepatitis  
+• History of underlying liver disease (jaundice, ascites, GI 
+bleeding) 
+• Physical ﬁndings suggestive of liver disease 
+(Splenomegaly, ascites, icterus, edema)
+• Alcoholism 
+• Hypoalbuminemia and Malnutrition  
+• Elevated aminotransferases at  baseline 
+• HIV
+• IV drug abuse 
+• Elderly age 
+REINTRODUCTION OF ATT HEPATOXIC DRUGS
+• Reintroduce only if ALT and AST < 2 ULN & normal 
+bilirubin 
+• Start one drug at time: helps identify the culprit
+• Rifampicin may be introduced at 10 mg/kg dose 
+• After one week add Isoniazid 5 mg/kg if LFT normal 
+• After one week add pyrazinamide 25 mg/kg if LFT is 
+normal 
+• If ATT hepatitis severe (liver failure, coagulopathy or 
+altered sensorium): Pyrazinamide reintroduction may 
+be avoided 
+• Another approach could be low dose of one drug 
+followed by full dose after three days 
+• Duration of ATT: count only when full ATT is started
+Evaluate for underlying liver disease 
+HBsAg, Anti-HCV, Ultrasound
+Yes 
+No
+Exclude viral hepatitis (HBsAg, 
+Anti-HCV, IgM- antiHAV, IgM-AntiHEV, 
+Get PT/INR, Ultrasound liver
+• Start ATT 
+• Counsel about symptoms 
+of ATT Hepatitis
+Chronic Liver 
+disease +
+No CLD or 
+Cirrhosis 
+• Intensive education & counselling
+• Modiﬁed ATT may be needed 
+based on Child Pugh Status
+• LFT monitoring
+Diagnosis of ATT hepatitis Clinical symptoms 
+present (abdominal pain, vomiting, unexplained 
+fatigue, yellowing of sclera, altered sensorium)
+• AST/ALT increased to 3 times of baseline/ULN 
+• Jaundice (Bilirubin 2 ULN)
+No clinical symptoms 
+• AST/ALT increased to 5 times of baseline/ULN 
+Stop all hepatotoxic drugs
+• Need urgent ATT: Change to non-hepatotoxic 
+drugs (Fluroquinolones, ethambutol & 
+aminoglycosides)
+• No need for urgent ATT: repeat LFT after a 
+week & reintroduce (see later)
+• Non-resolution of LFT abnormalities: exclude 
+alternative causes of liver disease
+Jaundice and coagulopathy/encephalopathy
+• Refer to higher center immediately
+SEQUENTIAL
+Initiate one at a time Rifampicin 10 mg/kg
+Initiate Rifampicin 150 mg/day  
+Gradually increase dose by day 4
+Initiate Isoniazid 100 mg/day at day 8  
+Gradually increase dose by day 11
+Initiate Pyrazinamide 500 mg/day on day 15
+Gradually increase dose by day 18 
+Initiate Isoniazid 5 mg/kg 
+Initiate Pyrazinamide 25 mg/kg 
+1 week: repeat LFT 
+1 week: repeat LFT 
+INCREMENTAL 
+START ATT
+• Sputum + Pulmonary TB 
+• TB meningitis or CNS TB
+• Pericardial TB 
+• Any form that is life 
+threatening, eg., 
+Intestinal TB with 
+intestinal obstruction 
+• Ocular TB 
+• Joint or Spinal TB 
+• Sputum-ve Pulmonary TB 
+• TB lymphadenitis 
+• Tubercular pleural 
+effusion
+• Tubercular ascites 
+• Intestinal TB 
+• Genitourinary TB
+• Bone TB
+Child Status
+Suggested ATT
+Child A Cirrhosis 
+(Score 1-6)
+Stable Liver disease
+ALT: Alanine transaminase
+AST: Aspartate transaminase
+ATT: Anti-tubercular treatment
+ETH: Ethambutol
+FQL: Fluoroquinolone
+GI: gastro-intestinal
+HAV: Hepatitis A virus
+HBsAg: Hepatitis B surface Antigen
+HCV: Hepatitis C virus
+HEV: Hepatitis E virus
+HRE:  Isoniazid, Rifampicin, Pyrazinamide 
+IgM: Immunoglobulin M
+INH: Isoniazid
+INR: International normalized ratio
+IV: Intravenous
+LFT: Liver function tests
+PT: Prothrombin time
+RIF: Rifampicin 
+TB: Tuberculosis
+ULN: Upper limit of normal
+9 months of therapy with HRE OR 
+2 months of therapy with HRE followed 
+by 7 months of HR 
+Child B Cirrhosis  
+(Score 7-10)
+Advanced Liver 
+Disease 
+One hepatotoxic drug regimen can be 
+used: Two months of therapy with INH 
+(or) RIF with ETH & aminoglycoside, 
+followed by 10 months of therapy with 
+INH/RIF & ETH
+Child C Cirrhosis  
+(Score 11-15)
+Very advanced 
+liver disease
+No hepatotoxic drug 
+18 to 24 months treatment using a 
+combination of ETH, FQL, cycloserine & 
+aminoglycoside/ capreomycin
+In Acute hepatitis 
+Avoid hepatotoxic drugs
+ATT with non-hepatotoxic drugs if urgent 
+ATT required 
+Wait till improvement in liver function if 
+no urgent need of ATT 
+HEPATIC ENCEPHALOPATHY GRADE 
+• Grade 0: normal consciousness, personality & neurological 
+examination 
+• Grade 1: restless, disturbances in sleep, irritability or 
+agitated, tremors, handwriting affected
+• Grade 2: lethargy, disorientation to time, asterixis, ataxia 
+• Grade 3: somnolent & stuporous, disoriented to place, 
+hyperactive reflexes, rigidity
+• Grade 4: unrousable coma, decerebrate
+Score 3
+Score 2
+Score 1
+>3 mg/dl
+2-3 mg/dl
+< 2 mg/dl
+Bilirubin
+<2.8 gm/dl
+2.8-3.5 gm/dl
+>3.5 gm/dl
+Albumin
+>2.2
+1.7-2.2
+<1.7
+INR
+Moderate 
+Slight
+Absent
+Ascites
+Grade 3-4 
+Grade 1-2
+Absent
+Encephalopathy
+REFERENCES
+No need for urgent 
+ATT
+Urgent ATT: life or organ 
+threatening
+===== PAGE 28 =====
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+CONTRIBUTORS
+PAEDIATRICS TB EXPERT GROUP
+CHAIR
+ • Prof. Sushil Kumar Kabra, Professor, Paediatrics, All India Institute of 
+Medical Sciences, New Delhi
+CO-CHAIR
+• Dr Varinder Singh, Director Professor, Paediatrics, Lady Hardinge 
+Medical College, New Delhi
+MEMBERS*
+• Dr Amber Kumar, Assistant Professor, Paediatrics, All India Institute of Medical 
+Sciences, Bhopal
+• Dr Jagdish Prasad Goyal, Professor, Paediatrics, All India Institute of Medical 
+Sciences, Jodhpur
+• Dr Joseph L Mathew, Professor, Paediatrics Pulmonology, Postgraduate 
+Institute of Medical Education and Research, Chandigarh
+• Dr Kana Ram Jat, Additional Professor, Paediatrics, All India Institute of 
+Medical Sciences. New Delhi
+• Dr Krishna Mohan Gulla, Associate Professor, Paediatrics, All India Institute of 
+Medical Sciences, Bhubaneswar
+• Dr Manjula Datta, Chief Scientist, ASPIRE Chennai 
+• Dr Samriti Gupta, Assistant Professor, Paediatrics, All India Institute of Medical 
+Sciences, Bilaspur
+• Dr Sangeeta Sharma, Professor, Paediatrics, National Institute of Tuberculosis 
+and Respiratory Diseases, New Delhi 
+• Dr Sarika Gupta, Professor (J.Gr.), Department of Paediatrics, King George's 
+Medical University, Lucknow
+• Dr Tanu Singhal, Consultant, Paediatrics Infectious Disease, Kokilaben 
+Dhirubhai Ambani Hospital and Medical Research Institute, Mumbai
+*Arranged in alphabetical order by name.
+===== PAGE 29 =====
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+EXTRAPULMONARY TB EXPERT GROUP
+CHAIR
+• Dr Dhruva Chaudhry, Sr Professor & Head, Pulmonary & Critical Care 
+Medicine, Pandit Bhagwat Dayal Sharma Post Graduate Institute of 
+Medical Sciences, Rohtak
+CO-CHAIR
+• Dr Ashutosh N Aggarwal, Professor & Head, Pulmonary Medicine, 
+Postgraduate Institute of Medical Education and Research, Chandigarh
+MEMBERS*
+• Dr Anil Kumar Jain, Professor, Orthopedics, University College of Medical 
+Sciences, New Delhi
+• Dr Ashwani Khanna, Former State TB Ofﬁcer and Consultant, National 
+Tuberculosis Elimination Program, Govt of India, New Delhi
+• Dr Camilla Rodrigues, Consultant Microbiologist, Parmanand Deepchand 
+Hinduja and Medical Research Centre, Mumbai
+• Dr Jai Bhagwan Sharma, Professor, Obstetrics and Gynaecology, All India 
+Institute of Medical Sciences, New Delhi
+• Dr Jyotirmay Biswas, Director, Uveitis & Ocular Pathology Department, 
+Sankara Nethralaya, Chennai 
+• Dr Kusum Sharma, Associate Professor, Medical Microbiology, 
+Postgraduate Institute of Medical Education and Research, Chandigarh
+• Dr Mandira Varma-Basil, Professor, Microbiology, Vallabhbhai Patel Chest 
+Institute, University of Delhi, Delhi
+• Dr Manish Modi, Professor, Neurology, Postgraduate Institute of Medical 
+Education and Research, Chandigarh
+• Dr Manjula Datta, Chief Scientist, ASPIRE Chennai 
+• Dr Narayan Jana, Professor & Head, Obstetrics and Gynaecology, 
+Chittaranjan Seva Sadan College of Obstetrics, Gynaecology and Child 
+Health, Kolkata
+ب Dr Nitish Naik, Professor, Cardiology, All India Institute of Medical Sciences, 
+New Delhi
+• Dr Priscilla Rupali, Professor, Infectious Diseases, Christian Medical College, 
+Vellore
+• Dr Rajesh Malhotra, Professor, Orthopedics, All India Institute of Medical 
+Sciences, New Delhi
+• Dr Ramprasad Dey, Professor, Obstetrics and Gynaecology, Chittaranjan 
+Seva Sadan College of Obstetrics, Gynaecology and Child Health, Kolkata
+• Dr Ritesh Aggarwal, Professor, Pulmonary Medicine, Postgraduate Institute 
+of Medical Education and Research, Chandigarh
+===== PAGE 30 =====
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+• Dr Rohit Bhatia, Professor, Neurology, All India Institute of Medical 
+Sciences, New Delhi 
+• Dr Roy Thankachen, Professor, Cardio-thoracic and Vascular Surgery, 
+Christian Medical College Vellore
+• Dr Sambit N Bhattacharya, Director Principal, Dr Baba Saheb Ambedkar 
+Medical College & Hospital, Delhi
+• Dr Thangakunam Balamugesh, Professor, Pulmonary Medicine, Christian 
+Medical College, Vellore
+• Dr Uday Pratap Singh, Associate Professor, Urology, Sanjay Gandhi 
+Postgraduate Institute of Medical Sciences, Lucknow, India
+• Dr V Ramesh, Professor, Employees' State Insurance Corporation Medical 
+College and Hospital, Faridabad
+• Dr Vineet Ahuja, Professor, Gastroenterology, All India Institute of Medical 
+Sciences, New Delhi 
+• Dr Vishal Sharma, Associate Professor, Gastroenterology, Postgraduate 
+Institute of Medical Education and Research, Chandigarh
+• Dr Vishali Gupta, Professor, Advanced Eye Centre, Postgraduate Institute of 
+Medical Education and Research, Chandigarh
+*Arranged in alphabetical order by name.
+• Dr Manjula Singh, Scientist F, ICMR, New Delhi
+• Dr Ashoo Grover, Scientist F, ICMR, New Delhi
+• Dr Lokesh Kumar Sharma, Scientist E, ICMR, New Delhi
+• Dr Sudipto Pallab Roy, Scientist E, ICMR, New Delhi
+• Dr Saumya Srivastava Aggarwal, Scientist C, ICMR, New Delhi
+• Ms Saumya Deol, Scientist B, ICMR, New Delhi
+EDITORIAL COMMITTEE
+===== PAGE 31 =====
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+ADVISORS
+Prof. Dr Balram Bhargava, 
+Secretary, DHR & Director General, ICMR
+Dr Samiran Panda, 
+Additional Director General, ICMR
+ICMR COORDINATING UNIT
+Epidemiology and Communicable Diseases- TB Unit
+Dr A M Khan Scientist G, ICMR, New Delhi
+Dr Manjula Singh, Scientist F, ICMR, New Delhi.
+Dr Sudipto Pallab Roy, Scientist E, ICMR, New Delhi
+Ms Saumya Deol, Scientist B, ICMR, New Delhi
+Dr Sneh Shalini, Technical Ofﬁcer B, ICMR, New Delhi
+ICMR STW TEAM
+Dr R S Dhaliwal, Scientist G & Head(NCD), ICMR, New Delhi
+Dr Ashoo Grover, Scientist F, ICMR, New Delhi
+Dr Lokesh Kumar Sharma, Scientist E, ICMR, New Delhi
+Dr Jerin Jose Cherian, Scientist D, ICMR, New Delhi
+Mr Neeraj Parmar, Technical Ofﬁcer A, ICMR, New Delhi
+Dr Saumya Srivastava Aggarwal, Scientist C, ICMR, New Delhi
+Mr Dhiraj Kumar, Graphics Designer, ICMR, New Delhi
+ADMINISTRATIVE SUPPORT
+Mr Mahesh Chand, Sr Administrative Ofﬁcer, ICMR, New Delhi
+Mrs Harjeet Bajaj, Administrative Ofﬁcer, ICMR, New Delhi
+Mr Anil Lakhera, Section Ofﬁcer, ICMR, New Delhi
+Ms Ankita Bhakuni, Project Ofﬁcer, ICMR, New Delhi
+Mr Neeraj Kumar, Data Entry Operator, ICMR, New Delhi
+PATRON 
+Dr Bharati Pravin Pawar 
+Minister of State for Health & Family Welfare
+CHIEF PATRON 
+Dr Mansukh Mandaviya
+Union Minister for Health & Family Welfare
+CENTRAL TB DIVISION, MOHFW
+Dr Rajendra Prasad Joshi, Deputy Director General
+Dr Sanjay Kumar Mattoo, Joint Director
+===== PAGE 32 =====
+S T A N D A R D T R E A T M E N T
+W O R K F L O W S o f I n d i a
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+P A R T N E R
+Central TB Division
+Ministry of Health and Family Welfare
+Government of India
+S P E C I A L E D I T I O N O N PA E D I AT R I C A N D 
+E X T R A P U L M O N A R Y T U B E R C U L O S I S 2 0 2 2

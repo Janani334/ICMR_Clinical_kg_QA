@@ -1,0 +1,328 @@
+
+===== PAGE 1 =====
+Standard Treatment Workﬂow (STW)
+IMAGE GUIDED MANAGEMENT OF STROKE
+ICD-10- I63.9
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert 
+opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no 
+indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family 
+Welfare, Government of India.
+1. Powers WJ, Rabinstein AA, Ackerson T, Adeoye OM, Bambakidis NC, Becker K, Biller J, Brown M, Demaerschalk BM, Hoh B, Jauch EC, Kidwell CS, Leslie-Mazwi TM, Ovbi-
+agele B, Scott PA, Sheth KN, Southerland AM, Summers DV, Tirschwell DL; American Heart Association Stroke Council. 2018 Guidelines for the Early Management of 
+Patients With Acute Ischemic Stroke: A Guideline for Healthcare Professionals From the American Heart Association/American Stroke Association. Stroke. 2018 
+Mar;49(3):e46-e110. doi: 10.1161/STR.0000000000000158. Epub 2018 Jan 24. Erratum in: Stroke. 2018 Mar;49(3):e138. Erratum in: Stroke. 2018 Apr 18;: PMID: 29367334.
+2. Wang TY, Nallamothu BK, Krumholz HM, Li S, Roe MT, Jollis JG, Jacobs AK, Holmes DR, Peterson ED, Ting HH. Association of door-in to door-out time with reperfusion 
+delays and outcomes among patients transferred for primary percutaneous coronary intervention. JAMA. 2011 Jun 22;305(24):2540-7. doi: 10.1001/jama.2011.862. PMID: 
+21693742.
+3. Jayaraman MV, Iqbal A, Silver B, et al. Developing a statewide protocol to ensure patients with suspected emergent large vessel occlusion are directly triaged in the ﬁeld 
+to a comprehensive stroke center: how we did it. Journal of Neurointerventional Surgery. 2017 Mar;9(3):330-332. DOI: 10.1136/neurintsurg-2016-012275. PMID: 26940315.
+4. Kasner SE, Sacco RL. Implications of the AHA/ASA Udated Deﬁnition of Stroke for the 21st Century. World Neurology, November. 2013.
+5. Maas WJ, Lahr MMH, Buskens E, van der Zee DJ, Uyttenboogaart M; CONTRAST Investigators. Pathway Design for Acute Stroke Care in the Era of Endovascular 
+Thrombectomy: A Critical Overview of Optimization Efforts. Stroke. 2020 Nov;51(11):3452-3460. doi: 10.1161/STROKEAHA.120.030392. Epub 2020 Oct 19. PMID: 33070713.
+ REFERENCES
+ABBREVIATIONS
+  WHAT IS STROKE? 
+   An episode of 
+neurological 
+dysfunction 
+caused by focal 
+cerebral, spinal or 
+retinal infarction 
+or haemorrhage 
+SYMPTOMS
+ Numbness or 
+weakness 
+especially on one 
+side of the body
+  Loss of 
+consciousness 
+or altered 
+consciousness
+ Language 
+difﬁculties either 
+in speaking or 
+understanding
+ Decreased 
+vision in one 
+or both eyes 
+Difﬁculty in walking, 
+loss of balance or 
+coordination
+ Confusion or 
+loss of memory
+Neck 
+pain
+ Nausea 
+and 
+vomiting 
+ Swallowing 
+difﬁculties
+ Paralysis of 
+any part of 
+the body, 
+including face
+Sudden severe 
+headache with 
+no known cause
+TYPES OF STROKE
+Ischemic stroke
+Focal cerebral, 
+spinal or retinal 
+infarction
+Intracerebral haemorrhage
+Focal collection of blood within the brain 
+parenchyma or ventricular system that 
+is not caused by trauma
+Subarachnoid 
+haemorrhage
+Bleeding into the 
+subarachnoid space
+ Cerebral venous 
+thrombosis of 
+cerebral venous 
+structure
+Transient Ischemic Attack (TIA)
+Transient episode of neurological dysfunction
+caused by focal cerebral, spinal cord or
+retinal ischemia without acute infarction
+IMAGING- WHAT ALL WE 
+WANT TO KNOW?
+• Parenchyma-bleed vs. 
+Ischemia, area 
+involved
+• Pipes- Occlusion?, 
+location: 1. Large 
+vessel occlusion vs. 
+Distal branch 
+occlusion
+• Perfusion- collaterals? 
+-Multiphase CT 
+angiogram (3rd phase, 
+predicts the outcome) 
+• Penumbra- Tissue at 
+risk (salvageable 
+tissue)
+Assess the 4Ps of 
+stroke as quickly as 
+possible 
+Time Vs. Information
+  PRELIMINARY 
+MANAGEMENT   
+• Assess and manage ABCs
+• Initiate cardiac 
+monitoring
+• Maintain O2 saturation 
+>94%
+• Establish IV access
+• Determine blood glucose 
+and treat accordingly
+• Determine time of 
+symptom onset or last 
+known normal, and 
+obtain family contact 
+information, preferably a 
+cell phone
+• Triage and RAPID 
+TRANSFER of patient to 
+nearest district hospital 
+with CT
+• Scan facility or Stroke 
+center with facility for 
+thrombolysis
+• Referral hospital to be 
+notiﬁed to handle the 
+referred patient with 
+stroke
+INVESTIGATIONS
+Essential
+• CT scan head
+• ECG
+• Blood Sugar
+Desirable
+• CTA
+• Echocardiogram
+• Lipids
+• Renal Parameter
+Optional
+• MRI/MRA
+• Holter Monitoring
+STROKE PATIENT FLOW
+ACUTE ISCHEMIC STROKE
+   ISCHEMIC
+• IV tPA (0-4.5 Hrs) or endovascular 
+treatment according to eligibility 
+and availability (.9mg/kg/wt)
+• 10% as bolus, remaining 90% as I/V 
+infusion over an hour
+• BP maintained below              
+180/110 mm/Hg
+   HAEMORRHAGIC 
+• Dysphagia assessment,
+• Blood pressure/blood sugar 
+monitoring and IV ﬂuids.
+• Prevention of pneumonia
+• Prophylaxis for deep 
+venous thrombosis etc, 
+monitor and record ECG
+MANAGEMENT
+Stroke onset time < 4. 5 hrs
+• Rapid Assessment, CODE Stroke, Blood pressure and Blood Sugar 
+monitoring, NIHSS, Intravenous lines 
+• Endovascular treatment with Mechanical thrombectomy using 
+stent retriever, aspiration, or hybrid techniques (4.5 hrs to 24hrs) 
+according to eligibility
+Stroke onset time > 4. 5 hrs
+CT SCAN
+NCCT ASPECTS - 7
+Right M1 MCA Occlusion
+CT Perfusion CBV-CBF 
+Mismatch
+Dense MCA Sign
+Mechanical 
+Thrombectomy with 
+removal of clot 
+Gangliocapsular 
+Bleed-Likely 
+hypertensive bleed
+Intraparenchymal Bleed 
+associated with vascular 
+malformation
+OUT OF 
+HOSPITAL
+EARLY ACUTE 
+ISCHEMIC STROKE 
+CARE MANAGEMENT 
+FLOW CHART
+POSITIVE
+RECOGNITION 
+(BY BYSTANDER)
+ASSESS FOR STROKE 
+(I) (FAST, CPSS, LAPSS)
+FIRST MEDICAL 
+CONTACT (II)
+QUALIFIES
+SIMULTA
+NEOUS
+ALL PATIENTS (IV)
+EVALUATE FOR IV 
+ALTEPLASE (VI)
+ADMINISTER IV 
+ALTEPLASE (VIII)
+QUALIFIES
+SELECT PATIENTS (V)
+EVALUATE FOR 
+MECHANICAL 
+THROMBECTOMY (VII)
+<24 HOURS IN SELECT 
+PATIENTS
+ADMINISTER MECHANICAL 
+THROMBECTOMY (IX)
+NIHSS (III)
+IMMEDIATE DIAGNOSTICS (EVALUATING
+PATIENTS FOR IV ALTEPLASE)
+IN EMERGENCY 
+DEPARTMENT
+Diffuse SAH – Ruptured Intracranial 
+Aneurysm
+NIHSS Score Calculation
+No hemorrhage 
+<4.5 Hours 
+No LVO
+LVO
+IVT
+IVT+
+MT
+No LVO
+LVO
+Clinico-
+radiological 
+mismatch 
+Conservative 
+Management
+*DAWN/DIFFUSE CRITERIA
+(BEYOND 6 HOURS)
+*For advanced medical 
+management refer to STW Stroke
+MT*
+4.5 - 24 Hours 
+Hemorrhage 
+CTA
+Aneurysm/AVM
+Surgery/Endova- 
+scular Treatment 
+accordingly
+NCCT  + CTA
+Immediately shift to DSA Cathlab from CT 
+room for Mechanical thrombectomy, IVT if 
+indicated should be started simultaneously
+Groin Puncture Access
+8Fr Balloon Guide catheter, Cannulation 
+of targeted ICA
+Aspiration catheter/Stent Retriever/Both – 
+According to the anatomy and level of 
+occlusion – patient to patient basis 
+Successful 
+recanalization 
+Unsuccessful
+Post-procedure CT Head
+Shift to Neuro ICU for monitoring
+Repeat attempt, maximum 3 
+attempts to be made
+Large Vessel Occlusion (LVO), 
+NIHSS 6-25, No Large Infarct, 
+CBF/CBV>1.8
+      TIME IS BRAIN,SAVE NEURONS SAVE A LIFE
+July/ 2024
+WARNING SIGN (BEFAST)
+• BALANCE: Loss of balance or coordination
+• EYES: Sudden blurred or double vision, 
+sudden, persistent vision trouble
+• FACE: Deviation at the angle of the mouth
+• ARM: Arm drift
+• SPEECH: Slurred speech or the inability to 
+speak or understand
+• TIME: Act fast
+• Sudden new onset of headache or loss of 
+consciousness
+• Sudden giddiness, vomiting and imbalance  
+WARNING SIGN (FAST)
+• F: stands for sudden numbness or 
+weakness of FACE, especially on 
+one side of the body
+• A: stands for sudden numbness or 
+weakness 
+of 
+ARM 
+or 
+LEG 
+especially on one side of the body
+• S: refers to difﬁculty in SPEECH and 
+understanding
+• T: is the TIME to rush to the hospital 
+AVM: Arterio-Venous Malformation
+CBF: Cerebral Blood Flow
+CBV: Cerebral Blood Volume
+CPSS: Cincinnati Prehospital Stroke Scale
+CT:  Computed Tomography
+CTA: CT Angiography
+DSA: Digital Subtraction Angiography
+ECG: Electrocardiogram
+ICA: Internal Carotid Artery
+ICU: Intensive Care Unit
+IVT: Intravenous Thrombolysis
+LAPSS: Los Angeles Prehospital  
+ 
+      Stroke Screen
+MCA: Middle Cerebral Artery
+MRA: MR Angiography
+MRI: Magnetic Resonance Imaging
+MT: Mechanical Thrombectomy
+NCCT: Non-Contrast Computerized   
+ 
+ 
+    Tomography
+NIHSS: National Institute Of Health Stroke  
+ 
+      Scale

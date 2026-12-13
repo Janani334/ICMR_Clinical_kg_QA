@@ -1,0 +1,233 @@
+{
+  "source_pdf": "1726567244_fragility_fractures.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW)\nFRAGILITY FRACTURES\nICD-10-Z87.310\nINVESTIGATIONS\nHOW TO TREAT?\nWHEN AND WHERE TO REFER?\nUltrasound abdomen, gall stones, renal stones and nephrocalcinosis, Ultrasound neck, enlarged parathyroid\nSestamibi scan for parathyroid enlargement\n• To be suspected in fractures resulting from trivial trauma or fall from a standing height or less\n• For example fracture neck of femur, forearm fracture (Colle’s), vertebral fracture\nWHAT ARE FRAGILITY FRACTURES\nFamily history of \nfracture\nPostmenopausal \nfemales\nRenal stone\ndisease \nPancreatitis\nSteroid abuse or \nalternative medications \nor clinical stigma\nof cushing’s\nPremature ovarian \nfailure (less than\n40 years)\nDiabetes\nFracture neck of the femur\nL4 Osteoporotic fracture\nSestamibi Scan for parathyroid adenoma\nChronic diarrhoea or \nbloating sensation\nSmoking, chronic systemic \ndiseases, CKD, CLD, \nEndocrine disorders, \nThyroid disorders, \nHypogonadism\nUse of antiepileptics \nlike phenytoin etc \nCushings with \nhypogonadism\nChronic systemic \nillnesses like \nrheumatoid\narthritis\nBiochemical:\nFasting serum calcium, phosphate, alkaline \nphosphate and albumin (if available) hemogram \nmyeloma-proteins in serum or urine\nFasting blood glucose PTH (parathyroid)\n25 hydroxy Vitamin D, IgA tTg\nRenal function tests, bone markers beta cross LAP \nBone imaging: \nDXA scan osteoporosis T score-osteoporosis ≥ -2.5 severe\nosteoporosis= fracture or T score ≥ -3.0\nX-ray of fracture site Use Z score for age less than 50 for \nmen and premenopausal women\nX-ray lumbar spine (Lateral), pelvis (AP), skull (lateral), \nboth hands \nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.\n©Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nTREATMENT\n•  Daily oral calcium 1-1.5 gm/day\n•  Vitamin D supplementation to maintain serum \n25OHD levels of 30.0-50 ng/ml\n•  Stop smoking alcohol\n•  Inj Zoledronic acid 5mg I/V infusion OR\n•  Inj Denosumab 60mg S/C every 6 months OR\n•  Inj rPTH 20 µg S/C daily for maximum 2 years \nCKD: Chronic kidney disease  \n \n \n \n \nrPTH: recombinant Parathyroid hormone  \n \n \nCLD: Chronic liver disease \n \n \n \n \n \n \nABBREVIATIONS\nPrevious history\nof fracture \nWHAT TO ASK?\nRefer to orthopaedician \nfor fracture management\nsurgical management\nRefer to endocrinologist \nfor evaluation and \ntreatment of osteoporosis\n      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES\nResuscitate the patient if needed\nStabilize the fracture\nJuly/ 2022",
+      "extraction": {
+        "disease_name": "Fragility Fractures",
+        "specialty": "Endocrinology / Orthopedics",
+        "icd_codes": [
+          "Z87.310"
+        ],
+        "symptoms": [
+          "fractures resulting from trivial trauma",
+          "fall from a standing height or less",
+          "chronic diarrhoea or bloating sensation"
+        ],
+        "signs": [
+          "fracture neck of femur",
+          "forearm fracture (Colle's)",
+          "vertebral fracture",
+          "clinical stigma of cushing's"
+        ],
+        "risk_factors": [
+          "Family history of fracture",
+          "Postmenopausal females",
+          "Renal stone disease",
+          "Pancreatitis",
+          "Steroid abuse or alternative medications",
+          "Premature ovarian failure (less than 40 years)",
+          "Diabetes",
+          "Smoking",
+          "chronic systemic diseases",
+          "CKD",
+          "CLD",
+          "Endocrine disorders",
+          "Thyroid disorders",
+          "Hypogonadism",
+          "Use of antiepileptics like phenytoin etc",
+          "Cushings with hypogonadism",
+          "Chronic systemic illnesses like rheumatoid arthritis",
+          "Previous history of fracture"
+        ],
+        "investigations": [
+          {
+            "name": "Ultrasound abdomen",
+            "purpose": "gall stones, renal stones and nephrocalcinosis",
+            "care_level": ""
+          },
+          {
+            "name": "Ultrasound neck",
+            "purpose": "enlarged parathyroid",
+            "care_level": ""
+          },
+          {
+            "name": "Sestamibi scan",
+            "purpose": "parathyroid enlargement",
+            "care_level": ""
+          },
+          {
+            "name": "Fasting serum calcium, phosphate, alkaline phosphate and albumin",
+            "purpose": "Biochemical assessment",
+            "care_level": ""
+          },
+          {
+            "name": "hemogram",
+            "purpose": "Biochemical assessment",
+            "care_level": ""
+          },
+          {
+            "name": "myeloma-proteins in serum or urine",
+            "purpose": "Biochemical assessment",
+            "care_level": ""
+          },
+          {
+            "name": "Fasting blood glucose",
+            "purpose": "Biochemical assessment",
+            "care_level": ""
+          },
+          {
+            "name": "PTH (parathyroid)",
+            "purpose": "Biochemical assessment",
+            "care_level": ""
+          },
+          {
+            "name": "25 hydroxy Vitamin D",
+            "purpose": "Biochemical assessment",
+            "care_level": ""
+          },
+          {
+            "name": "IgA tTg",
+            "purpose": "Biochemical assessment",
+            "care_level": ""
+          },
+          {
+            "name": "Renal function tests",
+            "purpose": "Biochemical assessment",
+            "care_level": ""
+          },
+          {
+            "name": "bone markers beta cross LAP",
+            "purpose": "Bone markers",
+            "care_level": ""
+          },
+          {
+            "name": "DXA scan",
+            "purpose": "osteoporosis T score-osteoporosis >= -2.5 severe osteoporosis= fracture or T score >= -3.0",
+            "care_level": ""
+          },
+          {
+            "name": "X-ray of fracture site",
+            "purpose": "Bone imaging",
+            "care_level": ""
+          },
+          {
+            "name": "X-ray lumbar spine (Lateral)",
+            "purpose": "Bone imaging",
+            "care_level": ""
+          },
+          {
+            "name": "pelvis (AP)",
+            "purpose": "Bone imaging",
+            "care_level": ""
+          },
+          {
+            "name": "skull (lateral)",
+            "purpose": "Bone imaging",
+            "care_level": ""
+          },
+          {
+            "name": "both hands",
+            "purpose": "Bone imaging",
+            "care_level": ""
+          },
+          {
+            "name": "Sestamibi Scan",
+            "purpose": "parathyroid adenoma",
+            "care_level": ""
+          }
+        ],
+        "drugs": [
+          {
+            "name": "calcium",
+            "dose": "1-1.5 gm/day",
+            "route": "oral",
+            "frequency": "Daily",
+            "duration": "",
+            "indication": "Treatment",
+            "population": ""
+          },
+          {
+            "name": "Vitamin D",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "supplementation to maintain serum 25OHD levels of 30.0-50 ng/ml",
+            "population": ""
+          },
+          {
+            "name": "Zoledronic acid",
+            "dose": "5mg",
+            "route": "I/V",
+            "frequency": "infusion",
+            "duration": "",
+            "indication": "Treatment",
+            "population": ""
+          },
+          {
+            "name": "Denosumab",
+            "dose": "60mg",
+            "route": "S/C",
+            "frequency": "every 6 months",
+            "duration": "",
+            "indication": "Treatment",
+            "population": ""
+          },
+          {
+            "name": "rPTH",
+            "dose": "20 µg",
+            "route": "S/C",
+            "frequency": "daily",
+            "duration": "maximum 2 years",
+            "indication": "Treatment",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Resuscitate the patient if needed",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Stabilize the fracture",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Daily oral calcium 1-1.5 gm/day",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Vitamin D supplementation to maintain serum 25OHD levels of 30.0-50 ng/ml",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "Stop smoking alcohol",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Refer to orthopaedician for fracture management surgical management",
+          "Refer to endocrinologist for evaluation and treatment of osteoporosis"
+        ],
+        "red_flags": [],
+        "complications": [],
+        "differential_diagnoses": [],
+        "procedures": [
+          "surgical management"
+        ],
+        "patient_advice": [
+          "Stop smoking alcohol"
+        ]
+      }
+    }
+  ]
+}

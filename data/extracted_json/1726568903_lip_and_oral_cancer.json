@@ -1,0 +1,170 @@
+{
+  "source_pdf": "1726568903_lip_and_oral_cancer.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW)\nLIP AND ORAL CANCER\nICD-10-C 06.9\n• Tobacco\n• Alcohol\n• Areca nut\n• Sharp tooth\n• Ill-ﬁtting \ndentures\nNon healing ulcer/ sore in \nthe mouth especially in a \ntobacco chewer or smoker\nOral premalignant disorders \n(OPMD): leukoplakia/   \n  erythroplakia/sub mucous \nﬁbrosis, lichen planus\nNeck mass\nDifﬁculty in opening \nmouth\nDifﬁculty in protrusion \nof tongue\nPain referred \nto ear\nScreening can detect OPMD and invasive \ncancer early and improve outcome. \nTreatment of oral cancer is ideally delivered \nby a multidisciplinary team(MDT)\n• Clinical examination, +/- examination \nunder anaesthesia (EUA), assess pain, \nnutritional status, & oro-dental hygiene  \n• USG neck / CT scan head & neck\n• Evaluate upper aerodigestive tract for \nsecond primary\n• Biopsy from primary site, FNAC from \nneck node\n• CBC, LFT, RFT, blood sugar, chest X-ray, \nECG\n• Tobacco cessation for patient and care \ngivers\n• Pure tone audiometry (PTA)\n• Speech and swallowing assessment\n• Deﬁne clinical and radiological staging, \ngoals of treatment        \nEVALUATION\n      PREVENT ORAL CANCER BY TOBACCO CONTROL\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.\n©Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nTREATMENT\nFOLLOW UP\nABBREVIATIONS\nFollow up: 3 monthly for the ﬁrst 3 years, 6 monthly for years 4 \n& 5 and annually thereafter with clinical examination at every \nvisit, evaluation of symptoms as they present and endoscopy \nof the upper aerodigestive tract annually\nT4B N3 (TONGUE AND BUCCAL CANCERS WITH SKULL \nBASE/ INTERNAL CAROTID ARTERY INVOLVEMENT \nT1 T2, N0 CANCER\nOPTIONS WITH CURATIVE INTENT\nInitial surgery preferred (wide excision with 1 cm \nmargins &  supra-omohyoid neck dissection \n(Level I – III) with reconstruction \nOR \nRadical radiation therapy\nOPTIONS WITH CURATIVE INTENT\nInitial surgery: wide excision with 1 cm margins +\ncomprehensive neck dissection and reconstruction\nOR\nChemoradiation\nOR\nNeo-adjuvant CT followed by surgery\nINDICATIONS FOR ADJUVANT RT\nClose margin, positive node(s), or presence of any \ntwo of following: LVI, PNI, high grade\nINDICATIONS FOR ADJUVANT CT-RT: \nMetastatic nodes with extracapsular extension, \ninvolved margins\nAIM OF TREATMENT IS PALLIATION\nب Palliative chemotherapy\nب RT\nب Immunotherapy\nب Best supportive care\nT3 T4A, N0 N1 N2\nLarge SCC \nlower Lip\nIntraoperative image \nfollowing tumor excision\nPostoperative results following\nreconstruction\nTo identify recurrences and second primary cancers\nTreatment of common side effects - xerostomia, speech and \nswallowing issues, nutrition and physical rehabilitation, dental \ncare should be looked after by the members of \nmultidisciplinary team\nEmphasize tobacco cessation for patients\n Set a quit date, tell your family \n Remove tobacco / cigarettes from your home, car, and work\n• Tobacco withdrawal symptoms:\n Trouble sleeping\n Feeling irritable, anxious, or restless\n Getting frustrated or angry\n Having trouble thinking clearly\n• Counsellor’s help is available to deal with the cravings and triggers\n• Can combine nicotine replacement with or ± bupropion\nTHE DRUG OF CHOICE FOR CONCURRENT CHEMOTHERAPY IS CISPLATIN \nAdjuvant radiation\nThe minimum post-operative radiation dose is 60 \nGy/ 6 weeks/ 30# or equivalent to the primary and \nnodal areas using conventional treatment planning, \n3DCRT or IMRT\nRadical radiation\n66-70 Gy is delivered using conventional planning / \n3DCRT/IMRT through a telecobalt machine or a LINAC \nat 1.8 to 2 Gy per fraction over 7-8 weeks (or a \nbiologically equivalent dose) with adequate margins all \naround the lesion and including level I, II and III nodes\nCBC: Complete blood count\nCT: Chemotherapy\nEUA: Examination under anaesthesia\nFNAC: Fine needle aspiration cytology\nIMRT: Intensity-modulated radiation therapy\nLFT: Liver function tests\nLVI: Lymphovascular invasion\nMDT: Multidisciplinary team\nOPMD: Oculopharyngeal muscular dystrophy\nPNI: Perineural invasion\nPTA: Pure tone audiometry\nRFT: Renal function tests\nRT: Radiotherapy\nUSG: Ultrasound sonography test\nJuly/ 2020\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India",
+      "extraction": {
+        "disease_name": "Lip and Oral Cancer",
+        "specialty": "Oncology",
+        "icd_codes": [
+          "ICD-10-C 06.9"
+        ],
+        "symptoms": [
+          "Non healing ulcer/ sore in the mouth",
+          "Pain referred to ear",
+          "Difficulty in opening mouth",
+          "Difficulty in protrusion of tongue",
+          "Tobacco withdrawal symptoms"
+        ],
+        "signs": [
+          "Neck mass",
+          "Oral premalignant disorders"
+        ],
+        "risk_factors": [
+          "Tobacco",
+          "Alcohol",
+          "Areca nut",
+          "Sharp tooth",
+          "Ill-fitting dentures"
+        ],
+        "investigations": [
+          {
+            "name": "Clinical examination",
+            "purpose": "assess pain, nutritional status, & oro-dental hygiene",
+            "care_level": ""
+          },
+          {
+            "name": "examination under anaesthesia (EUA)",
+            "purpose": "evaluation",
+            "care_level": ""
+          },
+          {
+            "name": "USG neck / CT scan head & neck",
+            "purpose": "evaluation",
+            "care_level": ""
+          },
+          {
+            "name": "Evaluate upper aerodigestive tract",
+            "purpose": "for second primary",
+            "care_level": ""
+          },
+          {
+            "name": "Biopsy",
+            "purpose": "from primary site",
+            "care_level": ""
+          },
+          {
+            "name": "FNAC",
+            "purpose": "from neck node",
+            "care_level": ""
+          },
+          {
+            "name": "CBC, LFT, RFT, blood sugar, chest X-ray, ECG",
+            "purpose": "evaluation",
+            "care_level": ""
+          },
+          {
+            "name": "Pure tone audiometry (PTA)",
+            "purpose": "evaluation",
+            "care_level": ""
+          },
+          {
+            "name": "Speech and swallowing assessment",
+            "purpose": "evaluation",
+            "care_level": ""
+          }
+        ],
+        "drugs": [
+          {
+            "name": "Cisplatin",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "concurrent chemotherapy",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Clinical examination, +/- examination under anaesthesia (EUA), assess pain, nutritional status, & oro-dental hygiene",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "USG neck / CT scan head & neck",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Evaluate upper aerodigestive tract for second primary",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Biopsy from primary site, FNAC from neck node",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "CBC, LFT, RFT, blood sugar, chest X-ray, ECG",
+            "care_level": ""
+          },
+          {
+            "order": 6,
+            "action": "Tobacco cessation for patient and care givers",
+            "care_level": ""
+          },
+          {
+            "order": 7,
+            "action": "Pure tone audiometry (PTA)",
+            "care_level": ""
+          },
+          {
+            "order": 8,
+            "action": "Speech and swallowing assessment",
+            "care_level": ""
+          },
+          {
+            "order": 9,
+            "action": "Define clinical and radiological staging, goals of treatment",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [],
+        "red_flags": [
+          "T4B N3 (TONGUE AND BUCCAL CANCERS WITH SKULL BASE/ INTERNAL CAROTID ARTERY INVOLVEMENT"
+        ],
+        "complications": [
+          "xerostomia",
+          "speech and swallowing issues",
+          "recurrences",
+          "second primary cancers"
+        ],
+        "differential_diagnoses": [],
+        "procedures": [
+          "Initial surgery preferred (wide excision with 1 cm margins & supra-omohyoid neck dissection (Level I – III) with reconstruction",
+          "Radical radiation therapy",
+          "wide excision with 1 cm margins + comprehensive neck dissection and reconstruction",
+          "Chemoradiation",
+          "Neo-adjuvant CT followed by surgery",
+          "Adjuvant radiation",
+          "Radical radiation",
+          "Palliative chemotherapy",
+          "RT",
+          "Immunotherapy",
+          "Best supportive care"
+        ],
+        "patient_advice": [
+          "Emphasize tobacco cessation for patients",
+          "Set a quit date, tell your family",
+          "Remove tobacco / cigarettes from your home, car, and work"
+        ]
+      }
+    }
+  ]
+}

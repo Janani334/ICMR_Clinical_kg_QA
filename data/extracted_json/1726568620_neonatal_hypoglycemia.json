@@ -1,0 +1,133 @@
+{
+  "source_pdf": "1726568620_neonatal_hypoglycemia.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStop IV ﬂuids when \neuglycemic on GIR 4 \nmg/kg/min\nEuglycemic for 24 \nhours on IV ﬂuids\n• Wean @ 2 mg/kg/min \nevery 6 hourly\n• Increase oral feeds\n• Monitor BG every 6 \nhourly\nIncrease GIR @ 2 \nmg/kg/min till max GIR 12 \nmg/kg/min\nCONSIDER DRUGS* AND REFER \nTO HIGHER CENTRE\nBG < 45 mg/dL\nRefractory hypoglycemia: \nHigh (>12 mg/kg/min for 24 \nhours) or persistent (> 7 \ndays)  GIR requirement \nStandard Treatment Workﬂow (STW)\nNEONATAL HYPOGLYCEMIA\nICD-10-P70.4\nABBREVIATIONS\nWHOM TO SCREEN FOR HYPOGLYCEMIA?\nSCHEDULE OF BLOOD GLUCOSE (BG) \nMONITORING (PREFEED)\nCATEGORY \nTIME SCHEDULE\nAt-risk infants\nAt 2, 6, 12, 24, 48, 72 \nhours of life\n Infants on IV ﬂuids/ \nparenteral nutrition\nEvery 6-8 hours \nHOW TO MONITOR BLOOD GLUCOSE (BG)?\n• Use Glucose reagent strips along with a \nglucometer\n• Low value (< 45 mg/dL) – Send a blood \nsample to the lab for conﬁrmation\n• Do not delay treatment\nBLOOD GLUCOSE <45 mg/dL\nRE-CHECK BG AFTER 1 HOUR  \nStart IV glucose \ninfusion if: \nBG < 45 despite one \nattempt of feeding\nOR\nBaby becomes \nsymptomatic\nPREVENTION OF HYPOGLYCEMIA \n• Support mother for early initiation and \nregular breastfeeding\n• Maintain normothermia \n• Do not feed 5%, 10% or 25% dextrose as a \nsubstitute for breast milk \n  PRACTICAL POINTS\n• Avoid > 12.5-15%  dextrose infusion through a \nperipheral vein\n• Use a syringe/ infusion pump to deliver \nglucose\n• Avoid frequent dextrose boluses \n• Send blood in ﬂuoride or oxalate vial for \nlaboratory glucose estimation \n• Always search for an underlying cause - \npolycythemia, sepsis, meningitis, \nhypothermia, IUGR\n• Do not give antibiotics unless sepsis is \nsuspected (refer to STW on sepsis)\nRe-check BG every 30 mins till 2 values \n≥ 45 mg/dL & then every 6 hrs\n  If BG ≥ 45 mg/dL\n• Continue feeds\n• Continue BG \nmonitoring \nevery 6 hourly \nfor 24 hours\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.\n©Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nSYMPTOMATIC OR BG < 20mg/dL \n• IV bolus: 2 mL/kg 10% dextrose \n• Start IV infusion of dextrose at a \nglucose infusion rate (GIR) of 6 \nmg/kg/min\nASYMPTOMATIC\n• Immediate supervised feeding\n• Breastfeeding or a measured volume of \nexpressed breast milk (formula milk if EBM \nnot available) by paladai or gavage\nDo not monitor blood glucose routinely in term healthy AGA infants\nLOOK FOR FOLLOWING SYMPTOMS AND SIGNS\n *DRUGS FOR REFRACTORY HYPOGLYCEMIA\nJuly/ 2020\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\n• Preterm infants (< 37 weeks gestational age)\n• Low birth weight Infants (< 2500 g)\n• Small for gestation age (SGA): birth weight < 10th percentile\n• Large for gestation age (LGA): birth weight > 90th percentile\n• Infant of diabetic mother (IDM) \n• Sick infants (eg: sepsis, asphyxia, respiratory distress, shock,polycythemia, seizure) \n• Post exchange blood transfusion \n• Infants on intravenous ﬂuids and parenteral nutrition\n• Stupor, lethargy, limpness\n• Jitteriness, tremors, convulsions\n• Episodes of cyanosis, apnea or tachypnea\n• Weak and high-pitched cry \n• Difﬁculty in feeding\nAGA : Appropriate for Gestational Age\nEBM : Expressed breast milk\nIV : Intravenous\nIM: Intramuscular\nPO : Per oral\nSC : Subcutaneous\nIUGR: Intra uterine growth retardation\n• Hydrocortisone: 5 mg/kg/day IV in two \ndivided doses \n• Diazoxide: 10-25 mg/kg/day PO in three \ndivided doses\n• Glucagon: 300 μg/kg SC or IM\n• Octreotide: 2-10 μg/kg/day SC\nSYMPTOMATIC AS WELL AS ASYMPTOMATIC HYPOGLYCEMIA CAN LEAD TO PERMANENT BRAIN DAMAGE\nBG ≥ 45 mg/dL",
+      "extraction": {
+        "disease_name": "Neonatal Hypoglycemia",
+        "specialty": "Neonatology",
+        "icd_codes": [
+          "P70.4"
+        ],
+        "symptoms": [
+          "Stupor",
+          "lethargy",
+          "limpness",
+          "Jitteriness",
+          "tremors",
+          "convulsions",
+          "Episodes of cyanosis, apnea or tachypnea",
+          "Weak and high-pitched cry",
+          "Difficulty in feeding"
+        ],
+        "signs": [],
+        "risk_factors": [
+          "Preterm infants (< 37 weeks gestational age)",
+          "Low birth weight Infants (< 2500 g)",
+          "Small for gestation age (SGA): birth weight < 10th percentile",
+          "Large for gestation age (LGA): birth weight > 90th percentile",
+          "Infant of diabetic mother (IDM)",
+          "Sick infants (eg: sepsis, asphyxia, respiratory distress, shock,polycythemia, seizure)",
+          "Post exchange blood transfusion",
+          "Infants on intravenous fluids and parenteral nutrition"
+        ],
+        "investigations": [
+          {
+            "name": "Blood glucose monitoring",
+            "purpose": "Screening and monitoring blood glucose",
+            "care_level": ""
+          },
+          {
+            "name": "Laboratory blood glucose estimation",
+            "purpose": "Confirmation of low value (< 45 mg/dL)",
+            "care_level": ""
+          }
+        ],
+        "drugs": [
+          {
+            "name": "10% dextrose",
+            "dose": "2 mL/kg",
+            "route": "IV",
+            "frequency": "bolus",
+            "duration": "",
+            "indication": "Symptomatic or BG < 20mg/dL",
+            "population": ""
+          },
+          {
+            "name": "Hydrocortisone",
+            "dose": "5 mg/kg/day",
+            "route": "IV",
+            "frequency": "two divided doses",
+            "duration": "",
+            "indication": "Refractory hypoglycemia",
+            "population": ""
+          },
+          {
+            "name": "Diazoxide",
+            "dose": "10-25 mg/kg/day",
+            "route": "PO",
+            "frequency": "three divided doses",
+            "duration": "",
+            "indication": "Refractory hypoglycemia",
+            "population": ""
+          },
+          {
+            "name": "Glucagon",
+            "dose": "300 μg/kg",
+            "route": "SC or IM",
+            "frequency": "",
+            "duration": "",
+            "indication": "Refractory hypoglycemia",
+            "population": ""
+          },
+          {
+            "name": "Octreotide",
+            "dose": "2-10 μg/kg/day",
+            "route": "SC",
+            "frequency": "",
+            "duration": "",
+            "indication": "Refractory hypoglycemia",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Immediate supervised feeding for asymptomatic infants",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "IV bolus 2 mL/kg 10% dextrose and start IV infusion of dextrose at GIR 6 mg/kg/min for symptomatic or BG < 20mg/dL",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Re-check BG every 30 mins till 2 values >= 45 mg/dL & then every 6 hrs",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Refractory hypoglycemia: High (>12 mg/kg/min for 24 hours) or persistent (> 7 days) GIR requirement"
+        ],
+        "red_flags": [
+          "BG < 45 mg/dL",
+          "Refractory hypoglycemia"
+        ],
+        "complications": [
+          "Permanent brain damage"
+        ],
+        "differential_diagnoses": [],
+        "procedures": [],
+        "patient_advice": [
+          "Support mother for early initiation and regular breastfeeding",
+          "Maintain normothermia",
+          "Do not feed 5%, 10% or 25% dextrose as a substitute for breast milk"
+        ]
+      }
+    }
+  ]
+}

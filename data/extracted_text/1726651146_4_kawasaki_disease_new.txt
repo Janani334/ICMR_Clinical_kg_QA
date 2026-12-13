@@ -1,0 +1,365 @@
+
+===== PAGE 1 =====
+DELAY IN DIAGNOSING KAWASAKI DISEASE CAN RESULT IN ADVERSE CLINICAL OUTCOMES 
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert 
+opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no 
+indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family 
+Welfare, Government of India.
+Standard Treatment Workﬂow (STW)
+KAWASAKI DISEASE
+ICD-10-M30.3
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+REFERENCES
+ABBREVATIONS
+TREATMENT
+INVESTIGATIONS
+• CBC
+• CRP
+• ESR
+• Serum 
+electrolytes
+• LFT
+• Urine 
+microscopy
+• Echocardio- 
+gram
+1.
+McCrindle BW, Rowley AH, Newburger JW, Burns JC, Bolger AF, Gewitz M, Baker AL, Jackson MA, Takahashi M, Shah PB, Kobayashi T, Wu MH, Saji TT, Pahl E; American Heart Association Rheumatic Fever, Endocarditis, and Kawasaki Disease Committee of the Council on 
+Cardiovascular Disease in the Young; Council on Cardiovascular and Stroke Nursing; Council on Cardiovascular Surgery and Anesthesia; and Council on Epidemiology and Prevention. Diagnosis, Treatment, and Long-Term Management of Kawasaki Disease: A Scientiﬁc 
+Statement for Health Professionals From the American Heart Association. Circulation. 2017 Apr 25;135(17):e927-e999. doi: 10.1161/CIR.0000000000000484. Epub 2017 Mar 29. Erratum in: Circulation. 2019 Jul 30;140(5):e181-e184. doi: 10.1161/CIR.0000000000000703. PMID: 28356445.
+MANAGEMENT
+CBC: Complete Blood Count 
+KD: Kawasaki Disease 
+ 
+ 
+LV: Left Ventricle  
+ 
+ 
+ 
+   SJS: Stevens-Johnson Syndrome
+CMV: Cytomegalovirus 
+ 
+LAD: Left anterior Descending Artery 
+MAS: Macrophage Activation Syndrome 
+ 
+    SSSS: Staphylococcal Scalded        
+CRP: C-reactive Protein 
+ 
+LFT: Liver Function Test 
+ 
+ 
+RCA: Right coronary Artery 
+     
+ 
+ 
+Skin Syndrome             
+EBV: Epstein-Barr Virus 
+ 
+LMWH: Low Molecular Weight Heparin 
+SGOT: Serum Glutamic Oxaloacetic Transaminase 
+    TSS: Toxic Shock Syndrome
+ESR: Erythrocyte Sedimentation Rate   
+ 
+ 
+ 
+ 
+SGPT: Serum Glutamic-Pyruvic Transaminase 
+    WBC: White Blood Cell
+WHAT TO LOOK FOR?
+• CBC: Leukocytosis –Neutrophilia, 
+Anemia, Thrombocytosis (in 2nd
+week)
+• CRP-
+• ESR-
+• LFT: SGOT, SGPT -  , Albumin 
+• Serum electrolytes – Sodium
+• Urine microscopy- Sterile pyuria
+• ECHO- Coronary artery 
+dimensions, perivascular 
+brightness, lack of tapering, LV 
+dysfunction, mitral regurgitation, 
+pericardial effusion
+WHEN TO START IVIG?
+• In children who meet diagnostic criteria as soon as possible (ideally within 10 
+days of fever onset)
+• Even after 10 days of illness if evidence of systemic inﬂammation is present 
+(elevated ESR/ CRP) with fever
+• Recurrent KD (repeat episode after complete resolution of previous episode)
+Unavailability of ECHO should not delay IVIG if diagnostic criteria are met
+CONSIDER KD IN DIFFERENTIAL DIAGNOSIS IF 
+PROLONGED FEVER OCCURS IN:
+• Infants < 6 months with irritability
+• Infants with unexplained aseptic 
+meningitis
+• Infants or children with unexplained or 
+culture –negative shock
+• Infants or children with cervical 
+lymphadenitis unresponsive to antibiotics
+• Infants or children with retropharyngeal 
+phlegmon unresponsive to antibiotics
+WHEN NOT TO CONSIDER KD?
+• Bullous/vesicular rash
+• Exudative conjunctivitis
+• Exudative pharyngitis
+• Ulcerative oral lesions
+• Generalized 
+lymphadenopathy
+• Splenomegaly
+DRUGS 
+ 
+ 
+   DOSE   
+ 
+ 
+    DURATION
+IVIG   
+ 
+ 
+2g/kg IV 
+ 
+ 
+Single dose
+(second infusion)
+Pulse methyl 
+ 
+Intravenously (10-30 
+3-5 days  
+prednisolone 
+ 
+mg/kg/day)
+followed by
+Oral prednisolone 
+2mg/kg 
+ 
+ 
+Till CRP is  
+in tapering doses  
+ 
+ 
+ 
+ 
+normal, then
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+taper over 2-3  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+weeks 
+Inﬂiximab  
+ 
+5mg/kg IV over      
+Single dose
+ 
+ 
+ 
+ 
+3-4 hours
+CORONARY ARTERY  
+DRUG  
+ 
+ 
+ 
+DURATION
+No involvement Aspirin* 3-5 mg/kg/day  
+ 
+6-8 weeks
+Only dilatation  
+Aspirin* 3-5 mg/kg/day   
+ 
+6-8 weeks
+Small aneurysm Aspirin* 3-5 mg/kg/day
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Medium  
+ 
+Aspirin* 3-5 mg/kg/day         
+         Till aneurysm 
+aneurysm  
++ Clopidogrel 0.2-1mg/kg/day  
+resolves 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+     (Consult pediatric 
+Giant aneurysm Aspirin* 3-5 mg/kg/day  
+  
+cardiologist)
+ 
+ 
+ 
++ Anticoagulation  
+ 
+ 
+ 
+(Warfarin: 0.2 mg/kg/day   
+ 
+ 
+ 
+loading, then 0.1mg/kg/day 
+ 
+ 
+ 
+or LMWH 1mg/kg/day)
+Positive 
+ECHOCARDIOGRAM:
+Any one of the below-
+• RCA or LAD Z score: ≥ 2.5
+• Coronary artery
+aneurysm 
+• ≥ 3 of the following: 
+LV dysfunction, Mitral 
+regurgitation, pericardial 
+effusion, RCA or LAD Z 
+score: 2 - 2.5
+2-D ECHO imaging:
+Aim for highest 
+resolution & frame rate 
+possible
+Phased array 
+transducer with highest 
+frequency possible
+• Narrow sector width
+• Adjust focus to 
+region of interest
+• Reduce depth
+• Zooming in
+• Optimize gain
+DISCUSS WITH RHEUMATOLOGIST
+• Infants with KD
+• Children with coronary dilatation 
+at time of diagnosis
+• Children with shock and 
+myocarditis
+• Children who have features of 
+secondary MAS
+May need primary intensiﬁcation of 
+therapy in addition to IVIG 
+(Inﬂiximab, Steroids, Cyclosporine, 
+etc.)
+ECHOCARDIOGRAPHY - TO BE DONE BY A PAEDIATRIC CARDIOLOGIST
+Z-SCORE CLASSIFICATION
+< 2  
+ 
+Normal
+2-2.5  
+Only dilatation
+≥ 2.5 to < 5 Small aneurysm
+≥ 5 to < 10 
+Medium aneurysm
+≥ 10 
+ 
+Giant  aneurysm
+INFECTIONS
+Viral: Measles, Adenovirus, Enterovirus, EBV, 
+CMV
+Bacterial: Scarlet fever, Bacterial cervical 
+lymphadenitis, Meningococcemia, leptospirosis
+RHEUMATOLOGICAL DISEASE
+Systemic onset juvenile idiopathic arthritis
+OTHERS
+TSS, SSSS, Drug hypersensitivity reaction, SJS
+≥ 4 signs: CLASSICAL KD
+Investigations
+Treatment
+Fever ( ≥ 5 days) & < 4 signs: OR
+Infants with fever (≥ 7 days)
+Consider INCOMPLETE KD
+Refer to a District Hospital/ 
+Tertiary Pediatric Hospital
+Reassess Patient characteristics
+CRP < 3 mg/dL
+ESR< 40 mm/hr
+Serial clinical and lab 
+re-evaluation if fever persists
+ECHO if peeling develops 
+under nailbeds
+≥ 3 lab ﬁndings
+• Anemia for age
+• Platelet count ≥ 4.5 
+lakhs (> 7 days of 
+fever)
+• Albumin ≤ 3 g/dL
+• Elevated SGPT
+• WBC ≥ 15,000/mm3
+• Urine > 10 WBC/hpf 
+or
+• Positive 
+Echocardiogram
+Investigations
+No
+Yes
+INCOMPLETE KD
+CRP≥ 3 mg/dL and/
+or ESR≥ 40 mm/hr
+EXCLUDE OTHER COMMON 
+DISEASES WITH SIMILAR FINDINGS
+LONG TERM THROMBOPROPHYLAXIS FOR CORONARY ARTERY INVOLVEMENT
+TREATMENT OPTIONS FOR IVIG RESISTANCE (PERSISTENT OR 
+RECRUDESCENT FEVER 36 HOURS AFTER THERAPY WITH IVIG)
+• Intravenous Immunoglobulin-IVIG (2g/kg) as a single 
+infusion over 10-12 hours
+• Aspirin 80-100 mg/kg/day in 4 divided doses –till child 
+is afebrile or 48 to 72 hrs after cessation of fever
+Aspirin: 3-5 mg/kg/day for 6 to 8 weeks
+*If patient is intolerant/resistant to Aspirin - use Clopidogrel
+OTHER CLINICAL FINDINGS
+GIT: Diarrhea, vomiting, 
+abdominal pain
+RS: Cough, rhinorrhea
+CVS: Signs of CCF, new 
+onset murmur, gallop
+MUSCULOSKELETAL: 
+Arthritis, arthralgia
+CNS: Extreme Irritability
+OTHERS: Induration at BCG 
+scar site
+Treatment
+SPECIFIC SIGNS
+A. Lips and oral cavity:
+Erythema & Lip cracking
+Strawberry tongue and/or Diffuse erythema of oral & 
+pharyngeal mucosa
+B.  Changes in extremities:
+Erythema of palms, soles
+Dorsal edema of hands & feet
+Periungual peeling of ﬁngers, toes (2nd & 3rd week)
+C.  Polymorphous exanthem:
+Rash – maculopapular or erythema multiforme-like
+D.  Eyes: Bilateral conjunctival injection without exudate
+E.  Cervical lymphadenopathy (>1.5cm diameter) - mostly 
+unilateral
+Any child with fever for more than 5 days should be evaluated for KD
+Strawberry 
+tongue
+Periungual 
+peeling of 
+ﬁnger
+Edema of feet
+Conjunctival injection
+Maculopapular 
+rash
+July/ 2024

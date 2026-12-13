@@ -1,0 +1,138 @@
+{
+  "source_pdf": "1726569368_congenital_inguinal_hernias.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW)\nCONGENITAL INGUINAL HERNIAS\nICD-10-K46\nTREATMENT OF CHOICE: Inguinal herniotomy or laparoscopic repair under general anaesthesia \n• Complicated hernias may need additional manoeuvres: simple reduction or laproscopic reduction for irreducible hernias, bowel \nrepair/ resection-anastomosis for vascular comprise of bowel \n• In female hernia, the sac should be opened and inspected for presence of fallopian tube which must be preserved. \n• It is recommended that the surgery be carried out by a paediatric surgeon and that anaesthetist should be experienced in paediatric \nand neonatal anaesthesia\nMANDATORY FACILITIES IN THE CENTER\n• Term neonate or pre-term neonate (less than 60 weeks post-conception age): dedicated Surgical NICU managed by pediatric surgeon \nor NICU managed by neonatologist \n• Older kids: round-the-clock paediatrician or paediatric surgeon for post-operative monitoring\n• The primary/ community/ district health centre should make the diagnosis, explain the danger signs to the parents and refer the \npatient to a higher centre with deﬁned infrastructure\n• Children with complicated hernia without peritonitis: Should attempt reduction without sedation. With peritonitis: Insert NG and \ninitiate reduction and refer to higher facility immediately\nTIMING AND PLACE OF SURGERY\n  As early as possible but not a dire emergency. Danger signs should be explained to the parents at the time of making the diagnosis \nitself  Surgical NICU managed by Pediatric Surgeon or NICU managed by neonatologist\n  In inborn neonates who are diagnosed with inguinal hernia, surgery should preferably be performed prior to discharge \nFOLLOW-UP: WITH WHOM?\n• The ﬁrst follow-up after discharge should be with the operating surgeon. \n• Subsequent follow-up may be with the primary health centre close to the residence of the patient subject to approval by the \noperative surgeon\nComplicated\nIrreducible with \nfeatures of peritonitis\nStabilize followed by \nurgent surgery\nSurgeon’s comfort\nSWELLING: Inguinal or inguinoscrotal (inguinolabial), \nreducible (with or without gurgling sound) or \nirreducible, cough impulse\nSILK GLOVE SIGN: Palpable silky thickening of cord\nCONTRALATERAL INGUINAL HERNIA: Upto 20% of patients \nmay have synchronous contralateral inguinal hernia\nAGGRAVATING FACTORS: In males with bilateral inguinal \nhernia (especially if associated with umbilical hernia), \nlower urinary tract outﬂow obstruction must be \nruled out; connective tissue disorders, etc\nCONTENT OF SWELLING: Usually only bowel and \nomentum, ovary (and/ or fallopian tube) in females \nand testis in boys with associated cryptorchidism; \ntorsion of gonad to be ruled out\nLOOK FOR DANGER SIGNS \nSWELLING: Located in groin, \nlabia, scrotum or \ninguino-scrotal, intermittent, \nreducible or irreducible, \nmore prominent upon \nstraining or crying\nEXAMINATION\nESSENTIAL: Hemogram, serum electrolytes, other blood \ninvestigations depending upon general condition of patient and \nco-morbidities as per anaesthetist\nDESIRABLE: Ultrasonography & Karyotype (in all female inguinal \nhernias) to rule out complete androgen insensitivity syndrome\nPRE-ANAESTHESIA ASSESSMENT\n      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES\nPRESENTATION\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.\n©Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nUrgent surgery\nINGUINAL HERNIA DECISION TREE\nTREATMENT (SURGERY)\nINVESTIGATION\nWHAT IS IT?\nCondition wherein the  \nprocessus vaginalis fails to \nobliterate after descent of \nthe respective testis \nresulting in protrusion of \nbowel, omentum or other \nintra-abdominal contents \ninto the inguinal canal or \nbeyond. \nOccurs in 1-5% of \nnew-borns, 10% of \npreterm new-borns\nCONSTITUTIONAL SYMPTOMS: \nWhen the hernia is \nincarcerated, and the \nbowel perforated\nABDOMINAL DISTENTION, \nOBSTIPATION OR VOMITING \n(BILIOUS OR NON-BILIOUS): \nWhen the hernia is \nobstructed or incarcerated\nHerniotomy by inguinal \napproach\nLaparotomy by lower transverse incision, reduction of con-\ntents & deep ring closure/ tightening\nIrreducible with No \nsigns of peritonitis\nReduction\n(+ sedation)\nReduction \nsuccessful\nReduction not \nsuccessful\nHerniotomy after \n24-48 hours\nUncomplicated\nLap repair of hernia \nalong with Herniotomy\nDANGER SIGNS\n  Irreducibility of swelling in isolation or associated \nwith:\n• Irritable, inconsolable child\n• Distention of abdomen and obstipation\n• Bilious vomiting\n• Unilateral, swollen and erythematous labia: may \nsuggest torsion of ovary\n• Peritonitis\nNote: Few scenarios like doubtful contralateral hernia, patients with conditions like exstrophic bladder may require bilateral exploration\nJuly/ 2022\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nObstructive inguinal hernia",
+      "extraction": {
+        "disease_name": "Congenital Inguinal Hernias",
+        "specialty": "Pediatric Surgery",
+        "icd_codes": [
+          "K46"
+        ],
+        "symptoms": [
+          "Swelling in groin, labia, scrotum or inguino-scrotal",
+          "Swelling intermittent, reducible or irreducible",
+          "Swelling more prominent upon straining or crying",
+          "Abdominal distention",
+          "Obstipation",
+          "Vomiting (bilious or non-bilious)"
+        ],
+        "signs": [
+          "Reducible with or without gurgling sound",
+          "Irreducible",
+          "Cough impulse",
+          "Silk glove sign: palpable silky thickening of cord",
+          "Unilateral, swollen and erythematous labia",
+          "Peritonitis"
+        ],
+        "risk_factors": [
+          "Pre-term neonate",
+          "Connective tissue disorders",
+          "Cryptorchidism"
+        ],
+        "investigations": [
+          {
+            "name": "Hemogram",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Serum electrolytes",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Other blood investigations",
+            "purpose": "Depending upon general condition of patient and co-morbidities as per anaesthetist",
+            "care_level": ""
+          },
+          {
+            "name": "Ultrasonography",
+            "purpose": "Desirable investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Karyotype",
+            "purpose": "In all female inguinal hernias to rule out complete androgen insensitivity syndrome",
+            "care_level": ""
+          }
+        ],
+        "drugs": [],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Attempt reduction without sedation for children with complicated hernia without peritonitis",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Insert NG and initiate reduction and refer to higher facility immediately for children with peritonitis",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Stabilize followed by urgent surgery for irreducible with features of peritonitis",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Reduction (+ sedation) for irreducible with no signs of peritonitis",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "Herniotomy after 24-48 hours if reduction successful",
+            "care_level": ""
+          },
+          {
+            "order": 6,
+            "action": "Urgent surgery if reduction not successful",
+            "care_level": ""
+          },
+          {
+            "order": 7,
+            "action": "Inguinal herniotomy or laparoscopic repair under general anaesthesia",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Refer the patient to a higher centre with defined infrastructure from primary/ community/ district health centre"
+        ],
+        "red_flags": [
+          "Irreducibility of swelling",
+          "Irritable, inconsolable child",
+          "Distention of abdomen and obstipation",
+          "Bilious vomiting",
+          "Unilateral, swollen and erythematous labia",
+          "Peritonitis"
+        ],
+        "complications": [
+          "Vascular comprise of bowel",
+          "Torsion of gonad",
+          "Torsion of ovary",
+          "Bowel perforation",
+          "Incarcerated hernia",
+          "Obstructed hernia"
+        ],
+        "differential_diagnoses": [
+          "Complete androgen insensitivity syndrome"
+        ],
+        "procedures": [
+          "Inguinal herniotomy",
+          "Laparoscopic repair",
+          "Simple reduction",
+          "Laproscopic reduction",
+          "Bowel repair/ resection-anastomosis",
+          "Herniotomy by inguinal approach",
+          "Laparotomy by lower transverse incision, reduction of contents & deep ring closure/ tightening"
+        ],
+        "patient_advice": [
+          "Danger signs should be explained to the parents at the time of making the diagnosis itself"
+        ]
+      }
+    }
+  ]
+}

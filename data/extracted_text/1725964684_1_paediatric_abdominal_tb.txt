@@ -1,0 +1,254 @@
+
+===== PAGE 1 =====
+Standard Treatment Workﬂow (STW) for the Management of
+PAEDIATRIC ABDOMINAL TUBERCULOSIS
+ICD-10-A18.31
+EXAMINATION FINDINGS
+PERITONEAL TB
+NODAL TB
+• Pain abdomen
+• Fever
+• Palpable abdominal lump
+INTESTINAL TB
+VISCERAL TB (LIVER, 
+SPLEEN, PANCREAS)
+• Abdominal pain, distension
+• Fever
+• Weight loss
+TREATMENT
+• Start treatment & follow-up as per NTEP 
+• ATT  for 6 months (2HRZE + 4HRE)
+• Pyridoxine supplementation- 10 mg/day
+• Steroids- Routinely not recommended (SAIO)
+• Supportive treatment- Management of 
+SAM/Malnutrition as per national guidelines
+• Surgical treatment:
+› Acute intestinal obstruction, Bowel 
+perforation
+› Persistence of obstructive symptoms 
+despite conservative management & ATT
+WHEN TO REFER?         
+• Diagnosis is uncertain & 
+additional 
+investigations are 
+required
+• Acute intestinal 
+obstruction or bowel 
+perforation
+• DR TB
+• No response to 
+appropriate treatment
+• Oral drug (ATT) 
+intolerance/cannot be 
+given
+MONITORING
+• Assessment of response to treatment: 
+› Clinical follow up - every month during 
+treatment & after that every 3 months
+› Radiologically by USG - At the end of 
+treatment or if worsening or non response to 
+treatment
+› Microbiological - If worsening or non 
+response to treatment
+• Pointers towards DR TB investigation:
+› Non response to treatment or Worsening or 
+deterioration of constitutional symptoms 
+after initial improvement. Rule out Crohn's 
+disease OR Inﬂammatory Bowel Disease
+• Obstructive symptoms may persist or worsen 
+despite treatment with appropriate ATT
+• Monitor for 
+› Adherence to treatment (ATT)
+› Adverse drug reactions- ATT induced 
+1. National TB Elimination Programme, Central TB Division. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India. 
+https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  Last access on 10 March, 2022.
+2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India accessed at 
+https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 10 March, 2022.
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+March/ 2022
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+• Anthropometry
+• General physical & systemic 
+examination 
+• Look for peripheral LAP, 
+ascites, hepatosplenomegaly, 
+doughy feel of abdomen, 
+palpable abdominal lump, 
+visible peristalsis or a moving 
+mass -"gola" formation due 
+to partially obstructed 
+dilated bowel loop
+• One or more of following
+› Recurrent/chronic 
+abdominal pain in presence 
+   of red ﬂag signs
+› Abdominal distension/mass
+› Altered bowel habits
+• Constitutional symptoms like 
+Presence of Fever >2 weeks, 
+Anorexia, Unexplained weight 
+loss or no weight gain in last 3 
+months despite adequate 
+nutrition may be present
+• History of contact with TB 
+patient may also be present
+• Recurrent intestinal colic
+• Altered bowel habits
+• Chronic diarrhoea
+• Partial/complete intestinal 
+obstruction
+• Weight loss, anorexia
+• Palpable abdominal lump
+• Lower gastrointestinal 
+bleeding
+• Abdominal pain
+• Fever
+• Jaundice
+• Weight loss
+• Anorexia
+• Hepatomegaly
+• Splenomegaly
+• Hepatic abscess
+• Palpable 
+abdominal lump
+• Abnormal LFTs
+WHEN TO SUSPECT? 
+CLINICAL FEATURES SPECIFIC TO TYPE OF ABDOMINAL TB
+  RED FLAGS 
+• Pain abdomen waking child 
+from sleep
+• Chronic, severe, or nocturnal 
+diarrhea
+• Presence of constitutional 
+symptoms like fever, 
+anorexia, weight loss, etc.
+• Localized distension or mass
+ESSENTIAL
+• Ultrasound abdomen
+Ascites
+Essential
+• If exudative ascites, ascitic ﬂuid 
+for NAAT, TB culture
+• No role of ADA
+Enlarged Abdominal mass
+Desirable
+• USG guided Abdominal 
+mass-FNA for cytology, NAAT, TB 
+culture
+Optional
+• USG/CT guided core biopsy of LN 
+for histology, NAAT, TB culture
+Intestinal involvement
+Desirable
+• CECT Abdomen/CT enterography
+• USG guided Abdominal Mass -FNA for 
+cytology, NAAT, culture
+Optional
+• Ileocolonoscopy, tissue biopsy (HPE, NAAT)
+• Laparoscopy, tissue biopsy for HPE, NAAT
+INVESTIGATIONS
+MANAGEMENT
+ABBREVIATIONS
+REFERENCES
+DIAGNOSTIC ALGORITHM
+SUGGESTIVE FINDINGS
+• Abdominal LN : 
+measuring >15 mm in 
+short axis, conglomerate 
+and/or central necrosis
+• Omental/mesenteric 
+thickening >15 mm with 
+increased echogenicity
+• Ileocaecal wall 
+thickening
+NON SPECIFIC FINDINGS
+•  Intraabdominal ﬂuid 
+(free or loculated) or 
+Inter-loop ascites
+•  Ascitic ﬂuid with 
+multiple septations
+•  Abdominal LAP with 
+SAD <15 mm in 
+absence of red ﬂag 
+signs
+If abdominal TB suspected
+Look for peripheral nodes, get CXR and Abdominal USG
+USG suggestive of TB
+USG  normal
+CXR abnormal
+Peripheral nodes +
+No peripheral nodes CXR Normal
+Evaluate for other causes/
+ Refer to higher centre
+Sputum/GA/IS for NAAT/TB 
+culture 
+Start treatment
+Start treatment
+Ascites
+FNA for  NAAT/TB 
+culture/Cytopathology
+Lymphadenopathy or 
+abdominal mass
+Ileocecal TB*
+Start treatment
+Start treatment
+Positive
+Positive
+Positive
+Negative*
+Negative*
+Ascitic ﬂuid aspiration - 
+Cytology, protein, sugar 
+If Exudative with lymphocytic predominance, 
+ascitic ﬂuid for NAAT/TB culture
+FNA for NAAT/TB 
+culture/Cytopathology* 
+where feasible
+CECT Abdomen/CT 
+enterography#
+Positive
+*Consider USG guided FNA from abdominal nodes/ refer to higher centre if not available or feasible 
+#Consider CECT Abdomen/CT enterography if Isolated ileocaecal thickening or LN sampling not 
+feasible/Refer to higher centre if not available  
+• Chest X Ray 
+• sputum/GA/IS (If CXR abnormal) for NAAT, TB culture
+• Ascitic ﬂuid (If present) for cytology, protein & albumin
+• Peripheral LN-FNA (If size >2 cm) for cytology, NAAT, TB 
+culture
+ATT- Antitubercular treatment 
+ 
+CECT- Contrast Enhanced Computed Tomography
+CT- Computed Tomography
+CXR- Chest X-Ray
+DR-TB- Drug Resistant tuberculosis
+E- Ethambutol 
+ 
+FNA- Fine Needle Aspiration 
+ 
+GA- Gastric Aspirate
+H- Isoniazid
+HPE- Histopathological Examination
+IBD-Inﬂammatory Bowel Disease
+IS- Induced Sputum
+LAP- Lymphadenopathy  
+ 
+LN- Lymph Node 
+MGIT- Mycobacteria Growth Indicator Tube 
+NAAT- Nucleic Acid Ampliﬁcation Test 
+R- Rifampicin 
+ 
+SAD- Sagittal Abdominal Diameter
+SAIO- Sub Acute Intestinal Obstruction 
+ 
+SAM- Severe Acute Malnutrition
+USG- Ultrasonography  
+Z- Pyrazinamide
+• DO NOT start Empirical ATT with isolated:
+› Recurrent/Chronic abdominal pain without 
+red ﬂag signs
+› Chronic diarrhoea without proper evaluation
+› Failure to gain weight

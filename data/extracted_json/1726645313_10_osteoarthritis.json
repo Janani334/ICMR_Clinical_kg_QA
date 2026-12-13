@@ -1,0 +1,99 @@
+{
+  "source_pdf": "1726645313_10_osteoarthritis.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW)\nOSTEOARTHRITIS OF KNEE JOINT \nICD-10-M19. 9\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nKEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES\nABBREVIATIONS\nSYMPTOMS \n∙ Pain that increases with activity & relieves \nwith rest\n∙ Joint stiffness especially in the morning or \nafter a period of rest for short duration\n∙ Decrease in Range of Motion (ROM) of the \nknee, making it difﬁcult to stand from \nsitting position, get in and out of chair or \ncar, stair climbing, or walk\n∙ Creaking, crackling sounds on movement \nof knee\n∙ Swelling and feeling of warmth in the joint \nmay be present\n∙ Joint line tenderness \n∙ Patello-femoral crepitus\n∙ Decreased ROM\n∙ Deformity (commonly ﬂexion and varus)\n∙ Joint effusion and synovial thickening \nmay be present \nSIGNS\n∙ X-rays\n∙ Bilateral Knee - AP (standing) and lateral \nviews\nINVESTIGATION\nMANAGEMENT\nKELLGREN AND LAWRENCE (RADIOLOGICAL) \nCLASSIFICATION OSTEOARTHRITIS OF KNEE\nClassiﬁcation\n• Grade 0: No radiographic features of OA are present\n• Grade 1: Doubtful Joint Space Narrowing (JSN) and \npossible osteophytic lipping\n• Grade 2: Deﬁnite osteophytes and possible JSN on \nanteroposterior weight-bearing radiograph\n• Grade 3: Multiple osteophytes, deﬁnite JSN, sclerosis, \npossible bony deformity\n• Grade 4: Large osteophytes, marked JSN, severe sclerosis \nand deﬁnite bony deformity\n• Recent or current knee sepsis\n• Remote source of ongoing infection\n• Extensor mechanism discontinuity or severe \ndysfunction\n• Recurvatum deformity secondary to \nneuromuscular weakness\n• Presence of a painless, well-functioning knee \narthrodesis\nPatients with osteoarthritis Kellgren and Lawrence grade \n4 with following features may require surgery after \nappropriate conservative treatment has failed\n• Severe knee pain or stiffness that limits activities of daily \nliving including walking, climbing stairs, and getting in \nand out of chairs\n• Patient unable to walk short distances (due to signiﬁcant \nknee pain) and requires use of a cane/walker \n• Regular analgesic requirement over a long period\n• Moderate or severe knee pain while on rest either day or \nnight\n• Severe deformity\n• High tibial osteotomy may be considered in younger \npatients with signiﬁcant varus deformity\n• Quadriceps strengthening and Hamstring \nstretching exercises\n• Lifestyle modiﬁcations such as avoid cross legged \nsitting and squatting and stair climbing wherever \npossible\n• Weight loss\nCONTRAINDICATIONS FOR KNEE \nREPLACEMENT \nREFERENCES\nCONSERVATIVE TREATMENT\n• Topical NSAIDs\n• Oral Acetaminophen \n• Oral NSAIDs (If not contraindicated) as and when \nrequired \nIndications of surgery for total knee replacement\nAP: Antero-posterior \n \n \n \n \n \n \n \n \n \n \nOA: Osteoarthritis\nNSAIDs: Non-steroidal Anti-inﬂammatory Drugs \n \n \n \n \n \n1.\nKELLGREN JH, LAWRENCE JS. Radiological assessment of osteo-arthrosis. Ann Rheum Dis. 1957 Dec;16(4):494-502. doi: 10.1136/ard.16.4.494. PMID: \n13498604; PMCID: PMC1006995.\n2.\nParadowski PT. Osteoarthritis of the knee: assessing the disease. Health Care Curr Rev. 2014;2(2):e103\n3.\nManagement of Osteoarthritis of the Knee (Non-Arthroplasty). Evidence-Based Clinical Practice Guideline.The American Academy of Orthopaedic \nSurgeons Board of Directors.August 30, 2021\n4.\nRönn K, Reischl N, Gautier E, Jacobi M. Current surgical treatment of knee osteoarthritis. Arthritis. 2011;2011:454873. doi: 10.1155/2011/454873. Epub 2011 \nApr 26. PMID: 22046517; PMCID: PMC3200113.\nGrade 1\nDoubtful OA\nPossible Osteophites\nDoubtful JSN\nNo Osteophites\nNo JSN\nGrade 0\nNo OA\nGrade 2\nMild OA\nDeﬁnite Osteophites\nPossible JSN\nModerate Osteophites\nDeﬁnite JSN\nGrade 3\nModerate OA\nLarge osteophites\nGreat JSN\nGrade 4\nSevere OA\nJuly/ 2024\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian \nCouncil of Medical Research, Ministry of Health & Family Welfare, Government of India.",
+      "extraction": {
+        "disease_name": "Osteoarthritis of Knee Joint",
+        "specialty": "Orthopaedics",
+        "icd_codes": [
+          "ICD-10-M19.9"
+        ],
+        "symptoms": [
+          "Pain that increases with activity & relieves with rest",
+          "Joint stiffness especially in the morning or after a period of rest for short duration",
+          "Decrease in Range of Motion (ROM) of the knee, making it difficult to stand from sitting position, get in and out of chair or car, stair climbing, or walk",
+          "Creaking, crackling sounds on movement of knee",
+          "Swelling and feeling of warmth in the joint may be present"
+        ],
+        "signs": [
+          "Joint line tenderness",
+          "Patello-femoral crepitus",
+          "Decreased ROM",
+          "Deformity (commonly flexion and varus)",
+          "Joint effusion and synovial thickening may be present"
+        ],
+        "risk_factors": [],
+        "investigations": [
+          {
+            "name": "X-rays",
+            "purpose": "Bilateral Knee - AP (standing) and lateral views",
+            "care_level": ""
+          }
+        ],
+        "drugs": [
+          {
+            "name": "Topical NSAIDs",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "",
+            "population": ""
+          },
+          {
+            "name": "Oral Acetaminophen",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "",
+            "population": ""
+          },
+          {
+            "name": "Oral NSAIDs",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "If not contraindicated",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Quadriceps strengthening and Hamstring stretching exercises",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Lifestyle modifications such as avoid cross legged sitting and squatting and stair climbing wherever possible",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Weight loss",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [],
+        "red_flags": [],
+        "complications": [],
+        "differential_diagnoses": [],
+        "procedures": [
+          "Surgery for total knee replacement",
+          "High tibial osteotomy"
+        ],
+        "patient_advice": [
+          "Quadriceps strengthening and Hamstring stretching exercises",
+          "Lifestyle modifications such as avoid cross legged sitting and squatting and stair climbing wherever possible",
+          "Weight loss"
+        ]
+      }
+    }
+  ]
+}

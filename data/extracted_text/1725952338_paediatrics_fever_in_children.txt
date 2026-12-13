@@ -1,0 +1,257 @@
+
+===== PAGE 1 =====
+Rash, joint symptoms, skin/ soft 
+tissue swelling or redness
+FEVER IS Core (rectal) temperature ≥ 38.0ºC (100.4ºF) or axillary temperature > 37.5ºC (100.4ºF).
+General Examination: 
+• Ear, nose, throat
+• Rash (petechieae, macules, papules, 
+vesicles, nodules, polymorphic)
+• Lymphadenopathy
+• Skin (pustules, pyoderma, impetigo, 
+cellulitis)
+• Joints
+• Genitalia (for erythema, tenderness, edema)
+• Bones
+Systemic Examination 
+• Chest auscultation, abdominal palpation, 
+CNS, CVS
+Vital signs: Temp, HR, RR, BP, CFT
+Appearance: Sick, toxic, lethargic, irritable, 
+inconsolable, dehydrated
+Localizing symptoms of: RTI, UTI, GI 
+tract infection, CNS infection
+Fever duration 
+Vaccination within 24 hours, 
+drug/ toxin exposure
+Family/ neighbourhood 
+history of similar illness
+Standard Treatment Workﬂow (STW) for the Management of
+FEVER IN CHILDREN
+ICD-10-R50
+EXAMINATION
+CLUES TO A SPECIFIC DIAGNOSIS
+MANAGEMENT
+INVESTIGATION OF THE FEBRILE CHILD
+(Consider if one or more of the following are warranted. Perform investigations only where result impacts management)
+      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+<7 DAYS FEVER ALONE 
+ESSENTIAL: 
+If fever <72 hours and 
+child not looking sick: No 
+investigations 
+If fever >72 hours, 
+consider: TLC, DLC, P.S for 
+leukocyte 
+morphology, malarial 
+parasite & platelet count 
+DESIRABLE: Rapid 
+antigen test for malaria, 
+NS1 antigen and dengue 
+IgM antibody, blood 
+culture
+DESIRABLE: As given in 
+the ﬁrst box + consider: 
+(Clean-catch) urine 
+microscopy & culture, 
+chest Xray, CSF analysis
+OPTIONAL: C reactive 
+protein, procalcitonin
+<7 DAYS AND LOCALIZING 
+SYMPTOMS PRESENT
+ESSENTIAL: As given in the 
+ﬁrst box
+OPTIONAL: As given in the 
+ﬁrst box + consider: 
+ultrasonography, throat/ 
+pharyngeal swab, pus 
+aspiration.
+DESIRABLE: As given 
+before. Additionally 
+consider: serology for 
+speciﬁc viral infection, 
+rapid antigen test for 
+malaria, NS1 antigen and 
+dengue IgM antibody, 
+blood culture, serology 
+for scrub typhus
+<7 DAYS AND NON 
+SPECIFIC SYMPTOMS
+ESSENTIAL: As given before
+OPTIONAL: As given before
+DESIRABLE: Consider Mantoux 
+test, ultrasonography
+>7 DAYS AND FEVER ALONE 
+OR WITHOUT LOCALIZING 
+SYMPTOMS
+ESSENTIAL: All mentioned in 
+Essential & Desirable list in the 
+prior boxes. Additionally 
+consider Widal test.
+OPTIONAL: As given before. 
+Additionally consider: 
+Ultrasonography of abdomen, 
+chest, pericardium, joint(s), 
+abscess, lymph node clusters, 
+parotid gland etc, for 
+microscopy, Xpert MTB RIF 
+assay, Mycobacterial culture. 
+Consider: bone marrow, 
+ANA-proﬁle, HIV serology, 
+echocardiography, CT PET scan.
+DESIRABLE:All investigations 
+mentioned in the prior 
+boxes. Additionally consider: 
+serology for Brucella, CMV, 
+Herpes, Japanese 
+encephalitis. CT scan in 
+deep seated abscess or lung 
+abscess, Bone marrow 
+examination, ANA proﬁle, 
+HIV serology, PET scan.
+REFERENCES
+1. World Health Organization. Integrated Management of Childhood Illness: distance learning course. 
+    http://apps.who.int/iris/bitstream/handle/10665/104772/9789241506823_Module-5_eng.pdf;jsessionid=942F89F89671BA396EC7F46C9B5C1158?sequence=7
+2. Mahajan P, et al. Consensus Guidelines on Evaluation and Management of the Febrile Child Presenting to the Emergency Department in India. Indian Pediatr 2017; 54: 652-60.
+3. World Health Organization 2015. Government of India National Guidelines for Clinical Management of Dengue Fever. 
+4. Kliegman RM (ed). Nelson Textbook of Pediatrics 20th edition, 2016.
+>7 DAYS AND LOCALIZING 
+SYMPTOMS PRESENT
+ESSENTIAL: All investigations 
+mentioned in the prior 
+boxes
+OPTIONAL: All 
+investigations mentioned in 
+the prior boxes
+  Fever + respiratory symptoms:
+• Cough, runny nose: URTI
+• Membrane over tonsils/pharynx: 
+Diphtheria
+• Paroxysmal cough: Pertussis like illness
+• Barking cough: 
+Laryngotracheobronchitis/ croup
+  Fever + rash
+• Red maculopapular rash: Measles, 
+Rubella, Dengue.
+• Fine generalized maculopapular rash 
+with systemic dysfunction/shock: 
+Meningococcemia. 
+• Itchy erythematous macules evolving 
+to clear vesicles: Varicella
+  Fever + other symptoms:
+• Parotid gland swelling: Mumps
+• Arthritis: Consider Chikungunya, 
+acute rheumatic fever, JIA
+• Strawberry red tongue, skin peeling, 
+lymphadenopathy, conjunctival 
+injection: Kawasaki disease
+Manage urgent issues
+• Decrease body 
+temperature with 
+Paracetamol (15mg/kg 
+by any route) and/or 
+hydrotherapy.
+• Manage any 
+life-threatening issue.
+• Consider ﬁrst dose 
+antibiotic in suspected 
+meningitis, severe 
+pneumonia, or severe 
+malnutrition.
+• Consider anti-malarial in 
+suspected malaria
+• All neonates
+• Young infants with toxic 
+appearance.
+• Severe malnutrition, toxic 
+appearance, inability to 
+feed, lethargy, irritability, 
+dehydration, etc.
+• >14 days illness without 
+diagnosis.
+• Any reason deemed by 
+the treating physician.
+  (after appropriate 
+stabilization and/or 
+initial management) : 
+• Need for intensive care 
+• Complex multi-system 
+disease.
+• Conﬁrmed 
+complications of the 
+primary illness
+• Afebrile > 48 hours or 
+fever is showing 
+defervescence
+• Feeding well
+• Presenting symptoms (in 
+addition to fever) 
+resolved/resolving
+• Physician is satisﬁed that 
+further care can be 
+continued on 
+ambulatory basis
+• Duration of i.v antibiotic 
+therapy is completed
+• Consider based on 
+likely diagnosis, 
+sickness status, and 
+availability of 
+investigation facilities.
+• Empiric treatment 
+should be tailored 
+based on 
+subsequently available 
+investigation reports & 
+local antimicrobial 
+sensitivity. 
+• Anti tuberculosis 
+treatment (ATT) 
+should not be started 
+on empiric basis 
+except in suspected 
+TBM
+WHAT
+TO ASK?
+STEP1
+STEP2
+STEP3
+STEP4
+STEP5
+INITIAL ASSESSMENT AND 
+STABILIZATION
+CONSIDER HOSPITALIZATION 
+FOR OBSERVATION/ 
+MANAGEMENT IN
+CONSIDER REFERRAL TO 
+TERTIARY CARE CENTRE
+ EMPIRIC MANAGEMENT
+CONSIDER DISCHARGE WHEN 
+ABBREVIATIONS
+URTI: Upper respiratory tract infection
+UTI: Urinary tract infection
+TLC: Total leukocyte count
+RTI: Respiratory tract infection
+RR: Respiratory rate
+PS: Peripheral smear
+PET: Positron emisison tomography
+JIA: Juveline idiopathic arthritis
+HR: Heart rate
+GI: Gastro-intestinal 
+DLC: Diﬀerential leukocyte count
+CVS: Cardiovascular system
+CT: Computed tomography
+CSF: Cerebro-spinal ﬂuid
+CNS: Central nervous system
+CMV: Cytomegalovirus
+CFT: Capillary ﬁlling time
+BP: Blood pressure
+ANA: Anti-nuclear antibody
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+October/ 2019
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and 
+are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by 
+the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+stw.icmr.org.in

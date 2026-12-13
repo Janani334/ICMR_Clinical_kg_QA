@@ -1,0 +1,127 @@
+{
+  "source_pdf": "1725964688_7_skin_tuberculosis_18032022.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW) for the Management of\nCUTANEOUS TUBERCULOSIS\nICD-A18.4\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nMarch/2022\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are \nbased on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the \ntreating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.\n© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.\n1. National TB Elimination Programme, Central TB Division. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India \nhttps://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540 Last access on 15 March, 2022.\n2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India \nhttps://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 15 March, 2022.\nOTHER FEATURES\n• Extracutaneous involvement  \n• Lymph node & lungs involvement\n• Other organ systems involvement \n(bones, GIT & CNS)\nWHEN TO SUSPECT\n• Presence of ulcer or discharging \nsinus over lymph node, bone & \njoints\n• Persistent asymptomatic reddish/ \nreddish brown lesion of >6 months \nduration which may show scarring\n• Persistent warty or verrucous \nlesion of >6 months duration\nCASE DEFINITION\nA) Conﬁrmed case: \n› M.tuberculosis complex \nidentiﬁed by either culture or \nNAAT or histology shows typical \nmorphology \n› Full course of ATT which led to \ncomplete clearance of lesions \nB) Probable case:\n› Typical skin lesion with no \npositive features/investigation as \nmentioned above (A)\nINVESTIGATIONS\n• Histopathology: Granulomas \nwith epithelioid histiocytes & \nLangerhans - type giant cells \n• FNAC: If indicated\n• IGRA/PCR: Not \nrecommended for diagnosis\nSkin biopsy* for histopathology ± culture + CXR\nRefer to dermatologist with expertise in cutaneous TB\nHistology diagnostic \nand/or culture +ve\nTreat for cutaneous TB\nPositive (often strong)\nNegative\nDo not Treat\nHistology equivocal \nand culture -ve\nHistology negative & \nculture -ve\n• Examination:\n› Lymph node to be examined (FNAC)\n › Other organ system can be done if \nindicated\n• Essential: \n› Chest X-ray \n› FNAC from the indurated part of lesion\n• Desirable:\n› Histopathology \n› Culture from biopsy sample (Not swab)\n• Primary Inoculation tuberculosis\n• Tuberculosis verrucosa cutis\n• Lupus vulgaris\n• Scrofuloderma\n• Acute miliary tuberculosis\n• Oriﬁcial tuberculosis \n• Metastatic tuberculous\n• Abscess (tuberculousgumma)\n• Normal primary complex–like reaction\n• Postvaccination\n• Perforating regional adenitis \n• Lichen scrofulosorum\n• Papulonecrotictuberculid\n• Facultative tuberculids\n• Nodular vasculitis & Erythema nodosum\nTYPES OF CLINICAL DISEASE\nVerrucous TB\nVerrucous TB\nScrofuloderma\nScrofuloderma\nLupus Vulgaris\nLupus Vulgaris\nINVESTIGATION\nDIAGNOSTIC ALGORITHM\nABBREVIATION\nTREATMENT\n• Similar to Pulmonary TB as per NTEP\n• DR -TB to be kept in mind\n• No role of steroids, oral or topical, in \nmanagement of CT\nFOLLOW UP\n• 1st follow-up after 4-6 weeks; majority improves\n• If no response after 8 weeks\n• Alternate diagnosis/DR-TB; refer to higher centre\nSuspected TB case based on presence of clinical signs\n• Ulcers/discharging sinuses over sites of LN, bones & joints\n• Persistent, asymptomatic raised reddish/reddish brown lesion of >6 months’ which may show scarring at one end \n• Persistent, warty skin lesion of >6 months’ \nMANAGEMENT\n• Strong clinical suspicion \n› Start ATT\n*FNAC can be done if facilities for \nskin biopsy are not available\nREFERENCES\nSCREENING FOR SYSTEMIC INVOLVEMENT\nETIOLOGY\n• M.tuberculosis\n• M.bovis\n• NTM\n• BCG (rarely)\nMantoux Test\nATT: Anti-Tubercular treatment\nBCG: Bacille Calmette Guerin vaccine\nCNS: Central Nervous system\nCT: Cutaneous Tuberculosis\nCXR: Chest X-ray\nDR-TB: Drug resistant Tuberculosis\nFNAC: Fine needle aspiration cytology\nGIT: Gastro-intestinal tract\nIGRA: Interferon Gamma Release assay\nLN: Lymph node\nNAAT: Nucleic acid ampliﬁcation test\nNTEP: National TB Elimination Programme\nNTM: Non-Tuberculous Mycobacterium\nPCR: Polymerase chain reaction test\nTB: Tuberculosis",
+      "extraction": {
+        "disease_name": "Cutaneous Tuberculosis",
+        "specialty": "Dermatology",
+        "icd_codes": [
+          "A18.4"
+        ],
+        "symptoms": [
+          "Ulcer or discharging sinus over lymph node, bone & joints",
+          "Persistent asymptomatic reddish/ reddish brown lesion of >6 months duration which may show scarring",
+          "Persistent warty or verrucous lesion of >6 months duration",
+          "Ulcers/discharging sinuses over sites of LN, bones & joints",
+          "Persistent, asymptomatic raised reddish/reddish brown lesion of >6 months’ which may show scarring at one end",
+          "Persistent, warty skin lesion of >6 months’"
+        ],
+        "signs": [
+          "Extracutaneous involvement",
+          "Lymph node & lungs involvement",
+          "Other organ systems involvement (bones, GIT & CNS)"
+        ],
+        "risk_factors": [],
+        "investigations": [
+          {
+            "name": "Histopathology",
+            "purpose": "Granulomas with epithelioid histiocytes & Langerhans - type giant cells",
+            "care_level": ""
+          },
+          {
+            "name": "FNAC",
+            "purpose": "If indicated",
+            "care_level": ""
+          },
+          {
+            "name": "IGRA/PCR",
+            "purpose": "Not recommended for diagnosis",
+            "care_level": ""
+          },
+          {
+            "name": "Skin biopsy",
+            "purpose": "for histopathology ± culture",
+            "care_level": ""
+          },
+          {
+            "name": "CXR",
+            "purpose": "Chest X-ray",
+            "care_level": ""
+          },
+          {
+            "name": "Chest X-ray",
+            "purpose": "Essential",
+            "care_level": ""
+          },
+          {
+            "name": "FNAC",
+            "purpose": "from the indurated part of lesion",
+            "care_level": ""
+          },
+          {
+            "name": "Culture",
+            "purpose": "from biopsy sample (Not swab)",
+            "care_level": ""
+          },
+          {
+            "name": "Mantoux Test",
+            "purpose": "Screening",
+            "care_level": ""
+          }
+        ],
+        "drugs": [],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Skin biopsy for histopathology ± culture + CXR",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Refer to dermatologist with expertise in cutaneous TB",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Treat for cutaneous TB",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Start ATT",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "If no response after 8 weeks",
+          "Alternate diagnosis/DR-TB; refer to higher centre"
+        ],
+        "red_flags": [],
+        "complications": [],
+        "differential_diagnoses": [
+          "Primary Inoculation tuberculosis",
+          "Tuberculosis verrucosa cutis",
+          "Lupus vulgaris",
+          "Scrofuloderma",
+          "Acute miliary tuberculosis",
+          "Oriﬁcial tuberculosis",
+          "Metastatic tuberculous",
+          "Abscess (tuberculousgumma)",
+          "Normal primary complex–like reaction",
+          "Postvaccination",
+          "Perforating regional adenitis",
+          "Lichen scrofulosorum",
+          "Papulonecrotictuberculid",
+          "Facultative tuberculids",
+          "Nodular vasculitis & Erythema nodosum"
+        ],
+        "procedures": [],
+        "patient_advice": []
+      }
+    }
+  ]
+}

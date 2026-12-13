@@ -1,0 +1,101 @@
+{
+  "source_pdf": "1726645315_4_fracture_neck_of_femur.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW)\nFRACTURE NECK OF FEMUR\nICD-10-S72.0\n∙ Femoral neck fractures \nare intracapsular \nfractures\n∙ Severe pain in the hip after fall/ \nRoad Trafﬁc Accident (RTA)\n∙ Limb in a deformed position \n(usually external rotation) and \nshortening\n∙ Unable to move and stand on \nthe injured limb \n∙ Bruising and swelling around \nthe hip\n∙ Limb is short and \nexternally rotated\n∙ Patient unable to \nstand or do active \nstraight leg raising\n∙ Marked tenderness \nat hip joint\n∙ Pain relief\n∙ Immobilisation of (Splintage including \nhip, knee & ankle to minimize movements \nat fracture site during transport)\n∙ X ray Pelvis with bilateral hips- AP\n∙ Involved hip with thigh – AP (with hips \nin internal rotation to see the entire \nneck properly) and lateral view\n∙ Osteoporosis\n∙ Advancing age\n∙ Increased number of \ncomorbidities\n∙ Increased dependency \nwith Activities of Daily \nLiving (ADL)\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian \nCouncil of Medical Research, Ministry of Health & Family Welfare, Government of India.\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nEARLY SURGICAL TREATMENT IS DESIRABLE\nADL: Activities of Daily Living \n \n \nAP: Antero-posterior  \n \n \nDHS: Dynamic Hip Screw \nMANAGEMENT\n∙ Type I: Incomplete fracture/Valgus \nimpacted\n∙ Type II: Complete fracture without \ndisplacement of the fracture \nfragments\n∙ Type III: Complete fracture with \npartial displacement of the fracture \nfragments \n∙ Type IV: Fracture is complete with \ntotal displacement of the fracture \nfragments\n∙ In situ internal ﬁxation at the \nearliest possible\n∙ Three 6.5 cancellous screws \n(Threads crossing fracture site) \nshould be placed in inverted \ntriangle or triangular conﬁguration\n∙ Closed reduction in anatomical \nposition\n∙ If closed reduction is not possible \nthen open reduction should be \ndone\n∙ Fracture ﬁxation is performed by \neither multiple screw ﬁxation or by \nDynamic Hip Screw (DHS) with \nde-rotation screw\nGARDEN CLASSIFICATION\nVALGUS/UNDISPLACED\n(TYPE I & TYPE II)  \nDISPLACED (TYPE III & TYPE IV) \nUPTO AGE 60 YEARS\n∙ Cervicotrochanteric basal neck \nfemur \n∙ Pauwel’s type III fracture\nDHS WITH DE-ROTATION SCREW\n∙ Displaced femoral neck fractures \nrequire arthroplasty\n◦Unipolar (Austin Moore \nprosthesis)\n◦Modular bipolar prosthesis\n◦Total Hip Replacement (THR)\nMORE THAN 60 YEARS\n∙ Intracapsular fracture associated \nwith marked arthritis of the hip \n∙ Pathological fractures in patients \nmore than 60 years\nINDICATIONS OF THR \nFEMORAL NECK FRACTURES \nRISK FACTORS \nSYMPTOMS\nSIGNS\nFIRST AID\nRADIOGRAPHS\n1.\nGoel SC, Babhulkar SS. Fracture of the neck of femur in adults.  Chapter 19A. Orthopaedics for Medical Graduates, Elsevier, 2020.\n2. Panteli M, Rodham P, Giannoudis PV. Biomechanical rationale for implant choices in femoral neck fracture ﬁxation in the \nnon-elderly. Injury. 2015 Mar;46(3):445-52. doi: 10.1016/j.injury.2014.12.031. Epub 2015 Jan 3. PMID: 25597514.\n3. Wang F, Zhang H, Zhang Z, Ma C, Feng X. Comparison of bipolar hemiarthroplasty and total hip arthroplasty for displaced femoral \nneck fractures in the healthy elderly: a meta-analysis. BMC Musculoskelet Disord. 2015 Aug 28;16:229. doi: 10.1186/s12891-015-0696-x. \nPMID: 26316274; PMCID: PMC4552391.\nREFERENCES\nABBREVATIONS\nJuly/ 2024",
+      "extraction": {
+        "disease_name": "Fracture neck of femur",
+        "specialty": "Orthopaedics",
+        "icd_codes": [
+          "S72.0"
+        ],
+        "symptoms": [
+          "Severe pain in the hip after fall/ Road Traffic Accident (RTA)",
+          "Limb in a deformed position (usually external rotation) and shortening",
+          "Unable to move and stand on the injured limb",
+          "Bruising and swelling around the hip"
+        ],
+        "signs": [
+          "Limb is short and externally rotated",
+          "Patient unable to stand or do active straight leg raising",
+          "Marked tenderness at hip joint"
+        ],
+        "risk_factors": [
+          "Osteoporosis",
+          "Advancing age",
+          "Increased number of comorbidities",
+          "Increased dependency with Activities of Daily Living (ADL)"
+        ],
+        "investigations": [
+          {
+            "name": "X ray Pelvis with bilateral hips- AP",
+            "purpose": "",
+            "care_level": ""
+          },
+          {
+            "name": "Involved hip with thigh – AP (with hips in internal rotation to see the entire neck properly) and lateral view",
+            "purpose": "",
+            "care_level": ""
+          }
+        ],
+        "drugs": [],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Pain relief",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Immobilisation of (Splintage including hip, knee & ankle to minimize movements at fracture site during transport)",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "In situ internal fixation at the earliest possible",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Three 6.5 cancellous screws (Threads crossing fracture site) should be placed in inverted triangle or triangular configuration",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "Closed reduction in anatomical position",
+            "care_level": ""
+          },
+          {
+            "order": 6,
+            "action": "If closed reduction is not possible then open reduction should be done",
+            "care_level": ""
+          },
+          {
+            "order": 7,
+            "action": "Fracture fixation is performed by either multiple screw fixation or by Dynamic Hip Screw (DHS) with de-rotation screw",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [],
+        "red_flags": [],
+        "complications": [],
+        "differential_diagnoses": [],
+        "procedures": [
+          "In situ internal fixation",
+          "Closed reduction",
+          "Open reduction",
+          "Multiple screw fixation",
+          "Dynamic Hip Screw (DHS) with de-rotation screw",
+          "Arthroplasty",
+          "Unipolar (Austin Moore prosthesis)",
+          "Modular bipolar prosthesis",
+          "Total Hip Replacement (THR)"
+        ],
+        "patient_advice": []
+      }
+    }
+  ]
+}

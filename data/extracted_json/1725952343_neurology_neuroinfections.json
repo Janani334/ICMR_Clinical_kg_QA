@@ -1,0 +1,316 @@
+{
+  "source_pdf": "1725952343_neurology_neuroinfections.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nIntoxications-drugs/toxins\nAT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES\n• Neuroimaging-MRI/CT with contrast to rule out abscess/herniations. \n  If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic\n• Blood cultures-aerobic/anaerobic\n• CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen\n      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES\nStandard Treatment Workﬂow (STW) for the Management of\nNEUROINFECTIONS\nAcute onset-hours to days\nDIFFERENTIAL \nDIAGNOSIS\nWith/ without fever/ \nheadache/vomiting/seizures\nSYMPTOMS\nAlteration in sensorium\nVascular-ischemic/hemorrhagic \nstroke\nInfections \nviral/bacterial/fungal/protozoal \nmeningoencephalits/brain abscess\nMetabolic encephalopathies\nAT SECONDARY CARE LEVEL( TALUK, DISTRICT) HEADQUARTERS HOSPITAL\nAT PRIMARY CARE LEVEL\nESSENTIAL\n• Stomach wash\n• Inj Mannitol\n• Inj Steroids\n When IV access not available-intra nasal or buccal Midazolam 0.2 mg/kg /intra rectal Diazepam 0.3-0.4 mg/kg\n Urgent referral to higher centres with intensive care facilities \n  If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of \n  50 mg/minute\nCorrect hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution\nEstablish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid \nantigen detection\nRule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C \nor hypothermia(< 36.5°C)\n Check Airway/Breathing/Circulation\nEmpirical antibiotic (within 30 minutes of arrival) \n• If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj \nVancomycin 500 mg+ Inj Ampicillin 2 g if older than 50 years or \nimmunocompromised+ Inj Dexamethasone 8 mg IV\n• Continue empirical treatment till culture yields causative \norganism,then tailor treatment as per sensitivity reports for 10-14 \ndays.\n• Steroids to be stopped after 48 hours,unless any other compelling \nindications-adrenal insufﬁciency/TBM \nViral-Herpes \nsimplex/Zoster\n• Inj Acyclovir \n500 mg IV\n  8 hourly for \n  10 days\n  Cerebral malaria\n  Inj Artesunate 2.4 mg/kg IM or IV 3 doses \n  12 hours apart and then OD /\n  Inj Quinine 20 mg/kg IV stat followed by 10mg/kg \nTDS till patient can take orally,then \n  oral Artesunate+Pyrimethamine /Sulphadoxine for \n3 days OR oral Quinine 10 mg/kg TDS  for total 7 \ndays + Doxycycline 3 mg/kg OD for 7 days.\n*If uncomplicated-back referral to Secondary care centre for completing treatment regimen/monitoring.  \nSeizures/postictal state\nDIFFERENTIAL \nDIAGNOSIS\nCOMPLICATIONS\nRaised ICP\n ICD-10-G03.9\n  Altered \nsensorium/seizures\n/focal \ndeﬁcits/hemodyna\nmic instability \n–where imaging \nand ICU \nmanagement are \nrequired.\nNOT \nRECOMMENDED\nCRITERIA FOR \nREFERRAL\nSIADH\nVasculitis\nHydrocephalus\nAfebrile,hemodynamically stable,seizure \nfree >48 hours\nDiagnosis and treatment plan made and \ninitiated.\nContinuation of treatment with monitoring can \nbe ensured for the prescribed duration.\nCRITERIA FOR DISCHARGE\nESSENTIAL\n Emergency CT/referral to centre with 24 hour CT facilities\nStart treatment for cerebral malaria-ﬁrst dose of IV Artesunate 2.4 mg/kg  OR \nQuinine 20 mg/kg bolus\n  Stomach wash/activated charcoal administration-if history or suspicion of drug overdose/ \nnon corrosive poison intake \n Inj Thiamine 100 mg IV\nEstablish and maintain airway: Intubate if GCS<8, impaired airway reﬂexes, abnormal \nrespiratory pattern, signs of raised ICP, oxygen saturation <92% despite high ﬂow oxygen, \nand ﬂuid refractory shock\nIn addition to all the steps given above :\nDESIRABLE\n• Neuroimaging-CT with contrast -to rule out \nhemorrhage/infarcts/focal edema or lesions\n• Blood cultures aerobic/anaerobic \n• First dose of empirical treatment of pyogenic \nmeningitis-Inj Ceftriaxone 2 g + Inj Vancomycin \n500 mg. \n  Add Inj Ampicillin 2 g if older than 50 years / \nimmunocompromised along with Inj \nDexamethasone 8 mg \n• Fundus examination,CSF study to rule out \nmeningoencephalitis-if imaging rules out any \nmass lesions/herniations.\n• Urgent referral to higher centres with Intensive \ncare facilities \nCRITERIA FOR REFERRAL\n• Altered sensorium/seizures/focal deﬁcits/hemodynamic instability –where imaging and ICU management are required.\n• If no deﬁnite diagnosis achieved after preliminary investigations\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nOctober/ 2019\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are \nbased on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the \ntreating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.\n© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nstw.icmr.org.in",
+      "extraction": {
+        "disease_name": "Neuroinfections",
+        "specialty": "Neurology",
+        "icd_codes": [
+          "G03.9"
+        ],
+        "symptoms": [
+          "Fever",
+          "Headache",
+          "Vomiting",
+          "Seizures",
+          "Alteration in sensorium"
+        ],
+        "signs": [
+          "Hemodynamic instability",
+          "Focal deficits",
+          "Hyperthermia",
+          "Hyperpyrexia",
+          "Hypothermia"
+        ],
+        "risk_factors": [],
+        "investigations": [
+          {
+            "name": "Hemogram",
+            "purpose": "Preliminary investigations",
+            "care_level": "primary"
+          },
+          {
+            "name": "Blood sugar",
+            "purpose": "Preliminary investigations",
+            "care_level": "primary"
+          },
+          {
+            "name": "Electrolytes",
+            "purpose": "Preliminary investigations",
+            "care_level": "primary"
+          },
+          {
+            "name": "Malaria testing-peripheral smear/rapid antigen detection",
+            "purpose": "Preliminary investigations",
+            "care_level": "primary"
+          },
+          {
+            "name": "Emergency CT/referral to centre with 24 hour CT facilities",
+            "purpose": "Rule out hemorrhage/infarcts/focal edema or lesions",
+            "care_level": "primary"
+          },
+          {
+            "name": "Neuroimaging-CT with contrast",
+            "purpose": "Rule out hemorrhage/infarcts/focal edema or lesions",
+            "care_level": "secondary"
+          },
+          {
+            "name": "Blood cultures aerobic/anaerobic",
+            "purpose": "Culture",
+            "care_level": "secondary"
+          },
+          {
+            "name": "Fundus examination",
+            "purpose": "Evaluation",
+            "care_level": "secondary"
+          },
+          {
+            "name": "CSF study",
+            "purpose": "Rule out meningoencephalitis",
+            "care_level": "secondary"
+          },
+          {
+            "name": "Neuroimaging-MRI/CT with contrast",
+            "purpose": "Rule out abscess/herniations",
+            "care_level": "tertiary"
+          },
+          {
+            "name": "Blood cultures-aerobic/anaerobic",
+            "purpose": "Culture",
+            "care_level": "tertiary"
+          },
+          {
+            "name": "CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen",
+            "purpose": "Analysis",
+            "care_level": "tertiary"
+          }
+        ],
+        "drugs": [
+          {
+            "name": "Inj Mannitol",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "Raised ICP",
+            "population": ""
+          },
+          {
+            "name": "Inj Steroids",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "Raised ICP",
+            "population": ""
+          },
+          {
+            "name": "Midazolam",
+            "dose": "0.2 mg/kg",
+            "route": "intra nasal or buccal",
+            "frequency": "",
+            "duration": "",
+            "indication": "Seizures when IV access not available",
+            "population": "child / adult"
+          },
+          {
+            "name": "Diazepam",
+            "dose": "0.3-0.4 mg/kg",
+            "route": "intra rectal",
+            "frequency": "",
+            "duration": "",
+            "indication": "Seizures when IV access not available",
+            "population": "child / adult"
+          },
+          {
+            "name": "Lorazepam",
+            "dose": "0.1 mg/kg",
+            "route": "IV/IM",
+            "frequency": "",
+            "duration": "",
+            "indication": "Seizing",
+            "population": "adult / child"
+          },
+          {
+            "name": "Phenytoin",
+            "dose": "20 mg/kg weight at a rate of 50 mg/minute",
+            "route": "IV",
+            "frequency": "",
+            "duration": "",
+            "indication": "Seizing loading",
+            "population": "adult / child"
+          },
+          {
+            "name": "dextrose solution",
+            "dose": "100ml of 25%",
+            "route": "IV",
+            "frequency": "",
+            "duration": "Urgent",
+            "indication": "Correct hypoglycemia",
+            "population": "adult / child"
+          },
+          {
+            "name": "Inj Ceftriaxone",
+            "dose": "2 g",
+            "route": "IV",
+            "frequency": "",
+            "duration": "",
+            "indication": "Empirical antibiotic for pyogenic meningitis",
+            "population": "adult / child"
+          },
+          {
+            "name": "Inj Vancomycin",
+            "dose": "500 mg",
+            "route": "IV",
+            "frequency": "",
+            "duration": "",
+            "indication": "Empirical antibiotic for pyogenic meningitis",
+            "population": "adult / child"
+          },
+          {
+            "name": "Inj Ampicillin",
+            "dose": "2 g",
+            "route": "IV",
+            "frequency": "",
+            "duration": "",
+            "indication": "Pyogenic meningitis if older than 50 years or immunocompromised",
+            "population": "older than 50 years or immunocompromised"
+          },
+          {
+            "name": "Inj Dexamethasone",
+            "dose": "8 mg",
+            "route": "IV",
+            "frequency": "",
+            "duration": "",
+            "indication": "Pyogenic meningitis",
+            "population": "adult / child"
+          },
+          {
+            "name": "Inj Acyclovir",
+            "dose": "500 mg",
+            "route": "IV",
+            "frequency": "8 hourly",
+            "duration": "10 days",
+            "indication": "Viral-Herpes simplex/Zoster",
+            "population": "adult / child"
+          },
+          {
+            "name": "Inj Artesunate",
+            "dose": "2.4 mg/kg",
+            "route": "IM or IV",
+            "frequency": "3 doses 12 hours apart and then OD",
+            "duration": "",
+            "indication": "Cerebral malaria",
+            "population": "adult / child"
+          },
+          {
+            "name": "Inj Quinine",
+            "dose": "20 mg/kg stat followed by 10mg/kg",
+            "route": "IV",
+            "frequency": "TDS till patient can take orally",
+            "duration": "",
+            "indication": "Cerebral malaria",
+            "population": "adult / child"
+          },
+          {
+            "name": "Artesunate+Pyrimethamine /Sulphadoxine",
+            "dose": "",
+            "route": "oral",
+            "frequency": "",
+            "duration": "3 days",
+            "indication": "Cerebral malaria after oral tolerance",
+            "population": "adult / child"
+          },
+          {
+            "name": "Quinine",
+            "dose": "10 mg/kg",
+            "route": "oral",
+            "frequency": "TDS",
+            "duration": "total 7 days",
+            "indication": "Cerebral malaria",
+            "population": "adult / child"
+          },
+          {
+            "name": "Doxycycline",
+            "dose": "3 mg/kg",
+            "route": "oral",
+            "frequency": "OD",
+            "duration": "7 days",
+            "indication": "Cerebral malaria",
+            "population": "adult / child"
+          },
+          {
+            "name": "Inj Thiamine",
+            "dose": "100 mg",
+            "route": "IV",
+            "frequency": "",
+            "duration": "",
+            "indication": "Supplementation",
+            "population": "adult / child"
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Check Airway/Breathing/Circulation",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C or hypothermia(< 36.5°C)",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid antigen detection",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "Empirical antibiotic (within 30 minutes of arrival)",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Altered sensorium/seizures/focal deﬁcits/hemodynamic instability –where imaging and ICU management are required.",
+          "If no deﬁnite diagnosis achieved after preliminary investigations"
+        ],
+        "red_flags": [
+          "Raised ICP",
+          "Circulatory shock",
+          "Hyperthermia/hyperpyrexia",
+          "Hypothermia"
+        ],
+        "complications": [
+          "Seizures/postictal state",
+          "Raised ICP",
+          "SIADH",
+          "Vasculitis",
+          "Hydrocephalus"
+        ],
+        "differential_diagnoses": [
+          "Vascular-ischemic/hemorrhagic stroke",
+          "Infections viral/bacterial/fungal/protozoal meningoencephalits/brain abscess",
+          "Metabolic encephalopathies",
+          "Intoxications-drugs/toxins"
+        ],
+        "procedures": [
+          "Stomach wash",
+          "Intubate if GCS<8, impaired airway reﬂexes, abnormal respiratory pattern, signs of raised ICP, oxygen saturation <92% despite high ﬂow oxygen, and ﬂuid refractory shock",
+          "Activated charcoal administration",
+          "Neurosurgical consultation for favour of aspiration –open/stereotactic"
+        ],
+        "patient_advice": []
+      }
+    }
+  ]
+}

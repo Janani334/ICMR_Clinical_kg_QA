@@ -1,0 +1,148 @@
+{
+  "source_pdf": "1726568619_neonatal_transport.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW)\nNEONATAL TRANSPORT\nINDICATIONS FOR TRANSPORT IN NEONATES\nNBCC/NBSU TO SNCU\n• Birth weight <1800 grams and/or gestational age \n<34 weeks\n• Neonates with:\n- Apnea or gasping \n- Respiratory distress with retractions or grunt, or \nnot maintaining SpO2 with oxygen\n- Persistent Hypothermia or Hyperthermia\n- Severe jaundice requiring intensive phototherapy\n- Vomiting or abdominal distention\n- Central cyanosis \n- Need of positive pressure ventilation>60 seconds \nat birth \n- Non-passage of stool or urine for more than 24 \nhours after birth\n- Shock (Cold periphery with CFT > 3 seconds, and \nweak/fast pulse)\n- Refusal to feed, less movement, abnormal \nmovements\n- Signiﬁcant bleeding\nSNCU TO NICU \n• Birth weight <1000 grams and/or gestational \nage < 28 weeks  \n• Neonates with: \n - Respiratory distress requiring mechanical \nventilation\n - Unresponsive shock\n - Jaundice requiring exchange transfusion, if \nfacility is not available\n - Refractory seizures\n - Need for surgical intervention\n - Birth asphyxia qualifying for therapeutic \nhypothermia \n - Multiorgan failure\n - Refractory hypoglycemia\n - Acute kidney injury needing dialysis\nTRANSFER (HANDING OVER) TO THE RECEIVING CENTER BY TRANSPORT TEAM \nABBREVIATIONS\nREFERENCE\nPREPAREDNESS AND PRE-TRANSPORT STABILIZATION\n• Maintain temperature and warmth (incubator / clothing / \nKangaroo Mother Care)\n• Position, clear the secretion and assess for need of \nintubation \n• Assist with appropriate respiratory support (Oxygen, CPAP, \nNeonatal ventilation). Stop the vehicle if needed for urgent \ncare, e.g. intubation\n• Manage shock by titrating the ﬂuids and inotropes\n• Appropriate quantity, frequency and modality of feeding \nshould be followed during transport (preferably \nbreastfeeding or expressed breastmilk)\n• Identify and communicate with the referral facility \n• Check availability of the services and bed in the referral \nfacility (e.g. Ventilator)\n• Explain the condition of the patient, need for transport \nto higher facility, the expected plan and prognosis to the \nfamily\n• Discuss with parents the possible expenses \n• Take informed consent of the parents prior to transport\n• Share the contact numbers of both referring and the \nreceiving facility including the concerned doctor \n• Enclose (1) Complete summary (2) All investigations         \n(3) Mother’s blood sample\n• Identify the transport team with appropriate skilled \npersons \n• Ensure the logistics and the vehicle are organised\n• If shock present - start treatment before transport\n• All doses of antibiotics and drugs should be timed prior \nto transport\n• Check temperature and blood glucose prior to transport\n• Ensure clear airway, appropriate respiratory support and \nsecure IV access\nREFERRAL TO HIGHER CENTRE\nAny newborn who is assessed by the Health Care Provider as sick and needs referral\n• Parameters to be monitored: Temperature,\n  Heart rate, Respiratory rate, Air entry, SpO2, GI \nAspirates, Position of tubes (ET, OG, Catheter, ICD, \nIV cannula), Ventilator/ Continuous positive \nairway pressure (CPAP) settings \n• Frequency of monitoring: Every 30 minutes \ndepending on the sickness of the baby \n• Communication: Parents and the receiving \ndoctor should be informed of any change in the \ncondition of the baby by the transport team\nMONITORING AND MANAGEMENT DURING TRANSPORT\n Transport team should assist the \ntransfer of the baby to the SNCU/ \nNICU in the receiving center\nOnce transferred to the SNCU/ \nNICU bed, the baby should be \nstabilized by both the teams\nThe recieving \ndoctor should have \na one to one \ndiscusssion with \nthe handing over \nteam\n1. Transport of a sick neonate. Evidence-based clinical practice guidelines. National Neonatology Forum India.  \n   Available at www.nnﬁ.org/cpg\nAll the documents viz. discharge summary, \ninvestigations, mothers’ samples, list of awaited \ninvestigations that will be intimated later etc. \nshould be handed over \n  The family should be introduced to the new team \nin person\nMONITORING DURING TRANSPORT\nMANAGEMENT DURING TRANSPORT\nAVOID INVASIVE PROCEDURES DURING TRANSPORT\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.\n©Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nJuly/ 2020\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nCFT: Capillary ﬁlling time \n \n \n \n \nNBCC: Newborn care corner  \n \n \n \nOG: Orogastric\nET: Endo tracheal \n \n \n \n \n \nNBSU: Newborn stabilization unit  \n \n \nSNCU: Special Newborn care unit \nICD: Intercostal drain \n \n \n \n \nNICU: Neonatal Intensive care unit  \n \n \nSpO2: Pulse Oxygen saturation",
+      "extraction": {
+        "disease_name": "Neonatal Transport",
+        "specialty": "Neonatology",
+        "icd_codes": [],
+        "symptoms": [
+          "Apnea or gasping",
+          "Respiratory distress with retractions or grunt",
+          "Persistent Hypothermia or Hyperthermia",
+          "Vomiting or abdominal distention",
+          "Central cyanosis",
+          "Non-passage of stool or urine for more than 24 hours after birth",
+          "Refusal to feed, less movement, abnormal movements",
+          "Significant bleeding"
+        ],
+        "signs": [
+          "not maintaining SpO2 with oxygen",
+          "Severe jaundice requiring intensive phototherapy",
+          "Shock (Cold periphery with CFT > 3 seconds, and weak/fast pulse)",
+          "Respiratory distress requiring mechanical ventilation",
+          "Unresponsive shock",
+          "Jaundice requiring exchange transfusion",
+          "Refractory seizures",
+          "Refractory hypoglycemia",
+          "Acute kidney injury needing dialysis"
+        ],
+        "risk_factors": [
+          "Birth weight <1800 grams and/or gestational age <34 weeks",
+          "Birth weight <1000 grams and/or gestational age < 28 weeks"
+        ],
+        "investigations": [],
+        "drugs": [],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Maintain temperature and warmth (incubator / clothing / Kangaroo Mother Care)",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Position, clear the secretion and assess for need of intubation",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Assist with appropriate respiratory support (Oxygen, CPAP, Neonatal ventilation)",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Manage shock by titrating the fluids and inotropes",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "Identify and communicate with the referral facility",
+            "care_level": ""
+          },
+          {
+            "order": 6,
+            "action": "Check availability of the services and bed in the referral facility",
+            "care_level": ""
+          },
+          {
+            "order": 7,
+            "action": "Explain the condition of the patient, need for transport to higher facility, the expected plan and prognosis to the family",
+            "care_level": ""
+          },
+          {
+            "order": 8,
+            "action": "Discuss with parents the possible expenses",
+            "care_level": ""
+          },
+          {
+            "order": 9,
+            "action": "Take informed consent of the parents prior to transport",
+            "care_level": ""
+          },
+          {
+            "order": 10,
+            "action": "Share the contact numbers of both referring and the receiving facility including the concerned doctor",
+            "care_level": ""
+          },
+          {
+            "order": 11,
+            "action": "Enclose (1) Complete summary (2) All investigations (3) Mother’s blood sample",
+            "care_level": ""
+          },
+          {
+            "order": 12,
+            "action": "Identify the transport team with appropriate skilled persons",
+            "care_level": ""
+          },
+          {
+            "order": 13,
+            "action": "Ensure the logistics and the vehicle are organised",
+            "care_level": ""
+          },
+          {
+            "order": 14,
+            "action": "Check temperature and blood glucose prior to transport",
+            "care_level": ""
+          },
+          {
+            "order": 15,
+            "action": "Ensure clear airway, appropriate respiratory support and secure IV access",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Birth weight <1800 grams and/or gestational age <34 weeks",
+          "Birth weight <1000 grams and/or gestational age < 28 weeks",
+          "Any newborn who is assessed by the Health Care Provider as sick and needs referral"
+        ],
+        "red_flags": [
+          "Apnea or gasping",
+          "Central cyanosis",
+          "Shock",
+          "Unresponsive shock",
+          "Refractory seizures",
+          "Multiorgan failure"
+        ],
+        "complications": [
+          "Multiorgan failure",
+          "Acute kidney injury needing dialysis"
+        ],
+        "differential_diagnoses": [],
+        "procedures": [
+          "intubation",
+          "mechanical ventilation",
+          "exchange transfusion",
+          "dialysis",
+          "surgical intervention"
+        ],
+        "patient_advice": [
+          "Appropriate quantity, frequency and modality of feeding should be followed during transport (preferably breastfeeding or expressed breastmilk)"
+        ]
+      }
+    }
+  ]
+}

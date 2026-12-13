@@ -1,0 +1,366 @@
+
+===== PAGE 1 =====
+Standard Treatment Workﬂow
+SPINAL INJURY
+ICD-S14.109A 
+DEFINITION
+• Injury to any of the 
+  following
+-Vertebral Column and it’s 
+adnexae (disc, ligaments, 
+facets etc)
+-Spinal cord (Partial/ 
+Complete)
+-Cauda Equina and nerve roots
+• Acute <3 weeks
+• Subacute 3 weeks - 3    
+  months
+• Chronic >3 months
+• Always rule out spine injury in patients with poly-trauma, especially if unconscious
+• Ascertain pain in the neck, back or limbs
+• Rapid sensorimotor examination- ability to move ﬁngers, hands, elbows, shoulders, hips, 
+knees, ankles, toes
+• Priapism (in unconscious/unresponsive)
+SYMPTOMS: 
+• Pain (neck or back)
+• Inability to move the limbs
+• Numbness
+• Breathing difﬁculty
+• Inability to void and defecate
+WHEN TO SUSPECT
+CLINICAL PRESENTATION
+                                                     SIGNS: 
+Local-               
+ 
+              Systemic- 
+• Deformity (swelling, gibbus)   
+• Bradycardia with hypotension
+• Bruising 
+ 
+ 
+ 
+• Sensorimotor deﬁcit in arms,  
+• Open wound over spine  
+   legs
+• Tenderness over spine 
+ 
+• Labored breathing 
+ 
+              
+ 
+ 
+• Priapism
+• ATLS protocol 
+(Airway-breathing-circulation-disability-ex
+posure)
+• Intubate/ventilate with C spine control
+• IV Line Ringer Lactate; collect blood for 
+grouping and cross matching; catheterise
+• Log roll and inspect neck and back for  
+bruise, deformity, tenderness
+• Immobilise with ambulance man’s collar/ 
+philadelphia collar/spine board/sand bags
+• Manage pain with morphine/pethidine or 
+unless contraindicated
+• Transfer to higher centre
+• Secondary survey as per ATLS protocol
+• Conscious/ unconscious 
+• Log roll and examine cervical, thoracic,  
+lumbar, sacral spine
+• Detailed neurological examination (Frankel 
+scale) and document (Appendix I)
+• Associated injuries
+• Imaging (appropriate X rays, CT whole spine 
+scans/MRI if available)
+• TLICS/SLIC scoring (Appendix II/ III) – 
+      • surgery: indicated/doubtful – refer;
+      • conservative: brace
+• MPSS in selected cases (Appendix IV)
+• Apply collar/skull traction/halo vest, brace or 
+spine board to transfer
+• Detailed neurological evaluation (ASIA 
+scale)
+• Imaging (X Ray, CT, MRI) 
+• Classify spinal injury and score
+• TLICS/SLIC <4 conservative 
+management; >5 surgery; 4-case based
+• MPSS as indicated
+• DVT prophylaxis as indicated (Appendix 
+V)
+• Surgery as indicated (decompression/ 
+stabilisation)
+• Conservative care-skull traction, halo vest, 
+SOMI brace, TLSO brace
+• Rehabilitation 
+MANAGEMENT
+MANAGEMENT
+MANAGEMENT
+APPENDIX 1: FRANKEL SCALE
+• Grade A: Complete neurological injury - 
+No motor or sensory function detected 
+below level of lesion
+• Grade B: Preserved sensation only - No 
+motor function detected below level of 
+lesion, some sensory function below level 
+of lesion preserved 
+• Grade C: Preserved motor, nonfunctional 
+- Some voluntary motor function 
+preserved below level of lesion but too 
+weak to serve any useful purpose
+• Grade D: Preserved motor,  Functionally 
+useful voluntary motor function below 
+level of injury
+• Grade E: Normal motor function - Normal 
+motor and sensory function below level 
+of lesion, abnormal reﬂexes may persist
+APPENDIX II: TLICS SCORE
+Table 1 
+The TLICS with its subcategories and scoring
+Injury Category
+Point Value
+Injury Morphology
+Compression fracture 
+ 
+ 
+1                                                
+Burst fracture 
+ 
+ 
+ 
+2
+Translation or rotation 
+ 
+ 
+3   
+Distraction 
+ 
+ 
+ 
+ 
+4
+PLC Status posterior ligamentous complex
+Intact  
+ 
+ 
+ 
+ 
+0
+Injury suspected or indeterminate 
+2
+Injured  
+ 
+ 
+ 
+ 
+3
+Neurological Status
+APPENDIX III: SLIC SCORE
+Characteristics
+Points
+Injury Morphology
+No abnormality 
+ 
+ 
+ 
+0
+Compression fracture 
+ 
+ 
+1
+Burst fracture 
+ 
+ 
+ 
+2
+Distraction 
+ 
+ 
+ 
+ 
+3
+Translation/rotation  
+ 
+ 
+4
+Integrity of the disco-ligamentous complex
+Intact   
+ 
+ 
+ 
+ 
+0
+Indeterminate 
+ 
+ 
+ 
+1
+Disrupted 
+ 
+ 
+ 
+ 
+2
+Neurological Status
+Intact   
+ 
+ 
+ 
+ 
+0
+Nerve root injury 
+ 
+ 
+ 
+1
+Complete cord injury 
+ 
+ 
+2
+Incomplete cord injury 
+ 
+ 
+3
+Persistent cord compression 
+ 
++1
+Non operative 
+ 
+ 
+ 
+<4
+Equivocal  
+ 
+ 
+ 
+ 
+4
+Operative 
+ 
+ 
+ 
+ 
+>4
+APPENDIX IV: MPSS GUIDELINES (MODERATE EVIDENCE AND WEAK RECOMMENDATION)
+• Methyl Prednisolone Sodium Succinate: 30mg/kg bolus and 5.4mg/Kg/hr x 23 hours
+• Role of MPSS: 
+   • May consider but be aware of the complications of high dose of steroids
+   • Acute spinal cord injury less than 8 hours, incomplete neurology: consider
+   • Acute spinal cord injury more than 8 hours, incomplete/complete cord injury  
+     neurology : no role
+   • Acute spinal cord injury less than 8 hours, complete neurology: no role
+   • Acute spinal cord injury with thoracic/abdominal visceral injury: contraindicated
+APPENDIX V: DVT PROPHYLAXIS
+• All neurologically compromised 
+(non-ambulatory) patients within 72 hours must 
+receive DVT prophylaxis.
+• Subcutaneous LMW Heparin/ ﬁxed low dose 
+unfractionated heparin
+• No adjusted dose unfractionated heparin
+• Duration 8-12 weeks depending on risk factors
+REFERENCES
+ANCILLARY PROCEDURES
+• Goal MAP ≥ 85 mmHg 
+for blunt/incomplete 
+penetrating injury
+• Consider early 
+tracheostomy (< 7 days) in 
+high cervical injury (C1-C5) 
+patients
+• Goal MAP ≥ 65 
+mmHg for complete 
+penetrating injury
+• Nor-epinephrine IV 
+infusion (0.1- 0.5 
+mcg/kg/min)
+• Early neurosurgical 
+decompression of acute 
+spinal cord compression 
+(< 72 hours) is 
+recommended
+GOALS
+GOALS
+GOALS
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+1. Consortium for Spinal Cord Medicine. Early acute management in adults with spinal cord injury: a clinical practice guideline for health-care professionals. J Spinal Cord Med. 2008;31(4):403-79. doi: 10.1043/1079-0268-31.4.408. PMID: 
+18959359; PMCID: PMC2582434.
+2. Fehlings MG, Tetreault LA, Wilson JR, Kwon BK, Burns AS, Martin AR, Hawryluk G, Harrop JS. A Clinical Practice Guideline for the Management of Acute Spinal Cord Injury: Introduction, Rationale, and Scope. Global Spine J. 2017 
+Sep;7(3 Suppl):84S-94S. doi: 10.1177/2192568217703387. Epub 2017 Sep 5. PMID: 29164036; PMCID: PMC5684846.
+3. Fehlings MG, Tetreault LA, Aarabi B, Anderson P, Arnold PM, Brodke DS, Chiba K, Dettori JR, Furlan JC, Harrop JS, Hawryluk G, Holly LT, Howley S, Jeji T, Kalsi-Ryan S, Kotter M, Kurpad S, Kwon BK, Marino RJ, Martin AR, Massicotte E, 
+Merli G, Middleton JW, Nakashima H, Nagoshi N, Palmieri K, Singh A, Skelly AC, Tsai EC, Vaccaro A, Wilson JR, Yee A, Burns AS. A Clinical Practice Guideline for the Management of Patients With Acute Spinal Cord Injury: 
+Recommendations on the Type and Timing of Rehabilitation. Global Spine J. 2017 Sep;7(3 Suppl):231S-238S. doi: 10.1177/2192568217701910. Epub 2017 Sep 5. PMID: 29164029; PMCID: PMC5684839.
+4. National Clinical Guideline Centre (UK). Spinal Injury: Assessment and Initial Management. London: National Institute for Health and Care Excellence (NICE); 2016 Feb. PMID: 26913323.
+5. Walters BC, Hadley MN, Hurlbert RJ, Aarabi B, Dhall SS, Gelb DE, Harrigan MR, Rozelle CJ, Ryken TC, Theodore N; American Association of Neurological Surgeons; Congress of Neurological Surgeons. Guidelines for the 
+management of acute cervical spine and spinal cord injuries: 2013 update. Neurosurgery. 2013 Aug;60(CN_suppl_1):82-91. doi: 10.1227/01.neu.0000430319.32247.7f. PMID: 23839357.
+6. Liu Z, Yang Y, He L, Pang M, Luo C, Liu B, Rong L. High-dose methylprednisolone for acute traumatic spinal cord injury: A meta-analysis. Neurology. 2019 Aug 27;93(9):e841-e850. doi: 10.1212/WNL.0000000000007998. Epub 2019 Jul 
+29. PMID: 31358617.
+ABBREVIATIONS
+ATLS : Advanced Trauma Life Support
+CT : Computed Tomography
+DVT : Deep Vein Thrombosis
+LMW : Low Molecular Weight Heparin
+MAP : Mean Arterial Pressure
+MRI : Magnetic Resonance Imaging
+SLIC : Subaxial Injury Classiﬁcation
+SOMI : Sternal Occipital Mandibular Immobilizer
+TLICS : Thoracolumbar Injury Classiﬁcation and Severity
+TLSO : Thoracic-Lumbar-Sacral Orthosis
+SECONDARY CARE
+TERTIARY CARE
+PRIMARY CARE
+• Identify/suspect
+• Immobilise
+• Refer to higher center
+  Where General/Orthopaedic surgeon or Neuro 
+surgeon {trained in spine} available
+• Imaging: X ray/ CT SCAN
+• Determine neurological status
+• Develop treatment plan
+• Imaging: x-ray/CT SCAN/MRI 
+• Surgery/ Conservative management
+• Rehabilitation
+July/ 2024
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian 
+Council of Medical Research, Ministry of Health & Family Welfare, Government of India.
+Intact  
+ 
+ 
+ 
+ 
+0
+Nerve root involvement 
+ 
+ 
+2
+Spinal cord or conus medullaris injury 
+Incomplete cord injury 
+ 
+ 
+3
+Complete cord injury 
+ 
+ 
+2
+Cauda equina syndrome  
+ 
+3
+Non operative 
+ 
+ 
+ 
+<4
+Equivocal  
+ 
+ 
+ 
+ 
+ 4
+Operative 
+ 
+ 
+ 
+ 
+>4
+      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES

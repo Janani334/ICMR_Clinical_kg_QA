@@ -1,0 +1,211 @@
+
+===== PAGE 1 =====
+Standard Treatment Workﬂow (STW)
+FEEDS & FLUIDS IN NEONATES
+ICD-10-R63.3
+      EARLY AND AGGRESSIVE ENTERAL FEEDING BY BREASTMILK DECREASES MORTALITY AND MORBIDITY
+PART A
+Nutritional plan for infants not on enteral feeds at admission
+PART B
+Nutritional plan for infants on partial or full enteral feeds at admission
+TABLE 1
+ Maintenance volume (Enteral + IV, mL/kg/d) and type of IV ﬂuids
+Signiﬁcant 
+respiratory 
+distress 
+(Silverman/ 
+Downe score>6)
+• Table 1 is a general guide and daily increments may be based on daily weight change, urine output, serum sodium and 
+co-morbidities such as PDA or sepsis
+• Daily increments of feed should be based on tolerance and weight gain. 
+• Monitor growth by regular measurement of weight and head circumference. Once full feeds have been achieved, preterm neonates 
+are expected to gain weight @ 10-20 g/kg/day. Plot the growth parameters on intergrowth 21st postnatal charts for preterm 
+neonates
+• If not gaining weight adequately on exclusive enteral feeds, after 2 weeks of life, feed volume may be increased gradually upto 
+200-250 mL/kg/d as per tolerance
+Ongoing 
+hypoxia or 
+moderate to 
+severe apneas
+Ongoing 
+seizures
+Severe 
+hypothermia
+ Shock 
+needing 
+inotropes
+Feed intolerance
+ (abdominal distension 
+with vomiting, bilious 
+or bloody gastric 
+aspirates)
+Every 12-24 h re-assess 
+for readiness of feed by 
+presence of soft 
+abdomen, no distension 
+and absence of red signs
+Restart at 50% of the 
+volume of feed being 
+tolerated before 
+making NPO and 
+make increment as 
+per chart in part A
+NO
+NPO for 24 h
+Start feeds @ 
+20 ml/kg/d
+Increase @ 
+15-20 ml/kg/d
+Start feeds @ 
+30 ml/kg/d
+Increase @ 
+30 ml/kg/d
+• For total daily ﬂuid requirement see table 1. Remaining ﬂuid requirement after accounting for feed volume, should be given as 
+IV ﬂuids and if feasible as PN in neonates born at less than 28 weeks or 1000 g*
+• IV ﬂuids can be stopped once infant is tolerating feeds @ 120 mL/kg/d, if blood glucose is maintained.
+• Preferred mode of feeding: < 32 weeks: Oro-Gastric tube; 32-34 weeks: Spoon/Paladai; and ≥ 35weeks: Breast feeds
+• Choice of milk in order of preference: Expressed breast milk (EBM) >> pasteurized donor human milk >> formula milk 
+• Frequency of feeds: q 2 h if PMA < 32 weeks/ weight <1500g and q 3 h if ≥ 32weeks/ weight >1500g
+• Add supplements as per Table 2
+ 
+*Indicates conditions which need admission/referral to tertiary care health facility
+ARE ANY OF THESE RED SIGNS PRESENT?
+ABBREVIATIONS
+NO
+YES
+TABLE 2
+ Supplements
+Dose
+Iron: 2mg/kg/day
+Vit -D3: 400 IU to 800 
+IU/day
+Calcium: 120mg/kg/day
+Phosphorus: 60mg/kg/day
+Duration
+Iron and Vit-D3: till 1 year
+Calcium and 
+Phosphorus: till term 
+PMA
+Multivitamins: till 6 
+months
+AEDF: Absent end diastolic ﬂow  
+ 
+ 
+NEC: Necrotizing enterocolitis 
+ 
+ 
+PN: Parenteral nutrition
+HIE: Hypoxic ischemic encephalopathy  
+ 
+PDA: Patent ductus arteriosus 
+ 
+ 
+REDF: Reversed end diastolic ﬂow
+HMF: Human milk fortiﬁers 
+ 
+ 
+ 
+PMA: Post menstrual age
+All ﬂuid as 
+feeds 
+from D
+NPO for 24 h
+Trophic feeds @
+10 ml/kg/d for 48 h
+Increase @ 
+10-15 ml/kg/d
+GA 26-27 weeks*
+BW 750-999 g
+GA 28-30 weeks
+BW 1000-1250 g
+GA >30 weeks
+BW >1250 g
+GA <26 weeks*
+BW < 750 g
+IF ANY OF THE FOLLOWING ARE PRESENT 
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and 
+are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by 
+the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.
+©Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+OR
+ Keep NPO → Take 
+pediatric surgery 
+consultation*
+NPO for 24 h → Re-assess → Abdomen 
+soft, no distension → Start feeds @ 10-20 
+ml/kg/d → If tolerates, increase @ half of 
+weight/ gestation speciﬁc increments
+Keep NPO for 6 h → Re-assess → 
+Abdomen soft, no distension & recovery 
+from red signs → Start feeds as per 
+gestation/ weight speciﬁc protocol
+OR
+Gestation <35 wks &
+REDF in antenatal USG
+Suspected GI 
+malformation
+ or suspected NEC
+Gestation <35 wks and birth weight <3rd centile or
+ AEDF in antenatal USG, need for extensive resuscitation, 
+HIE, 5 minute Apgar <7, has RED signs (Part B) 
+80
+80
+60
+Start with D10 
+Titrate dextrose 
+concentration as 
+per blood glucose
+BIRTH WEIGHT
+DAY 1
+80-100
+N/5 in D10 with KCl
+DAY 2
+DAY 3
+DAY 4
+DAY 5
+DAY 6
+DAY 7
+<1000 g or 
+Gestation <28 
+weeks
+1000-1250g
+28 to 30 weeks
+>1250 g
+>30 weeks
+Type of IV 
+ﬂuids
+100
+120
+140
+150
+150-160 150-160
+100
+120
+140
+150
+150-160
+July/ 2020
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+Continue feeds 
+and advance as 
+given in ﬂow 
+chart in part A
+• Start when infant is on 100ml/kg/day of enteral feeds 
+• Start Iron at 2 weeks of age 
+Weight <1800 gram or Gestation <35 weeks
+• If on EBM Or Donor Milk: HMF + Iron + Vitamin D3 
+• If on Breastfeeds: Iron + Calcium + Phosphorus + 
+Multivitamins + Vitamin D3
+• If on Preterm Formula: Iron and Vitamin D3 
+Weight >=1800 gram and Gestation >=35 weeks
+• Vitamin D 3 and Iron (only for gestation <37 
+weeks)
+Keep NPO and start IV ﬂuids
+Consider PN if gestation < 28 weeks 
+or weight <1000 g*
+Take Pediaric surgery consultation if 
+suspecting GI obstruction or 
+peritonitis*
+Advance strictly as per clinical and lab 
+hydration status

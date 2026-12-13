@@ -1,0 +1,188 @@
+{
+  "source_pdf": "1725967367_eczema.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.\n©Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nJuly/ 2022\nStandard Treatment Workﬂow (STW)\nECZEMA/ DERMATITIS\nICD-10-L20\nAVOIDANCE OF PROVOKING AGENTS, MOISTURIZERS AND EARLY TREATMENT ARE THE AIM OF ECZEMA MANAGEMENT\nHISTORY\nENDOGENOUS ECZEMAS\nWithout a known exogenous trigger, \nmore often requires pharmacological \nintervention\n• Asteatotic eczema \n• Atopic eczema \n• Chronic superﬁcial scaly eczema \n• Eyelid eczema \n• Hand eczema \n• Juvenile plantar dermatosis \n• Nummular eczema\n• Pityriasis alba \n• Eczema associated with systemic \ndisease \n• Seborrhoeic eczema \n• Venous eczema\nATOPIC DERMATITIS\n• Infantile: Most commonly on the \nface, followed by involvement of \nextensors of the knees and \nelbows\n• Childhood/ Adult phase:\n  Pattern \nchanges to ﬂexural involvement \n(cubital and popliteal fossa)\n• It can be \nirritant or \nallergic\n• Eczema \npattern \ncorresponds \nto the pattern \nof allergen/ \nirritant \nexposure\n• It can be \nlocalized or \nwidespread\nEXAMPLE: \nParthenium \ndermatitis\ncontact \ndermatitis \nto nickel\ncontact \ndermatitis to \nhair dye \n• Tinea corporis\n• Psoriasis\n• Cutaneous t-cell lymphoma (CTCL)\n• Nummular \ndermatitis/eczematous: \nCircular or oval, \ncommonly  affecting \nneck, hands and feet\n• Seborrhoeic dermatitis:\n  \nInvolvement of the \nscalp and other \nseborrhoeic areas \nand skin folds; \nranging from mild \nﬂaking to thicker, \nyellow, greasy scales \nand crusts\nEXOGENOUS ECZEMAS \nThose with a known exogenous \ntrigger, management of \nexogenous eczemas is to remove \nthe cause if possible, along with \npharmacological intervention\n• Allergic contact eczema \n• Dermatophytide \n• Eczematous polymorphic light \neruption \n• Infective eczema\n• Irritant contact eczema \n• Photoallergic contact eczema \n• Post‐traumatic eczema\n• Associated history of atopy, allergic rhinitis or asthma in patient and family members\n• Age of onset is usually early( less than 5 years) in atopic dermatitis\n• Site of onset- predominant ﬂexural involvement in atopic dermatitis\n• Possible allergens implicated \n• High risk occupations with increased exposure to allergens or irritants such as agricultural work, masons, \nhair-dressers etc.\n• Associated photosensitivity, especially in parthenium dermatitis\n• Change in severity with season; summer exacerbation in parthenium dermatitis\n• Winter exacerbation in atopic dermatitis\n• Most cases of eczema can be diagnosed clinically\n• Secondary infection is common, may cause eczema to ﬂare and can be conﬁrmed by taking swabs for culture \nand sensitivity\n• Patch tests are designed to detect allergens in cases of suspected allergic contact dermatitis\n• Potassium hydroxide (KOH) preparation or biopsy when dermatophyte infection or other diagnoses are \nsuspected\nEXAMINATION\nDIAGNOSIS\nMAJOR FORMS OF ECZEMA\nACUTE\nRed, edematous plaques with \nsmall, grouped vesicles\nSUBACUTE\nErythematous plaques with \nscaling or crusting \nCHRONIC\nLesions may have scaling or \nlicheniﬁcation\nGENERAL PRINCIPLES\n• Avoidance of allergens and irritant materials\n• Daily bath with mild soap, keep nails short, avoid \nscratching\n• Moisturizer are cornerstone in the management of \neczema; to be applied immediately after bathing \nwhile the skin is still damp and apply multiple times \nduring the day\n• Antihistamines for (eg. levocetirizine) for control of \npruritus \n• Topical corticosteroids (TCS) mild – Over face/ \nﬂexures genitals. Mid potent TCS over palms, soles \nand licheniﬁed lesions\n• Topical calcineurin inhibitors (TCIs)- Face/ ﬂexures \ngenitals and/or as maintenance treatment\n• If secondary infection (pain, pus discharge, yellow \ncrust)- Treat with topical/ oral antibiotic as needed\nSPECIFIC MANAGEMENT\nPrimary/Secondary Level\n• Treatment of active eczema: Daily use of TCS of appropriate \nstrength until completely clear ± antihistamine (for \nsedative/antipruritic effects) ± oral antibiotic course (if \nsuperinfection) - (refer to STW on rational use of topical \ntherapy)\n• Maintenance treatment for area where lesions are more \nresistant to treatment or there is propensity for relapse, like \nﬂexural skin- Intermittent use of mid-potency TCS (e.g. 2-3 \ndays/week) and/or TCI (e.g. 3–5 days/week) \nTertiary Level\n• Severe disease in addition to above may require \nphototherapy or systemic treatment (Short course of oral \ncorticosteroids, cyclosporine, azathioprine etc.)\nTREATMENT\nENDOGENOUS ECZEMA\nCONTACT DERMATITIS\nATOPIC DERMATITIS\n• Venous eczema:\n  Eczema affecting the medial \naspect of ankles associated with varicose \nveins/ venous incompetence\nDIFFERENTIAL DIAGNOSIS",
+      "extraction": {
+        "disease_name": "Eczema / Dermatitis",
+        "specialty": "Dermatology",
+        "icd_codes": [
+          "ICD-10-L20"
+        ],
+        "symptoms": [
+          "Pruritus"
+        ],
+        "signs": [
+          "Red, edematous plaques with small, grouped vesicles",
+          "Erythematous plaques with scaling or crusting",
+          "Scaling or lichenification",
+          "Thicker, yellow, greasy scales and crusts"
+        ],
+        "risk_factors": [
+          "Associated history of atopy, allergic rhinitis or asthma in patient and family members",
+          "High risk occupations with increased exposure to allergens or irritants such as agricultural work, masons, hair-dressers etc.",
+          "Associated photosensitivity, especially in parthenium dermatitis",
+          "Summer exacerbation in parthenium dermatitis",
+          "Winter exacerbation in atopic dermatitis"
+        ],
+        "investigations": [
+          {
+            "name": "Swabs for culture and sensitivity",
+            "purpose": "Confirm secondary infection",
+            "care_level": ""
+          },
+          {
+            "name": "Patch tests",
+            "purpose": "Detect allergens in cases of suspected allergic contact dermatitis",
+            "care_level": ""
+          },
+          {
+            "name": "Potassium hydroxide (KOH) preparation",
+            "purpose": "When dermatophyte infection or other diagnoses are suspected",
+            "care_level": ""
+          },
+          {
+            "name": "Biopsy",
+            "purpose": "When dermatophyte infection or other diagnoses are suspected",
+            "care_level": ""
+          }
+        ],
+        "drugs": [
+          {
+            "name": "Levocetirizine",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "Control of pruritus",
+            "population": ""
+          },
+          {
+            "name": "Antihistamines",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "Sedative/antipruritic effects",
+            "population": ""
+          },
+          {
+            "name": "Topical corticosteroids",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "Treatment of active eczema",
+            "population": ""
+          },
+          {
+            "name": "Topical calcineurin inhibitors",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "Face/ flexures genitals and/or as maintenance treatment",
+            "population": ""
+          },
+          {
+            "name": "Antibiotic",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "Superinfection",
+            "population": ""
+          },
+          {
+            "name": "Oral corticosteroids",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "Severe disease",
+            "population": ""
+          },
+          {
+            "name": "Cyclosporine",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "Severe disease",
+            "population": ""
+          },
+          {
+            "name": "Azathioprine",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "Severe disease",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Avoidance of allergens and irritant materials",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Daily bath with mild soap, keep nails short, avoid scratching",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Apply moisturizer immediately after bathing while the skin is still damp and apply multiple times during the day",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Daily use of TCS of appropriate strength until completely clear ± antihistamine ± oral antibiotic course",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "Maintenance treatment for areas resistant to treatment or with propensity for relapse, using intermittent mid-potency TCS and/or TCI",
+            "care_level": ""
+          },
+          {
+            "order": 6,
+            "action": "Phototherapy or systemic treatment for severe disease at tertiary level",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [],
+        "red_flags": [
+          "Pain",
+          "Pus discharge",
+          "Yellow crust"
+        ],
+        "complications": [
+          "Secondary infection"
+        ],
+        "differential_diagnoses": [
+          "Tinea corporis",
+          "Psoriasis",
+          "Cutaneous t-cell lymphoma (CTCL)"
+        ],
+        "procedures": [
+          "Phototherapy"
+        ],
+        "patient_advice": [
+          "Avoidance of provoking agents",
+          "Use moisturizers",
+          "Early treatment",
+          "Daily bath with mild soap",
+          "Keep nails short",
+          "Avoid scratching",
+          "Apply moisturizer immediately after bathing while skin is still damp and multiple times during the day"
+        ]
+      }
+    }
+  ]
+}

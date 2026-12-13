@@ -1,0 +1,332 @@
+{
+  "source_pdf": "1726651147_1_acute_rheumatic_fever.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW)\nACUTE RHEUMATIC FEVER\nICD-10-I01.9\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nPATHOPHYSIOLOGY\nCLINICAL PRESENTATION\nDIAGNOSIS BASED ON JONES CRITERIA \nRheumatic fever (RF) is an acute, nonsuppurative inﬂammatory disease complicating untreated \nor partially treated Group A Streptococcus (GAS) pharyngitis\nCarditis (50%) – Most devastating manifestation \n• Tachycardia\n• Dyspnoea\n• Heart Failure\n• Murmur on auscultation\nArthritis (80%) – Most common manifestation\n• Multiple joints\n• Migratory – lasts <1 week in a joint\n• Large joints – ankles, knees & wrist\n• Exquisite tenderness with redness & swelling\n• Prompt response to NSAIDs\n• Leaves no deformity\nChorea (10%) - 2-6 months after streptococcal sore \nthroat\n• Quasipurposive, involuntary movements with \nemotional lability\n• Best seen in hands, arms, tongue and face \n• Affects ﬁne motor movement like handwriting\nErythema marginatum (5%) \nTransient pink macule with fading centre\nMostly located on the trunk and limbs\naLow-risk populations ARF incidence ≤2/ \nper 100 000 school-aged children or all-age \nRHD prevalence of ≤1/per 1000 population \nper year \nbSubclinical carditis is pathological \nechocardiographic valvulitis \ncPolyarthralgia should only be considered \nas a major manifestation in moderate-to \nhigh-risk populations after exclusion of \nother conditions. Joint manifestations can \nonly be considered in either the major or \nminor categories but not both in the same \npatient\nErythema marginatum and subcutaneous \nnodules are 'stand-alone major criteria\nSubcutaneous nodules – rare\nPainless, pea-sized, hard nodules\nOn extensor surfaces of limbs, skull and back\nRepeated group A \nStreptococcus infections\nRHD\nPriming of immune response\nRepeated or ongoing infections \nRisk factors:\nOvercrowding\nPoor orodental & personal hygiene limited \naccess to healthcare\nSusceptible host:\nSchool going children\n(5-15 years age)\nPrecipitating event:\nGroup A Streptococcal pharyngitis\nMolecular mimicry between group A \nStreptococcus antigens and host tissues\nExaggerated T-cell mediated immune \nresponse\n------------------------\nFirst \nepisode \nof ARF\nLABORATORY INVESTIGATIONS\n  \n      Essential  \n \n   \n        Optional\n1.\nPediatric autoimmune neuropsychiatric disorders (PANDAS)- \nautoimmune disorder\n2. Post streptococcal reactive arthritis (PSRA)-                                                 \nsmall joint arthritis, poor response to NSAIDs\n3. Juvenile rheumatoid arthritis \n4. Infective endocarditis\n  DIFFERENTIAL DIAGNOSIS\nFor all patient populations with evidence of preceding group A streptococcal infection\nDiagnosis: \nInitial ARF \n \n \n \n2 major or 1 major plus 2 minor Criteria\nRecurrent ARF  \n \n \n2 major or 1 major and 2 minor or 3 minor Criteria\nRecurrent ARF in RHD \n \n2 minor (No major criteria needed)\nCriteria\nMajor \nLow-risk populationsa \n \n \n       Moderate and high-risk populationsa\nCarditis (Clinical and/or subclinical)b        Carditis (Clinical and/or subclinical)b\nArthritis (Polyarthritis only) \n \n       Arthritis (Monoarthritis or polyarthritis  \n  \n \n \n \n \n \n       or polyarthralgia)c\nChorea  \n \n \n \n \n       Chorea\nErythema marginatum \n \n \n       Erythema marginatum\nSubcutaneous nodules \n \n \n       Subcutaneous nodules\nMinor\nPolyarthralgiac \n \n \n \n \nMonoarthralgia\nFever (≥38.5°C) \n \n \n \n \nFever (≥38°C)\nESR >60 mm/h and/or CRP ≥3 mg/dL  \nESR >30 mm/h and/or CRP ≥3 mg/dL\nProlonged PR on ECG (for age)  \n \nProlonged PR on ECG (for age)\n(unless carditis is a major criterion) \n \n(unless carditis is a major  criterion)\nEssential\nThroat culture or antigen positive for streptococcal sore throat OR elevated ASO titers \n(>320 U)\n• TLC, DLC\n• ESR, CRP\n• ECG (12 lead)\n• Chest X ray\n• Anti-streptolysin O\n• Echocardiogram\n• Throat swab antigen\n• Throat swab culture\n• Anti DNAse-B\nJuly/ 2024",
+      "extraction": {
+        "disease_name": "Acute Rheumatic Fever",
+        "specialty": "Cardiology / Pediatrics",
+        "icd_codes": [
+          "I01.9"
+        ],
+        "symptoms": [
+          "Dyspnoea",
+          "Migratory",
+          "Polyarthralgia",
+          "Monoarthralgia",
+          "Fever"
+        ],
+        "signs": [
+          "Tachycardia",
+          "Heart Failure",
+          "Murmur on auscultation",
+          "Multiple joints",
+          "Large joints – ankles, knees & wrist",
+          "Exquisite tenderness with redness & swelling",
+          "Quasipurposive, involuntary movements with emotional lability",
+          "Transient pink macule with fading centre",
+          "Painless, pea-sized, hard nodules"
+        ],
+        "risk_factors": [
+          "Overcrowding",
+          "Poor orodental & personal hygiene limited access to healthcare",
+          "School going children (5-15 years age)",
+          "Group A Streptococcal pharyngitis"
+        ],
+        "investigations": [
+          {
+            "name": "TLC, DLC",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "ESR, CRP",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "ECG (12 lead)",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Chest X ray",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Anti-streptolysin O",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Echocardiogram",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Throat swab antigen",
+            "purpose": "Optional investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Throat swab culture",
+            "purpose": "Optional investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Anti DNAse-B",
+            "purpose": "Optional investigation",
+            "care_level": ""
+          }
+        ],
+        "drugs": [],
+        "treatment_steps": [],
+        "referral_criteria": [],
+        "red_flags": [],
+        "complications": [
+          "RHD"
+        ],
+        "differential_diagnoses": [
+          "Pediatric autoimmune neuropsychiatric disorders (PANDAS)",
+          "Post streptococcal reactive arthritis (PSRA)",
+          "Juvenile rheumatoid arthritis",
+          "Infective endocarditis"
+        ],
+        "procedures": [],
+        "patient_advice": []
+      }
+    },
+    {
+      "pages": [
+        2
+      ],
+      "text": "\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert \nopinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no \nindemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family \nWelfare, Government of India.\nStandard Treatment Workﬂow (STW)\nACUTE RHEUMATIC FEVER\n(Continued)\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nMANAGEMENT\nCategory of Patient \n \n \n \nDuration\nPatients without carditis       5 years after the last ARF episode\n \n \n \n \n        or until 21 years age (whichever is \n \n \n \n \n        longer)\nPatients with carditis but      10 years after the last acute episode \nno RHD  \n \n      \n        or until 25 years age (whichever is\n \n \n \n \n        longer)\n \n \nPatients with RHD who         At least until 40 years age         \nhave undergone valve          (preferably lifelong)\nsurgery (repair or \nreplacement) \nAnti-inﬂammatory therapy & supportive care\nClinical Manifestation  \n      \n \n \n \nTreatment Schedule \n \n \n \n \n \n \n         Duration\nModerate/Severe carditis     \nPrednisolone 2mg/kg/day once daily (Aspirin while tapering Prednisolone) \n \n      8-12 WKS\nMild carditis \n \n      \nAspirin 75-100mg/day divided into 4 doses \n \n \n \n \n \n \n      2-4 WKS\nPolyarthritis \n \n      \nAspirin 75-100mg/day divided into 4 doses or Naproxen 10-20mg/kg/day  \n \n      2-4 WKS\nChorea \n \n \n      \nCarbamazepine 4-10mg/kg/day or Valproic acid 20-30mg/kg/day or \n \n   Variable depending upon \n \n \n \n \n \nHaloperidol 2-6mg/day  \n \n \n \n \n \n \n \n \n     the need of the patient \n \n \n \nSecondary prophylaxis\n \nAgent \n \n              Dose \n \n                 Route\nBenzathine penicillin \n≤27kg 6,00,000U  \n       Intramuscular \n(Penicillin G) \n   \n>27kg 12,00,000U\n \n \n \n \n \n    \n \n \n \n \n \n \nor \n \nPhenoxymethyl \n \n250mg twice daily  \n    \n     Oral\npenicillin(penicillin V)\nFor individuals allergic to penicillin\nErythromycin \n \n250mg twice daily           \n    Oral\nABBREVATIONS\nREFERENCES\nPrimary prophylaxis\nConﬁrmed diagnosis of Acute Rheumatic Fever\nARF: Acute Rheumatic Fever\nASO: Antistreptolysin O\nCRP: C-reactive protein\nDLC: Differential Leukocyte Count\nECG: Electrocardiogram\nESR: Erythrocyte Sedimentation Rate\nNSAIDs: Non-Steroidal Anti-Inﬂammatory Drugs \nPANDAS: Pediatric Autoimmune Neuropsychiatric \nDisorders Associated with Streptococcal Infections\nRHD: Rheumatic Heart Disease\nTLC: Total Leukocyte Count\n1.\nGewitz MH, Baltimore RS, Tani LY, Sable CA, Shulman ST, Carapetis J, Remenyi B, Taubert KA, Bolger AF, Beerman L, Mayosi BM, Beaton A, Pandian NG, Kaplan EL; \nAmerican Heart Association Committee on Rheumatic Fever, Endocarditis, and Kawasaki Disease of the Council on Cardiovascular Disease in the Young. Revision of the \nJones Criteria for the diagnosis of acute rheumatic fever in the era of Doppler echocardiography: a scientiﬁc statement from the American Heart Association. Circulation. \n2015 May 19;131(20):1806-18. doi: 10.1161/CIR.0000000000000205. Epub 2015 Apr 23. Erratum in: Circulation. 2020 Jul 28;142(4):e65. PMID: 25908771.\n2.\nKumar RK, Antunes MJ, Beaton A, Mirabel M, Nkomo VT, Okello E, Regmi PR, Reményi B, Sliwa-Hähnle K, Zühlke LJ, Sable C; American Heart Association Council on \nLifelong Congenital Heart Disease and Heart Health in the Young; Council on Cardiovascular and Stroke Nursing; and Council on Clinical Cardiology. Contemporary \nDiagnosis and Management of Rheumatic Heart Disease: Implications for Closing the Gap: A Scientiﬁc Statement From the American Heart Association. Circulation. 2020 \nNov 17;142(20):e337-e357. doi: 10.1161/CIR.0000000000000921. Epub 2020 Oct 19. Erratum in: Circulation. 2021 Jun 8;143(23):e1025-e1026. PMID: 33073615.\n3.\nHandbook on prevention and control of rheumatic fever and rheumatic heart diseases. Directorate General of Health Services. Government of India 2015. accessed online \non July 18, 2023.\nPrimary manifestation (monitor for carditis in all patients)\nPolyarthritis \nMonoarthritis\n(in moderate - high risk populations)\nChorea\nCarditis\nCheck for \ncarditis\nCheck for \ncarditis\nStart NSAIDS or \nSalicylates\nResponse to \ntreatment\nTaper dose\nYes\nContinue for 2-4 weeks \nNo\nSedatives, \nHaloperidol\nMonitor for activity \nrebound\nModerate/severe \n(heart failure)\nPrednisolone 8-12 \nweeks \nHeart failure treatment \n(bed rest, diuretics, \ndigoxin vasodilators, etc)\nResponse to \ntreatment?\nMonitor for\nactivity rebound \nMonitor for activity rebound\nSecondary prophylaxis\nYes\nRefer to ARF/RHD expert\nSubclinical/Mild\nSalycilates 4-6 \nweeks\nTaper doses\n \n \nAgent \n \n \n \n \n \n \nDose  \n \n \n \n     \n \n \n \n        Duration\nBenzathine penicillin (Penicillin G)  \n≤27kg 6,00,000U   \n \n \n \n \n  \n \n \n \n \nOnce\n \n \n \n \n \n \n \n>27kg 12,00,000U\n \n \n \n \n \n \n \n \n \n \n \nor \n \nPhenoxymethyl penicillin(Penicillin V) \n≤27kg 250mg/dose \n \n \n \n \n \n \n      \n \n \n10 days\n \n \n \n \n \n \n \n<27kg 500mg/dose\nFor individuals allergic to penicillin \nAmoxicillin   \n \n \n \n \n25-50mg/kg/day divided into  3 doses (maximum 1g/day) \n \n \n    \n10 days\nErythromycin  \n \n \n \n \n20-40mg/kg/day divided into 2-4 doses (maximum 1g/day)\nPrimary prophylaxis (to Eradicate streptococcus)\n      INJECTABLE PENICILLIN IS SAFE; ALLERGY IS UNCOMMON\nJuly/ 2024",
+      "extraction": {
+        "disease_name": "Acute Rheumatic Fever",
+        "specialty": "Cardiology",
+        "icd_codes": [],
+        "symptoms": [],
+        "signs": [],
+        "risk_factors": [],
+        "investigations": [],
+        "drugs": [
+          {
+            "name": "Prednisolone",
+            "dose": "2mg/kg/day",
+            "route": "once daily",
+            "frequency": "once daily",
+            "duration": "8-12 WKS",
+            "indication": "Moderate/Severe carditis",
+            "population": ""
+          },
+          {
+            "name": "Aspirin",
+            "dose": "75-100mg/day",
+            "route": "",
+            "frequency": "divided into 4 doses",
+            "duration": "2-4 WKS",
+            "indication": "Mild carditis",
+            "population": ""
+          },
+          {
+            "name": "Aspirin",
+            "dose": "75-100mg/day",
+            "route": "",
+            "frequency": "divided into 4 doses",
+            "duration": "2-4 WKS",
+            "indication": "Polyarthritis",
+            "population": ""
+          },
+          {
+            "name": "Naproxen",
+            "dose": "10-20mg/kg/day",
+            "route": "",
+            "frequency": "",
+            "duration": "2-4 WKS",
+            "indication": "Polyarthritis",
+            "population": ""
+          },
+          {
+            "name": "Carbamazepine",
+            "dose": "4-10mg/kg/day",
+            "route": "",
+            "frequency": "",
+            "duration": "Variable depending upon the need of the patient",
+            "indication": "Chorea",
+            "population": ""
+          },
+          {
+            "name": "Valproic acid",
+            "dose": "20-30mg/kg/day",
+            "route": "",
+            "frequency": "",
+            "duration": "Variable depending upon the need of the patient",
+            "indication": "Chorea",
+            "population": ""
+          },
+          {
+            "name": "Haloperidol",
+            "dose": "2-6mg/day",
+            "route": "",
+            "frequency": "",
+            "duration": "Variable depending upon the need of the patient",
+            "indication": "Chorea",
+            "population": ""
+          },
+          {
+            "name": "Benzathine penicillin (Penicillin G)",
+            "dose": "≤27kg 6,00,000U, >27kg 12,00,000U",
+            "route": "Intramuscular",
+            "frequency": "",
+            "duration": "",
+            "indication": "Secondary prophylaxis",
+            "population": ""
+          },
+          {
+            "name": "Phenoxymethyl penicillin (penicillin V)",
+            "dose": "250mg",
+            "route": "Oral",
+            "frequency": "twice daily",
+            "duration": "",
+            "indication": "Secondary prophylaxis",
+            "population": ""
+          },
+          {
+            "name": "Erythromycin",
+            "dose": "250mg",
+            "route": "Oral",
+            "frequency": "twice daily",
+            "duration": "",
+            "indication": "For individuals allergic to penicillin",
+            "population": ""
+          },
+          {
+            "name": "Benzathine penicillin (Penicillin G)",
+            "dose": "≤27kg 6,00,000U, >27kg 12,00,000U",
+            "route": "",
+            "frequency": "",
+            "duration": "Once",
+            "indication": "Primary prophylaxis (to Eradicate streptococcus)",
+            "population": ""
+          },
+          {
+            "name": "Phenoxymethyl penicillin (Penicillin V)",
+            "dose": "≤27kg 250mg/dose, <27kg 500mg/dose",
+            "route": "",
+            "frequency": "",
+            "duration": "10 days",
+            "indication": "Primary prophylaxis (to Eradicate streptococcus)",
+            "population": ""
+          },
+          {
+            "name": "Amoxicillin",
+            "dose": "25-50mg/kg/day (maximum 1g/day)",
+            "route": "",
+            "frequency": "divided into 3 doses",
+            "duration": "10 days",
+            "indication": "For individuals allergic to penicillin",
+            "population": ""
+          },
+          {
+            "name": "Erythromycin",
+            "dose": "20-40mg/kg/day (maximum 1g/day)",
+            "route": "",
+            "frequency": "divided into 2-4 doses",
+            "duration": "",
+            "indication": "For individuals allergic to penicillin",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Primary manifestation (monitor for carditis in all patients)",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Check for carditis",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Start NSAIDS or Salicylates",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Response to treatment",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "Taper dose",
+            "care_level": ""
+          },
+          {
+            "order": 6,
+            "action": "Continue for 2-4 weeks",
+            "care_level": ""
+          },
+          {
+            "order": 7,
+            "action": "Monitor for activity rebound",
+            "care_level": ""
+          },
+          {
+            "order": 8,
+            "action": "Sedatives, Haloperidol",
+            "care_level": ""
+          },
+          {
+            "order": 9,
+            "action": "Moderate/severe (heart failure)",
+            "care_level": ""
+          },
+          {
+            "order": 10,
+            "action": "Prednisolone 8-12 weeks",
+            "care_level": ""
+          },
+          {
+            "order": 11,
+            "action": "Heart failure treatment (bed rest, diuretics, digoxin vasodilators, etc)",
+            "care_level": ""
+          },
+          {
+            "order": 12,
+            "action": "Response to treatment?",
+            "care_level": ""
+          },
+          {
+            "order": 13,
+            "action": "Monitor for activity rebound",
+            "care_level": ""
+          },
+          {
+            "order": 14,
+            "action": "Secondary prophylaxis",
+            "care_level": ""
+          },
+          {
+            "order": 15,
+            "action": "Refer to ARF/RHD expert",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Refer to ARF/RHD expert"
+        ],
+        "red_flags": [],
+        "complications": [],
+        "differential_diagnoses": [],
+        "procedures": [],
+        "patient_advice": []
+      }
+    }
+  ]
+}

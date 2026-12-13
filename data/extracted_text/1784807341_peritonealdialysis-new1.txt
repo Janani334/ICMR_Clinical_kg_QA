@@ -1,0 +1,277 @@
+
+===== PAGE 1 =====
+Standard Treatment Workﬂow
+PERITONEAL DIALYSIS
+ICD-11-QB94.2
+      CLEANING YOUR BLOOD, CLEARING THE WAY FOR A BETTER LIFE
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+July/ 2026
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and 
+are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by 
+the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian 
+Council of Medical Research, Ministry of Health & Family Welfare, Government of India
+ABBREVIATIONS
+CLINICAL PATHWAY
+MANAGING COMPLICATIONS
+DAILY CARE, INFECTION CONTROL & FOLLOW-UP
+PATIENT & CAREGIVER 
+EDUCATION
+ REFERENCES
+AKI: Acute Kidney Injury 
+CKD: Chronic Kidney Disease
+HD: Haemodialysis 
+IP: Intraperitoneal
+ISPD: International Society for 
+SELECTION CHECKLIST
+Assess PD suitability: abdomen, home 
+support, comorbidities
+Any contraindication to PD?
+Refer to a centre with an established PD 
+programme for catheter insertion &
+training
+Counsel patient & 
+family; take 
+informed consent
+Consider HD/other 
+KRT, or refer 
+nephrology to 
+re-evaluate
+No
+Yes
+Training is the cornerstone of 
+successful PD.
+Every patient/caregiver must 
+learn
+• Hand hygiene before every 
+exchange
+• Clean exchange technique
+• Daily exit-site care & dressing
+Re-train after
+• Any peritonitis / catheter 
+infection
+• A long break from therapy
+• Keep the monitoring sheet
+• Spot warning signs: cloudy 
+bag, pain, fever, exit redness
+• Store ﬂuids; know whom to 
+call
+• Any change of caregiver
+• Any technique error seen
+Suitable for PD if
+• Wants home therapy / lives far from a unit
+• Willing, able caregiver or can self-perform
+• Clean space, water & storage at home
+• Good residual urine; or HD access exhausted
+Caution /re-evaluate if
+• Abdominal wall defect / large hernia / ostomy
+• Active abdominal sepsis or inﬂammation
+• Severely distorted anatomy / many adhesions
+• No home support & cannot self-perform 
+INDIA Most are relative — discuss with 
+nephrology ﬁrst. Most CKD here is diabetic (PD
+usually still ﬁne — watch glucose). Screen/treat 
+abdominal TB before starting; counsel on 
+monthly cost & supply
+PRE-PROCEDURE PREP
+Before insertion
+• Conﬁrm modality & consent
+• Choose insertion method based on 
+training & skills: Percutaneous 
+(Nephrologist) in naïve abdomen or 
+surgical method (preferred if prior 
+surgery/adhesions/reinsertion)
+• Chest X-ray before insertion
+• Treat constipation; empty bladder; 
+mark exit site
+At insertion-infection control
+• Prophylactic IV antibiotic just 
+before/during - e.g. Inj. Vancomycin 
+1 g IV 
+• Strict aseptic technique throughout
+Daily catheter care
+• Hand hygiene before handling the catheter; clean, dry exit-site care.
+• Report redness, discharge, pain or cloudy efﬂuent early
+Intercurrent illness/procedures
+• Do procedures on an empty abdomen (drain PD ﬂuid ﬁrst).
+• Prophylactic antibiotics before invasive procedures that breach mucosa (dental, endoscopy)
+When to switch PD → HD
+• UF failure not ﬁxable by prescription change; or unfavourable membrane after repeated 
+peritonitis
+PD IN ACUTE SETTINGS
+A life-saving skill for AKI/CKD 
+patients who cannot be referred — 
+disasters, conﬂict, or unﬁt to 
+transport
+• A stiff or soft peritoneal dialysis 
+catheter can be placed at the 
+bedside
+• Use clean technique; start low 
+volumes and watch for leak/pain
+HOME MONITORING SHEET
+Patient/caregiver records daily — bring 
+to every visit:
+• Body weight
+• Ultraﬁltration (UF) — ﬂuid removed 
+each exchange
+• Urine output
+• Blood pressure & swelling 
+(ﬂuid-overload signs)
+• Efﬂuent appearance — clear vs cloudy
+TIP: If a lab is far, teach the family to 
+photograph a cloudy bag and call early 
+— cloudy efﬂuent = suspect peritonitis
+• PD is as effective as haemodialysis (HD) in properly 
+selected patients.
+• Prefer PD when the patient still passes good urine 
+(>200-500 mL/day-good residual kidney function).
+• Often the only maintenance option (besides home HD) 
+when all HD access has failed or for home-bound 
+patients.
+• Home-based therapy done by patient/caregiver after 
+training-suits long travel, cost and HD slot limitation
+• Counselling is the key to PD being chosen and 
+continued
+1. ISPD Guidelines - International Society for Peritoneal Dialysis https://ispd.org/guidelines
+WHY & WHEN TO CONSIDER PD
+• REFER NOW - treat catheter removal as an EMERGENCY when
+• Peritonitis not responding by ~5 days
+• Peritonitis with exit-site / tunnel infection together
+• Tunnel infection (usually needs catheter removal)
+• Recurrent / relapsing peritonitis, or culture-negative & not improving 
+(think TB / fungal)  
+Also refer (non-urgent):
+• Catheter insertion & structured PD training
+• Poor ultraﬁltration / uraemia → prescription change
+• Mechanical problem or pleuro-peritoneal shunt; decision to switch to HD
+RED FLAGS - ACT & REFER
+Cloudy efﬂuent and/or abdominal pain ± fever?
+Treat constipation ﬁrst (common cause). Do a 
+quick in/out test — in 10–20 min, out 20–30 
+min, most ﬂuid returns → obstruction unlikely.
+Abnormal / suspected → refer
+Poor UF + new/worsening pleural effusion → 
+diagnose by pleural tap showing very high 
+glucose (use diluted samples) → refer
+Always examine exit site & tunnel at the same 
+time
+Not better by ~5 days, recurrent, or exit/tunnel 
+also infected?
+Discharge / redness at exit site → oral antibiotics (e.g.
+ciproﬂoxacin). Not settling or tunnel involved → refer.
+1. Send efﬂuent for cell count + culture if lab 
+available. 2. Start empirical antibiotics without 
+delay per local protocol - intraperitoneal (IP) 
+preferred; IV if severe sepsis
+PATIENT SELECTION
+Kidney failure needing maintenance KRT 
+S
+P
+S
+P
+S
+P
+S
+P
+S
+P
+S
+P
+S
+P
+S
+P
+S
+P
+S
+T
+Urgent need & no HD access? (or bloody 
+efﬂuent / adhesion risk)
+Peri-catheter leak at any time → rest the 
+catheter 2–4 weeks
+Wait ~2 weeks for 
+exit-site & 
+insertion
+to heal, then start
+Early-start PD — 
+low volumes, 
+supine;
+nephrology-led
+Yes
+INSERTION & START
+PD catheter inserted 
+S
+T
+T
+S T
+S T
+S T
+T
+Serial clinical + biochemical review. Track 
+weight, urine output, symptoms
+(optimising may take up to 4 weeks)
+START & MONITOR
+Start PD prescription — begin with the 
+lowest dextrose concentration 
+Worsening uraemia or ﬂuid overload 
+(poor UF)?
+T
+Refer nephrologist 
+for prescription
+change
+Yes
+Continue current 
+prescription; keep
+monitoring
+No
+S T
+P
+No
+A. Peritonitis — catch early
+B. Exit-site infection
+Redness/swelling/tenderness over tunnel → 
+Refer - usually needs catheter removal
+C. Tunnel infection
+D. Poor inﬂow/outﬂow
+E. Pleuro-peritoneal shunting
+Tip wandered out of pelvis or omentum 
+wrapped → common cause of poor ﬂow → 
+usually needs surgery → refer
+• Removed for infection → re-insert after 
+treatment + 4-week wait (selected treated 
+repeat-peritonitis: same-sitting exchange — 
+nephrology decision).
+• Removed for mechanical reason → can 
+re-insert in the same sitting
+F. Catheter malposition/omental wrap
+Catheter re-insertion after removal
+S
+S
+P
+Yes
+Complete full 
+antibiotic course; 
+review
+No
+S
+P
+Peritoneal Dialysis 
+IV: Intravenous 
+KRT: Kidney Replacement Therapy
+P: Primary
+PD: Peritoneal Dialysis 
+T
+Refer — may need 
+catheter removal 
+(EMERGENCY) T
+T
+T
+T
+S T
+INDIA Relapsing or culture-negative peritonitis not 
+responding → think tuberculous or fungal 
+peritonitis → refer
+S: Secondary
+T: Tertiary 
+TB: Tuberculosis 
+UF: Ultraﬁltration

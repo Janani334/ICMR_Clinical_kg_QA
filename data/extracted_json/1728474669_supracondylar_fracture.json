@@ -1,0 +1,148 @@
+{
+  "source_pdf": "1728474669_supracondylar_fracture.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW)\nSUPRACONDYLAR FRACTURE OF HUMERUS IN CHILDREN\nICD-10-S42.413A\nCLINICAL PRESENTATION\n  Fall on \noutstretched \narm\nPain, swelling and \nloss of movement at \nelbow\n Most \ncommonly in \nchildren aged \n5-7 years \nINVESTIGATIONS\nESSENTIAL\nDESIRABLE\nRadiographs: AP and lateral x-ray elbow. The comparative x-ray of \ncontralateral elbow should be done, if suspicion is strong and x-ray of \ninjured elbow appears normal\nImmediate arterial doppler/ CT angiography (in case of \nsuspected vascular injury)\nTREATMENT\nFracture is just above \nthe epicondyles of \nhumerus (upper limb)\nTYPE I: \nUndisplaced \nfracture\nTYPE II:\nDisplaced fracture with \nvariable angulation, \nposterior cortical continuity \nof humerus preserved\nTYPE III:\nCompletely  displaced \nfractures with cortical \ndiscontinuity. Soft \ntissue gap variable\nGARTLAND CLASSIFICATION OF \nSUPRACONDYLAR FRACTURES\nMANAGEMENT OF \nOPEN FRACTURES\n1.  Inj Tetanus toxoid\n2. Pain management\n3. Liberal saline wash\n4. Removal of visible dirt \nand debris\n5. Sterile dressing and \nsplintage\n6. First dose antibiotic after \ntest dose (Broad \nspectrum antibiotics)\n7. Refer to higher center\nPRIMARY CARE\nAll of above plus\nReassess patient\nSECONDARY/ TERTIARY CARE\n• Swelling\n• Deformity\n• Ecchymosis \n• Limited active and passive \nelbow motion\nEXAMINATION\n• Assess radial pulse\n∙ Assess vascular \nperfusion \nVASCULAR EXAMINATION\n If vascular injury is suspected it should be treated as an emergency\nWELL PERFUSED\nWarm and pink\nPOORLY PERFUSED\nCold and pale\n• Median nerve\n• Radial nerve\n• Ulnar nerve\nDetailed examination of \nthese nerves should be \ncarried out if suspected\nNEUROLOGICAL \nEXAMINATION\nDISTAL NEUROVASCULAR EXAMINATION (ALWAYS COMPARE WITH NORMAL LIMB)\nEXAMINATION\nMANAGEMENT OF CLOSED FRACTURES (IF X-RAY NOT AVAILBALE FOLLOW THE \nSIMILAR MANAGEMENT IN SITUATIONS OF SUSPICION)\n1.  Pain management\n2. Splintage using triangular  sling/ lateral elbow sling/ well padded moulded cramer wire splint in the \nposition of deformity\n3. If vascular injury is suspected it should be treated as an emergency\n4.Refer to higher centre\nPRIMARY CARE\nSECONDARY/ TERTIARY CARE (X-RAY AVAILABLE)\nTYPE I:\nImmobilise: \nAbove elbow \nwell padded \ncast with 90 \ndegree elbow \nﬂexion for \nthree weeks\nFollow-up: \nX-ray at 1 week \nto assess for \ndisplacement\nTYPE II: One attempt of closed \nreduction under anaesthesia with \nradiological control\na) Closed reduction possible: above \nelbow plaster cast in ﬂexion of elbow \n(10 degrees short of radial pulse) and \npronation of forearm. Observe the \npatient for distal neuro-vascular \ndeﬁcits and swelling for at least 24 \nhours. Follow-up Xray should be done \nat  5 days for any displacement\nb) Closed reduction failed/ \nimpossible: Open reduction and \npinning\nTYPE III: supracondylar fractures/ ﬂexion type/ \nmedial column collapse\na) Neurovascular deﬁcit absent: Closed \nreduction and percutanous pinning (CRPP) \nb) Neurovascular deﬁcit present: Open \nReduction and pinning;\nC) Nerve injury without Vascular Injury: reduce \nfracture and observe for recovery of nerve injury \nfor 3 weeks\nin case of suspected/ proved distal neurovascular \ninjury refer to tertiary centre. Emergent closed \nreduction of displaced pediatric supracondylar \nfractures must be performed in patients with \ndecreased perfusion of the hand\nAP X-ray of type III \nsupracondylar fractures\nLateral X-ray of type III \nsupracondylar fractures\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.\n©Department of Health Research, Ministry of Health & Family Welfare, Government of India.\n  These are signs of Compartment \nsyndrome (Volkmann’s ischaemia) \nand may require urgent fasciotomy, \nalong with management of vascular \ninjury and fracture ﬁxation\n• Pain on passive stretching\n• Pallor\n• Paresthesia\n• Pulselessness\n• Paralysis\nRED FLAG SIGNS FOR REFERRAL\n \nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nJuly/ 2020\n      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES",
+      "extraction": {
+        "disease_name": "Supracondylar fracture of humerus in children",
+        "specialty": "Orthopaedics",
+        "icd_codes": [
+          "S42.413A"
+        ],
+        "symptoms": [
+          "Fall on outstretched arm",
+          "Pain, swelling and loss of movement at elbow"
+        ],
+        "signs": [
+          "Swelling",
+          "Deformity",
+          "Ecchymosis",
+          "Limited active and passive elbow motion"
+        ],
+        "risk_factors": [
+          "Children aged 5-7 years"
+        ],
+        "investigations": [
+          {
+            "name": "Radiographs: AP and lateral x-ray elbow",
+            "purpose": "Essential investigation",
+            "care_level": "primary"
+          },
+          {
+            "name": "Comparative x-ray of contralateral elbow",
+            "purpose": "Done if suspicion is strong and x-ray of injured elbow appears normal",
+            "care_level": "primary"
+          },
+          {
+            "name": "Immediate arterial doppler/ CT angiography",
+            "purpose": "In case of suspected vascular injury",
+            "care_level": "desirable"
+          }
+        ],
+        "drugs": [
+          {
+            "name": "Inj Tetanus toxoid",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "Management of open fractures",
+            "population": ""
+          },
+          {
+            "name": "Broad spectrum antibiotics",
+            "dose": "First dose",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "Management of open fractures",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Pain management",
+            "care_level": "Primary Care"
+          },
+          {
+            "order": 2,
+            "action": "Splintage using triangular sling/ lateral elbow sling/ well padded moulded cramer wire splint in the position of deformity",
+            "care_level": "Primary Care"
+          },
+          {
+            "order": 3,
+            "action": "If vascular injury is suspected it should be treated as an emergency",
+            "care_level": "Primary Care"
+          },
+          {
+            "order": 4,
+            "action": "Refer to higher centre",
+            "care_level": "Primary Care"
+          },
+          {
+            "order": 1,
+            "action": "Inj Tetanus toxoid",
+            "care_level": "Primary Care"
+          },
+          {
+            "order": 2,
+            "action": "Pain management",
+            "care_level": "Primary Care"
+          },
+          {
+            "order": 3,
+            "action": "Liberal saline wash",
+            "care_level": "Primary Care"
+          },
+          {
+            "order": 4,
+            "action": "Removal of visible dirt and debris",
+            "care_level": "Primary Care"
+          },
+          {
+            "order": 5,
+            "action": "Sterile dressing and splintage",
+            "care_level": "Primary Care"
+          },
+          {
+            "order": 6,
+            "action": "First dose antibiotic after test dose (Broad spectrum antibiotics)",
+            "care_level": "Primary Care"
+          },
+          {
+            "order": 7,
+            "action": "Refer to higher center",
+            "care_level": "Primary Care"
+          }
+        ],
+        "referral_criteria": [
+          "In case of suspected/ proved distal neurovascular injury refer to tertiary centre",
+          "Refer to higher centre"
+        ],
+        "red_flags": [
+          "Pain on passive stretching",
+          "Pallor",
+          "Paresthesia",
+          "Pulselessness",
+          "Paralysis"
+        ],
+        "complications": [
+          "Compartment syndrome (Volkmann’s ischaemia)"
+        ],
+        "differential_diagnoses": [],
+        "procedures": [
+          "Closed reduction under anaesthesia with radiological control",
+          "Open reduction and pinning",
+          "Closed reduction and percutanous pinning (CRPP)",
+          "Open Reduction and pinning",
+          "Fasciotomy"
+        ],
+        "patient_advice": []
+      }
+    }
+  ]
+}

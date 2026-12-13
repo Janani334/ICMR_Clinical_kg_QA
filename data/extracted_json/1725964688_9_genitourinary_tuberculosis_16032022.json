@@ -1,0 +1,163 @@
+{
+  "source_pdf": "1725964688_9_genitourinary_tuberculosis_16032022.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nUrinary Tuberculosis \n• LUTS (frequency, urgency and \nnocturia) with dysuria and/or \nhaematuria for at least 2 weeks\n• Not responding to a 3–7 day course \nof antibiotics\nFever\nStandard Treatment Workﬂow (STW) for the Management of\nGENITOURINARY TUBERCULOSIS\nICD-A18.10\nPRESENTING SYMPTOMS\nTREATMENT\nINVESTIGATION \n      References\n1. National TB Elimination Programme, Central TB Division. Training modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India  \nhttps://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  Last access on 11 March, 2022.\n2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, \nGovernment of India. https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 11 March, 2022.\n3. Partin, A. W. et al. Edited (2020). Campbell Walsh Wein Urology (12th ed.). Elsevier.\nABBREVIATIONS\nUSG KUB: Ultrasonography Kidney, Ureter and Bladder\nRR: Rifampicin Resistant\nURINE AFB: Urine for Acid-fast Bacillus\nR: Rifampicin\nRFT: Renal Function Test\nNTEP: National Tuberculosis Elimination Programme\nNAAT: Nucleic Acid Ampliﬁcation Test\nMDR: Multi Drug Resistant\nLUTS: Lower Urinary Tract Symptoms\nLFT: Liver Function Test\nIVP: Intravenous Pyelogram\nHDN: Hydronephrosis\nHDUN: Hydroureteronephrosis\nH: Isoniazid\nESR: Erythrocyte Sedimentation Rate\nE: Ethambutol\nDS-TB: Drug Susceptible Tuberculosis\nDJS: Double J Stent\nCXR: Chest X- Ray\nCBC: Complete Blood Count\nCT: Computed Tomography\nATT: Anti-tubercular treatment\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are \nbased on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the \ntreating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.\n© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nMale Genital Tuberculosis \n(MGTB)\n• Scrotal pain or swelling for 2 weeks \nor more\n• Not responding to a 7–14 day course \nof antibiotics, or\n• Discharging sinuses in the scrotum\n• Rarely infertility\n+/- \nSYSTEMIC \nSYMPTOMS\nWeight loss\nNight sweats\nEssential\n• CBC \n• KFT*\n• LFT\n• ESR\n• Chest X ray\n• Urine R/M and Culture\n• Urine for AFB x 3-5 days (early \nmorning, ﬁrst void)\n• Urine Culture for MTB x 3-5 days \n(early morning, ﬁrst void)\n• NAAT assay (GeneXpert MTB/RIF) \n• USG KUB**\n• USG Scrotum (for MGTB only)\nFOLLOW UP\nAt 8 weeks : Resolution of systemic symptoms, improved urinary symptoms, repeat culture if baseline culture positive\nAfter completion of ATT: Repeat culture if baseline culture positive\nRepeat imaging: If partial or impending ureteric stricture \nWatch for the following complications at each Follow-up visit: \n•  Severe LUTS suggestive of small capacity bladder\n•  Deteriorating renal function\nTYPE OF TB\nDRUG SUSCEPTIBLE TB\nMDR/RR OR XDR-TB\nTYPE OF REGIMEN\nDRUGS\nEXTENSION CRITERIA\nDS-TB REGIMEN\nTREATMENT AS PER NTEP GUIDELINES\n2 MONTHS H,R,E,Z\n4 MONTHS H,R,E\nExtension packets of infection, \nconcurrent  smear positive \ncavitary pulmonary disease, CNS \ninvolvement, Delay in positive \ncultures converting to negative \nDuration can be increased up to \n9 to 12 months\nMarch/ 2022\nZ: Pyrazinamide\n*Deranged renal function\n**HDN/HDUN\nRefer to higher \ncentre/Urologist\nMTB: Mycobaterium Tuberculosis\nMR: Magnetic Resonance\nXDR: Extensively Drug Resistant\nSpeciﬁc Investigations\n• If normal renal function\n›  IVP/CT urography \n• If deranged Renal Function\n›  MR Urogram\n›  Retrograde Pyelography\n›  Nephrostogram\nOptional ( If other tests are inconclusive \nwith high suspicion of GUTB)\n•  FNAC/ Biopsy- from accessible mass lesions \nor ﬂuid collections\n•  Cystoscopic biopsy of Genitourinary tract \nWHEN TO SUSPECT?",
+      "extraction": {
+        "disease_name": "Genitourinary Tuberculosis",
+        "specialty": "Urology",
+        "icd_codes": [
+          "A18.10"
+        ],
+        "symptoms": [
+          "LUTS (frequency, urgency and nocturia)",
+          "dysuria",
+          "haematuria",
+          "Fever",
+          "Scrotal pain or swelling",
+          "Discharging sinuses in the scrotum",
+          "infertility",
+          "Weight loss",
+          "Night sweats"
+        ],
+        "signs": [],
+        "risk_factors": [],
+        "investigations": [
+          {
+            "name": "CBC",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "KFT",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "LFT",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "ESR",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Chest X ray",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Urine R/M and Culture",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Urine for AFB x 3-5 days (early morning, first void)",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "Urine Culture for MTB x 3-5 days (early morning, first void)",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "NAAT assay (GeneXpert MTB/RIF)",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "USG KUB",
+            "purpose": "Essential investigation",
+            "care_level": ""
+          },
+          {
+            "name": "USG Scrotum",
+            "purpose": "For MGTB only",
+            "care_level": ""
+          },
+          {
+            "name": "IVP/CT urography",
+            "purpose": "If normal renal function",
+            "care_level": ""
+          },
+          {
+            "name": "MR Urogram",
+            "purpose": "If deranged Renal Function",
+            "care_level": ""
+          },
+          {
+            "name": "Retrograde Pyelography",
+            "purpose": "If deranged Renal Function",
+            "care_level": ""
+          },
+          {
+            "name": "Nephrostogram",
+            "purpose": "If deranged Renal Function",
+            "care_level": ""
+          },
+          {
+            "name": "FNAC/ Biopsy",
+            "purpose": "Optional if other tests are inconclusive with high suspicion of GUTB",
+            "care_level": ""
+          },
+          {
+            "name": "Cystoscopic biopsy of Genitourinary tract",
+            "purpose": "Optional if other tests are inconclusive with high suspicion of GUTB",
+            "care_level": ""
+          }
+        ],
+        "drugs": [
+          {
+            "name": "H, R, E, Z",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "2 MONTHS",
+            "indication": "DS-TB REGIMEN",
+            "population": ""
+          },
+          {
+            "name": "H, R, E",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "4 MONTHS",
+            "indication": "DS-TB REGIMEN",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "2 MONTHS H,R,E,Z",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "4 MONTHS H,R,E",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Deranged renal function",
+          "HDN/HDUN",
+          "Refer to higher centre/Urologist"
+        ],
+        "red_flags": [],
+        "complications": [
+          "Severe LUTS suggestive of small capacity bladder",
+          "Deteriorating renal function"
+        ],
+        "differential_diagnoses": [],
+        "procedures": [],
+        "patient_advice": []
+      }
+    }
+  ]
+}

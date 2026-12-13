@@ -1,0 +1,191 @@
+
+===== PAGE 1 =====
+Standard Treatment Workﬂow (STW) for the Management of
+SEPSIS AND SEPTIC SHOCK IN CHILDREN
+ICD-A41.9, R65.21 
+ Sepsis 
+to be suspected: 
+in children with any 
+infections (fever with 
+or without rashes/ 
+pneumonia/ 
+diarrhoea) and they 
+are at risk of life 
+threatening organ 
+dysfunction
+WHEN TO SUSPECT (2-59 MONTHS)?
+EXAMINATION 
+CHECK FOR HISTORY OF
+Poor Feeding
+Convulsions
+Cold/
+bluish 
+ peripheries
+Stiff neck
+Lethargy
+Decreased 
+urine output
+Excessive 
+vomiting
+Decreased 
+responsiveness Unconsciousness
+Stridor
+Chest
+in drawing 
+Rapid or 
+shallow 
+breathing
+Prior treatment
+Previous recurrent infections
+Prior hospitalisation
+Chronic systemic illness 
+(congenital or acquired)
+Immunization (age appropriate)
+Respiratory: Signs of respiratory 
+distress – retraction, nasal ﬂaring, 
+grunting ,crepitation on auscultation
+CVS: Murmur, gallop rhythm
+Per abdomen: Abdominal distension
+CNS: *AVPU scale, signs of meningitis, 
+seizures
+Skin: Rashes
+Bone & joints: Swelling, redness, 
+tenderness
+Reassess for decreases in heart 
+rate, improvement in pulse 
+volume and warm peripheries 
+Admit or initiate treatment as per IMNCI guidelines2 
+  With fast pulse, cold peripheries, poor pulse volume, CRT >3 seconds
+  (Fast pulse: HR> 180 in < 12 month old child,
+                      HR >120 in >12 month old child)
+ Admit, initiate treatment, refer to centre with facility of ICU, 
+ventilation, 24 hour monitoring (if required)  
+GOOD PERIPHERAL PERFUSION
+POOR PERIPHERAL PERFUSION**
+Start O2 with face mask @ 4-6 lit/min, or hood 
+@8-10 lit if not available nasal prongs 1-2 lit/min to 
+maintain SpO2 >95%, Insert two IV cannulas, give 
+first dose of antibiotics within first one hour
+**If there is improvement after 1st bolus and 
+history of diarrhea present then:
+Give 70 ml/kg over 5 hours in infants and over 
+2 ½ hours in a child with hypovolemic shock. 
+Give additional ﬂuids if losses continue.
+ 
+Start maintenance ﬂuid in case of other 
+illness 
+Antibiotics
+1. >3 months  Inj Ceftriaxone 100mg/kg/day ( 2 
+divided doses)
+2. <3 month Inj Cefotaxime 200mg/kg (divided   
+6-8hrly), 
+      Inj Gentamicin 5-7.5 mg/kg single dose /day
+3. If soft tissue infection: consider Inj Cloxacillin 
+200mg/kg divided
+    6 hourly or Inj Amoxicillin- Clavulanic acid 30 
+mg/kg/dose 8hrly)
+Inj Adrenaline- 0.3x body weight in mg in 50 
+ml NS or 5% dextrose at 1 ml/hr will give 0.1 
+microgram/kg/min
+Give 20 ml/kg of normal saline fluid bolus over 20- 30 
+minutes.
+Repeat bolus of 20 ml/kg over 30 minutes, with careful 
+monitoring for hepatomegaly, oxygen saturation, crepitation’s 
+in chest (if any of above appears then stop fluids)
+ Start Inj Adrenaline infusion 
+@0.1 microgram/kg/min and refer to higher center
+A Is the child Alert? If not;  V Is the child responding to Voice? If not;  P Is the child responding to Pain?;  U The child who is Unresponsive to voice (or being 
+shaken) AND to pain is Unconscious *Anything below A should be classify as danger sign
+Pulse volume (High volume as 
+well as low volume/feeble 
+pulse)
+Heart rate and 
+respiratory rate 
+(outside the age range)
+Capillary reﬁlling time > 3 
+seconds
+Pulse oximetry 
+(saturation <95%)
+Blood pressure* 
+(Systolic blood Pressure 
+< 70 in <1 year)
+>1 year child if 
+systolic BP < 70+ Age 
+(yrs) x2) or ( lower 
+than age range)
+CHILD (2-59 MONTHS OF AGE WITH FEBRILE ILLNESS (WITH WARNING SIGNS)
+Optional- PCT , USG 
+to guide the fluids
+Desirable - Blood culture, blood gas, relevant cultures (based 
+on symptoms), chest X-ray, specific illness- Malaria – rapid 
+malarial antigen test, Dengue- dengue NS1, IgM, CSF study
+Essential – Complete blood counts, peripheral blood 
+film, urine routine, blood sugar, CRP, serum 
+electrolytes, renal function test, liver function test
+When to refer
+• Shock does not improve after 2nd 
+fluid bolus  
+• Signs of fluid overload
+• No facility for continuous 
+monitoring.
+• Before referral counsel the parents 
+and inform referring facility 
+When to Suspect Cardiac Failure
+• History of underlying heart disease 
+•  History of forehead sweating/ suck rest suck cycle
+•  Murmur 
+•  Hepatomegaly or basilar crept 
+  
+   If it is suspected be careful in giving fluid bolus 
+Complications 
+• Respiratory failure ( excessive increase in the respiratory 
+rates and inability to maintain saturation> 94% with 
+oxygen) -non-invasive (CPAP/BIPAP) or invasive 
+ventilation
+• Congestive heart failure- Dobutamine / Milrinone 
+infusion and Furosemide
+• Infections on other sites- explore and treat accordingly 
+ #For severe acute malnutrition – consider SAM STW                
+ #For suspected Dengue follow Dengue Fever STW
+DIAGNOSTIC ALGORITHM
+VITAL SIGNS
+Lethargy
+Decreased alertness
+Petechial rash
+Mucosal bleeding
+Activity
+Pallor
+Rapid breathing
+Chest in drawing
+Cyanosis
+Skin mottling
+Cold peripheries
+Assess nutritional 
+status
+GENERAL PHYSICAL EXAMINATION
+SYSTEMIC EXAMINATION 
+Diarrhoea plus any two of these: Lethargy or unconscious, not able to drink or drinks poorly, Sunken eyes, skin pinch goes back very slowly
+SIGNS OF SEVERE DEHYDRATION
+*DISABILITY (AVPU SCALE) 
+INVESTIGATIONS- (Based on symptoms and available facility) 
+MANAGEMENT
+      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+If no improvement 
+If shock persists 
+Completion of antibiotics 
+as per culture sensitivity
+Adequate urin output 
+>1ml/kg/hr
+DISCHARGE CRITERIA
+Afebrile for 48 hours
+Vitals within normal limit 
+for age
+Good oral intake
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+October/ 2019
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and 
+are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by 
+the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+stw.icmr.org.in

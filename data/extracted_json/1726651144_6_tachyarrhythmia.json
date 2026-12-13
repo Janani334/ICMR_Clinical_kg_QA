@@ -1,0 +1,138 @@
+{
+  "source_pdf": "1726651144_6_tachyarrhythmia.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nALWAYS TRY IDENTIFY AND DOCUMENT THE ARRHYTHMIA PRIOR TO TREATMENT\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert \nopinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no \nindemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family \nWelfare, Government of India.\nStandard Treatment Workﬂow (STW)\nTACHYARRHYTHMIA\nICD-10-P29.11\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nREFERENCES\nABBREVATIONS\nMANAGEMENT\nSUSPECTING TACHYARRHYTHMIA SYMPTOMS\nSIGNS\n• Palpitations/chest discomfort\n• Parents may report increased precordial \nactivity or observe neck pulsations\n• Unexplained lethargy\n• Syncope/presyncope: Relatively rare in \nchildren but potentially serious\nKEY QUESTIONS\n• Is there hemodynamic instability?\n• Can the heart rate be explained by \nclinical condition (Fever etc.) \n• Is the arrhythmia incessant or \nepisodic? \n• Is there an underlying structural \nheart disease? \n• Is this a re-entrant arrhythmia or \ndoes it involve an automatic focus?\n• Tachycardia out of proportion to clinical \ncondition\n• Irregular heart rate\n• Unexplained heart failure\nSudden termination\nNo effect\nAdenosine\nSlow and unmask\n0.5-2 J/Kg synchronized for suspected SVT/VT\n2-4 J/Kg for VF; should not be synchronized\n12 lead ECG recorded after termination of the tachycardia \nshowing  a clear substrate in the form of pre-excitation\nSinus \ntachycardia,\nJunctional \nectopic \ntachycardia, \nEAT\nAtrial Flutter,\nectopic atrial tachycardia \n(EAT)\nRe-entrant \nsupraventricular \ntachycardia\nDeﬁbrillation\nSaline \nbolus, fast \npush\nAdenosine 100-200 \nmcg/kg, fast push\nMax 0.3mg/kg\nCentral line, \nideally\nBrachial line \nenough in small \nchildren\nUndiluted\n5-10\ncc\n▶\n▶\n▶\n▶\n▶\n▶\n▶\n▶\nObtaining  ECG during arrhythmia is of great value as it enables precise diagnosis  and treatment.  All efforts must be made to \ndocument the tachyarrhythmia and it’s response to treatment\nAdenosine administration\nEAT: Ectopic Atrial Tachycardia \n \n \n \nSVT: Supraventricular Tachycardia  \n \n \nVT: Ventricular Tachycardia\n1.\nHanash CR, Crosson JE. Emergency diagnosis and management of pediatric arrhythmias. J Emerg Trauma Shock. 2010 Jul;3(3):251-60. doi: \n10.4103/0974-2700.66525. PMID: 20930969; PMCID: PMC2938490.\n2.\nMani Ram Krishna, Rhythm disorders in children, in Kumar RK, Prabhu SS, Jain S, Venkatesh S, Ahamed Z, IAP Specialty Textbook of Pediatric Cardiology, \nJaypee brothers, New Delhi, India, 3rd edition, 2021, pp 922-952\nTachyarrhythmia \nsuggested by:\n• Fixed rates often >220 -age\n• Tachycardia not explained \nby clinical condition\n• Abnormal ECG (p waves \nnot clearly seen or \ndifferent from sinus \nrhythm or dissociated)\n• Adenosine administration \nwith ECG record is often \ndiagnostic\nSinus tachycardia \nsuggested by: \n• Heart rates <220 -age\n• Subtle variations in \nrates\n• Associated \nfever/systemic illness \nother conditions\n• Bronchodilators/ \nAdrenaline \nnebulization\n• Normal p prior to \nevery QRS\nREGULAR TACHYCARDIA\nAdenosine\n• Proximal access\n• Connect three-way to I/V port\n• Adenosine 100-200 mcg/Kg rapid I/V push followed \nimmediately by 5-10 ml saline bolus\n• Always record Electrocardiogram (ECG) during \nadministration\n• Always record Electrocardiogram (ECG) after treating \nthe arrhythmia also\nStable\nUnstable\nConnect to Deﬁbrillator paddles\nCommon\nStable/minimally \ndistressed\nGood perfusion\nNarrow QRS \ntachycardia \nRegular Wide \nQRS tachycardia\nIrregular Wide \nQRS tachycardia\nUncommon\nDistressed\nIn shock\nPoor perfusion; pulse not felt\nObtain \n1.\n12 lead ECG; Limb leads alone if child does not cooperate (If ECG machine is \nunavailable, a video recording of the monitor must be obtained)\n2. Reliable I/V access; Proximal sites preferred\nHemodynamic Stability\nDeﬁbrillation\n2 J./Kg\nSynchronized \nCardioversion 1J/Kg\nJuly/ 2024",
+      "extraction": {
+        "disease_name": "Tachyarrhythmia",
+        "specialty": "Pediatric Cardiology",
+        "icd_codes": [
+          "ICD-10-P29.11"
+        ],
+        "symptoms": [
+          "Palpitations/chest discomfort",
+          "Parents may report increased precordial activity or observe neck pulsations",
+          "Unexplained lethargy",
+          "Syncope/presyncope"
+        ],
+        "signs": [
+          "Tachycardia out of proportion to clinical condition",
+          "Irregular heart rate",
+          "Unexplained heart failure",
+          "Fixed rates often >220 -age",
+          "Tachycardia not explained by clinical condition",
+          "Abnormal ECG (p waves not clearly seen or different from sinus rhythm or dissociated)"
+        ],
+        "risk_factors": [],
+        "investigations": [
+          {
+            "name": "12 lead ECG",
+            "purpose": "",
+            "care_level": ""
+          },
+          {
+            "name": "Limb leads alone",
+            "purpose": "",
+            "care_level": ""
+          },
+          {
+            "name": "video recording of the monitor",
+            "purpose": "",
+            "care_level": ""
+          }
+        ],
+        "drugs": [
+          {
+            "name": "Adenosine",
+            "dose": "100-200 mcg/kg",
+            "route": "fast push",
+            "frequency": "rapid I/V push",
+            "duration": "",
+            "indication": "Adenosine administration",
+            "population": ""
+          },
+          {
+            "name": "Adenosine",
+            "dose": "Max 0.3mg/kg",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "",
+            "population": ""
+          },
+          {
+            "name": "Saline",
+            "dose": "5-10 cc",
+            "route": "fast push",
+            "frequency": "fast push",
+            "duration": "",
+            "indication": "Saline bolus",
+            "population": ""
+          },
+          {
+            "name": "Adenosine",
+            "dose": "100-200 mcg/Kg",
+            "route": "rapid I/V push",
+            "frequency": "",
+            "duration": "",
+            "indication": "",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Obtain 12 lead ECG; Limb leads alone if child does not cooperate",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Reliable I/V access; Proximal sites preferred",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Connect three-way to I/V port",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Adenosine 100-200 mcg/Kg rapid I/V push followed immediately by 5-10 ml saline bolus",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "Always record Electrocardiogram (ECG) during administration",
+            "care_level": ""
+          },
+          {
+            "order": 6,
+            "action": "Always record Electrocardiogram (ECG) after treating the arrhythmia also",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [],
+        "red_flags": [],
+        "complications": [],
+        "differential_diagnoses": [
+          "Sinus tachycardia",
+          "Junctional ectopic tachycardia",
+          "EAT",
+          "Atrial Flutter",
+          "ectopic atrial tachycardia (EAT)",
+          "Re-entrant supraventricular tachycardia"
+        ],
+        "procedures": [
+          "0.5-2 J/Kg synchronized for suspected SVT/VT",
+          "2-4 J/Kg for VF; should not be synchronized",
+          "Defibrillation",
+          "Synchronized Cardioversion 1J/Kg"
+        ],
+        "patient_advice": []
+      }
+    }
+  ]
+}

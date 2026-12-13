@@ -1,0 +1,130 @@
+
+===== PAGE 1 =====
+Standard Treatment Workﬂow (STW)
+APPROACH TO HYPONATREMIA
+ICD-10-E87.1
+Renal failure
+- Nephrotic syndrome
+- Cirrhosis
+- Cardiac failure
+Renal Losses
+- Diuretic excess
+- Mineralocorticoid
+  deﬁciency
+- Salt losing deﬁciency
+- Bicarbonaturia with renal 
+tubal acidosis and 
+metabolic alkalosis
+- Ketonuria
+- Osmotic diuresis
+- Cerebral salt wasting 
+syndrome
+Extrarenal Losses
+- Vomiting
+- Diarrhea
+- Third spacing of 
+ﬂuids
+•  Burns
+•  Pancreatitis
+•  Trauma
+UNa>20
+UNa<20
+Hypovolemia
+• Total body water
+• Total body sodium
+Euvolemia (No edema)
+• Total body water
+• Total body sodium
+- Glucocorticoid 
+deﬁciency
+- Hypothyroidism
+- Stress
+- Drugs
+- SIADH
+Hypervolemia
+• Total body water
+• Total body sodium
+Assessment of Volume status
+      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+Severe hyponatremia 
+treatment Acute < 48 hours
+Emergency correction with 
+hypertonic 3% saline 1-2 ml/kg/hr 
+until safe Na target  to a total 
+4-6m/M, this modest increase is 
+suﬃcient to alleviate severe 
+symptoms. After that corrective 
+guidelines chronic hyponatremia 
+are appropriate
+Chronic/Unknown ( > 48 hours ) 
+Correction with 3% saline@ 
+0.5-1ml/kg/hour till resolution of 
+symptoms or until safe Na target 
+Correction* not > 8-10 mM  within ﬁrst 
+24 hours
+Oral Tolvaptan 15 mg on day one and 
+then 30-60 mg per day if serum Na 
+remains below 135 or rise is less than 5 
+mmol per 24 hours. 6 -8 hourly 
+monitoring of serum Na to be done
+Duration?
+Urgent intervention unnecessary 
+Assess ECF volume and restrict ﬂuid 
+intake to 500-1000 ml/ 24 hour
+Likely Chronic
+Headache, irritability, diﬃculty in 
+concentration, altered mood, 
+depression
+Vomiting, seizures, obtundation, coma, 
+respiratory distress, unstable gait/ falls
+Na deﬁcit = .6x body weight (target Plasma Na-starting Na concentration)
+1 litre of 3% hypertonic saline=513mM Na (1ml/kg/ hr increases serum Na by 1mM/hr)
+1 litre of isotonic saline= 154 mM Na
+*Rapid correction of sodium is not 
+advisable as it may lead to central 
+pontine myelinosis 
+Signiﬁcant sequelae unlikely
+Assess ECF Volume status
+Yes
+Yes
+No
+No
+Is Hyponatremia severe? (<125 mmol/L)
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and 
+are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by 
+the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.
+©Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+—
+^
+—
+^
+—
+^
+—
+^
+—
+^
+—
+^
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+UNa>20
+UNa>20
+UNa<20
+Intravenous hydration with isotonic normal saline in 
+hypovolemic hyponatremia
+Treatment of underlying disease in hypervolemic 
+hyponatremia
+ABBREVIATIONS
+—
+^
+—
+^
+—
+^
+TREATMENT
+SIADH: Syndrome of inappropriate antidiuretic hormone secretion
+UNa : Urinary sodium 
+ECF: Extracellular ﬂuid
+Na: Sodium
+July/ 2022

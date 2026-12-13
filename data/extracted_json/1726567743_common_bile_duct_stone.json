@@ -1,0 +1,132 @@
+{
+  "source_pdf": "1726567743_common_bile_duct_stone.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW)\nCOMMON BILE DUCT STONE\nICD-10-K 80.5\nCLINICAL PRESENTATION OF CBD STONES\nMANAGEMENT OPTIONS\n(PREFERABLY AT TERTIARY CARE CENTER)\n  WHEN TO SUSPECT \nCBD STONES IN \nCASE OF GALL \nSTONE DISEASE\n• Deranged LFT\n• Dilated CBD on \nUSG\n• Raised TLC\n• Features of acute \ncholangitis\nWORK UP OF A PATIENT WITH SUSPECTED CBD STONES\n   Biochemical investigations\n• Haemogram (TLC), blood \nurea, serum creatinine, \namylase/ lipase\n• LFT– Serum bilirubin, \nAST/ALT, ALP, PT/ INR\n• Other investigations \ndepending on comorbidities\nINDICATIONS\n1. Multiple stones/hepatolithiasis\n2. CBD > 2 cm dilated\n3. Ampullary stricture\nPalpable Gall bladder with jaundice may be due to malignancy and grossly dilated CBD may \nbe due to choledochal cyst- should be referred to higher centers\nSURGICAL OPTIONS\n• Choledochoduodenostomy\n• Hepaticojejunostomy\n• Transduodenal sphincterotomy/ \nsphincteroplasty\nGALL BLADDER STONES \nWITH CBD STONES\nIn case of\n1. Cholangitis\n2. Biliary pancreatitis with CBD stones on imaging\n3. Non-dilated CBD with CBD stones\n4. Multiple comorbidities\n5. Limited surgeon experience with CBD exploration\nPOST CHOLECYSTECTOMY \nCBD STONES\nERCP\nIf ERCP fails\nLap/ open \ncholecystectomy \n+ CBD exploration\n Endoscopic stenting \nfollowed by ERCP & \ncholecystectomy\nLap/ open \nCBD \nexploration\n• ERCP (includes \nsphincterotomy plus \nclearance of stones)\nOPTIONS FOR CBD CLOSURE AFTER CBD EXPLORATION\nDRAINAGE PROCEDURES\nPRIMARY CLOSURE \n T TUBE PLACEMENT \nFailure\nPRIMARY CLOSURE WITH \nENDOBILIARY STENT\n1.  Prevents bile leak\n2. Needs endoscopy for \nstent removal within \n6 weeks\nINDICATIONS \n1.  Purulent cholangitis\n2. Excessive CBD \nmanipulation\n3. Incomplete \nclearance \nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nJuly/ 2022\nMRCP / endoscopic USG - \nInvestigation of choice\n• Anatomy of biliary tree, \nIHBRD, stone size, location \nand CBD diameter\n• Roadmap for intervention\nUSG Abdomen\n• Gall bladder stones \n• IHBRD, cholangitic \nabscess\n      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES\n  • Pain typically \n    radiating to back\n  • Increased amylase\nASYMPTOMATIC/ DETECTED ON WORK UP FOR GALLBLADDER STONES \nOBSTRUCTIVE JAUNDICE\nACUTE CHOLANGITIS\nBILIARY PANCREATITIS\n  \n• Abdominal pain\nIf CBD stones \nnot seen on USG\n• Abdominal pain\n• Fever with chills\n• Shock\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.\n©Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nStone > 10 mm\nStone ≤ 10 mm\nRemoval after T-tube \ncholangiogram to \nconﬁrm pathway\nABBREVIATIONS\nALP: Alkaline phosphatase\nALT: Alanine Transaminase\nAST: Aspartate transferase \nCBD: Common Bile Duct  \nERCP: Endoscopic Retrograde Cholangiopancreatography\nIHBRD: Intrahepatic Biliary Radical Dilatation\nINR: International Normalised Ratio\nLFT: Liver Function Test\nMRCP: Magnetic Resonance Cholangiopancreatography\nPT: Prothrombin Time",
+      "extraction": {
+        "disease_name": "Common Bile Duct Stone",
+        "specialty": "Gastroenterology / Surgery",
+        "icd_codes": [
+          "K 80.5"
+        ],
+        "symptoms": [
+          "Pain typically radiating to back",
+          "Abdominal pain",
+          "Fever with chills",
+          "Shock"
+        ],
+        "signs": [
+          "Deranged LFT",
+          "Dilated CBD on USG",
+          "Raised TLC",
+          "Features of acute cholangitis",
+          "Obstructive jaundice",
+          "Palpable Gall bladder with jaundice",
+          "Grossly dilated CBD"
+        ],
+        "risk_factors": [],
+        "investigations": [
+          {
+            "name": "Haemogram (TLC)",
+            "purpose": "Biochemical investigations",
+            "care_level": ""
+          },
+          {
+            "name": "Blood urea",
+            "purpose": "Biochemical investigations",
+            "care_level": ""
+          },
+          {
+            "name": "Serum creatinine",
+            "purpose": "Biochemical investigations",
+            "care_level": ""
+          },
+          {
+            "name": "Amylase/ lipase",
+            "purpose": "Biochemical investigations",
+            "care_level": ""
+          },
+          {
+            "name": "LFT– Serum bilirubin, AST/ALT, ALP, PT/ INR",
+            "purpose": "Biochemical investigations",
+            "care_level": ""
+          },
+          {
+            "name": "MRCP / endoscopic USG",
+            "purpose": "Investigation of choice to evaluate anatomy of biliary tree, IHBRD, stone size, location and CBD diameter; Roadmap for intervention",
+            "care_level": ""
+          },
+          {
+            "name": "USG Abdomen",
+            "purpose": "Detect Gall bladder stones, IHBRD, cholangitic abscess",
+            "care_level": ""
+          },
+          {
+            "name": "T-tube cholangiogram",
+            "purpose": "Confirm pathway",
+            "care_level": ""
+          }
+        ],
+        "drugs": [],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "ERCP",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Endoscopic stenting followed by ERCP & cholecystectomy",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Lap/ open CBD exploration",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Choledochoduodenostomy",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "Hepaticojejunostomy",
+            "care_level": ""
+          },
+          {
+            "order": 6,
+            "action": "Transduodenal sphincterotomy/ sphincteroplasty",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Palpable Gall bladder with jaundice may be due to malignancy and grossly dilated CBD may be due to choledochal cyst- should be referred to higher centers"
+        ],
+        "red_flags": [
+          "Shock"
+        ],
+        "complications": [],
+        "differential_diagnoses": [
+          "Malignancy",
+          "Choledochal cyst"
+        ],
+        "procedures": [
+          "ERCP",
+          "Lap/ open cholecystectomy + CBD exploration",
+          "Endoscopic stenting",
+          "Choledochoduodenostomy",
+          "Hepaticojejunostomy",
+          "Transduodenal sphincterotomy/ sphincteroplasty",
+          "Primary closure",
+          "T tube placement",
+          "Primary closure with endobiliary stent"
+        ],
+        "patient_advice": []
+      }
+    }
+  ]
+}

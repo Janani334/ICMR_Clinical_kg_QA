@@ -1,0 +1,241 @@
+{
+  "source_pdf": "1725952338_paediatrics_dengue_fever.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nNo Improvement\nPCV Increased\nPCV Decreased\nNo Improvement\nImprovement\nLook for blood loss, acidosis \ncardiac dysfunction and treat \naccordingly\nColloids 10-20ml/kg\nBlood Transfusion\nAssessment\nImprovement\nGradually decrease \ninfusion rate\n10ml/kg/hr 1-2 hr\n7ml/kg for 2-3 hrs\n5ml/kg for 2-4 hrs\n3ml/kg for 2-4 hrs\nStop at 48 hours\nStandard Treatment Workﬂow (STW) for the Management of\nDENGUE FEVER \nICD-10-A90\nSYMPTOMS\nFever and two of the following \ncriteria – \n1. Nausea\n2. Vomiting\n3. Rash\n4. Myalgia\n5. Headache\n6. Retro orbital pain \n7. Arthralgia\n8. Hemorrhagic manifestations\nLive in / \ntravel to \ndengue \nendemic \narea\nWHEN TO\nSUSPECT?\nDengue without \nwarning signs\nASSESSMENT\nREASONS FOR REFERRAL \n• Cold extremities, \nrestlessness\n• Acute abdominal pain\n• Decreased urine output \n• Bleeding and \nhemoconcentration\n• Rising PCV & \nthrombocytopenia without \nclinical symptopms\nSHOCK\nINVESTIGATIONS\nCOMPENSATED SHOCK\n   (tachypnea, tachycardia, normotensive)\nHYPOTENSIVE SHOCK\n(tachypnea, tachycardia, hypotension, peripheral pulses not palpable) \n20 ml/ kg crystalloid or colloid in 15 minutes\nAssessment of Shock\n(monitor HR, RR, BP, PCV and CVP)\nDISCHARGE CRITERIA (ALL OF THE FOLLOWING CONDITIONS MUST BE PRESENT)\nCLINICAL\n• No fever for 48 hours\n• Improvement in clinical status (check for general well-being, appetite, haemodynamic \nstatus, urine output, respiratory distress)\nLABORATORY\n• Increasing trend of platelet count\n• Stable haematocrit without intravenous \nﬂuids\n      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES\n• Hb, TLC, DLC, Platelets, PCV\n• Positive tourniquet test \n• NS1 antigen (ELISA method)\n• Chest X-ray                   \n• LFT, RFT, \n• CPK, albumin \n• USG abdomen\n• Dengue IgM\n• Echocardiography\n• PCR - dengue\n• CVP monitoring\n• USG guided measurement of collapsibility of \nIVC for monitoring hypovolemia\nRinger’s Lactate/ NS 10 ml/kg/hr\nNo Improvement\nImprovement\nNo Improvement\nNo Improvement\nLook for anemia, acidosis, \nmyocardial dysfunction and \ntreat accordingly\nColloids 10ml/kg/hr\nRL 15ml/kg/hr\nAssessment at second hour\nAssessment at third hour\nDESIRABLE\nESSENTIAL\nOPTIONAL\nFurther Improvement\nContinue IV ﬂuids till \nstable for 24 hours\nOnce stable, observe for \n24 hours, then discharge \nif the discharge criteria is \nfulﬁlled\nRL 5-7ml/kg/ 1-2hr\nRL 3-5ml/kg/hr\nRL 10-15ml/kg/hr\nAssess after every hour by checking HR, \nRR, BP, CVP and PCV\nPACKED RED CELLS\n• Loss of blood (overt blood)  10% or \nmore of total blood volume.\n• Refractory shock \n• Fluid overload \nPLATELETS\n• Prolonged shock\n• Prophylactic platelet transfusion (PLT <10.000/cumm) \n• Systemic massive bleeding\nFRESH FROZEN PLASMA/ \nCRYOPRECIPITATE\nCoagulopathy with \nbleeding\nINDICATION FOR PLATELET TRANSFUSION & PACKED RED CELLS\nWARNING SIGNS\n• Abdominal pain or tenderness\n• Persistent vomiting\n• Clinical ﬂuid accumulation – pleural effusion, \n  ascites.\n• Mucosal bleed – malena, epistaxis, gum bleed\n• Liver enlargement > 2 cms\n• Shock (DSS) – weak rapid pulse, pulse \npressure < 20mm Hg hypotension, cold \nclammy skin, restlessness. \nDengue with \nwarning signs\nSevere \ndengue\nSEVERE\nDENGUE\n• Fluid accumulation \nwith respiratory distress \n• Severe bleeding\n• Impaired consciousness  \nTREATMENT OF PROBABLE DENGUE \nWITHOUT WARNING SIGNS\n• Symptomatic ambulatory \ntreatment\n• Paracetamol for fever: avoid \nNSAIDs\n• Daily monitoring: clinical, PCV, \nplatelets\nAssess airway, breathing, circulation & start oxygen inhalation\nIn case of shock, start bolus and arrange for urgent referral with continuous monitoring by a \nhealth professional to facilities with a PICU.\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.\n© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nOctober/ 2019\nstw.icmr.org.in",
+      "extraction": {
+        "disease_name": "Dengue Fever",
+        "specialty": "Paediatrics",
+        "icd_codes": [
+          "A90"
+        ],
+        "symptoms": [
+          "Nausea",
+          "Vomiting",
+          "Rash",
+          "Myalgia",
+          "Headache",
+          "Retro orbital pain",
+          "Arhtralgia",
+          "Hemorrhagic manifestations"
+        ],
+        "signs": [
+          "Abdominal pain or tenderness",
+          "Persistent vomiting",
+          "Clinical fluid accumulation – pleural effusion, ascites",
+          "Mucosal bleed – malena, epistaxis, gum bleed",
+          "Liver enlargement > 2 cms",
+          "Shock (DSS) – weak rapid pulse, pulse pressure < 20mm Hg hypotension, cold clammy skin, restlessness",
+          "Tachypnea",
+          "Tachycardia",
+          "Normotensive",
+          "Hypotension",
+          "Peripheral pulses not palpable"
+        ],
+        "risk_factors": [
+          "Live in / travel to dengue endemic area"
+        ],
+        "investigations": [
+          {
+            "name": "Hb, TLC, DLC, Platelets, PCV",
+            "purpose": "",
+            "care_level": "essential"
+          },
+          {
+            "name": "Positive tourniquet test",
+            "purpose": "",
+            "care_level": "essential"
+          },
+          {
+            "name": "NS1 antigen (ELISA method)",
+            "purpose": "",
+            "care_level": "essential"
+          },
+          {
+            "name": "Chest X-ray",
+            "purpose": "",
+            "care_level": "desirable"
+          },
+          {
+            "name": "LFT, RFT",
+            "purpose": "",
+            "care_level": "desirable"
+          },
+          {
+            "name": "CPK, albumin",
+            "purpose": "",
+            "care_level": "desirable"
+          },
+          {
+            "name": "USG abdomen",
+            "purpose": "",
+            "care_level": "desirable"
+          },
+          {
+            "name": "Dengue IgM",
+            "purpose": "",
+            "care_level": "desirable"
+          },
+          {
+            "name": "Echocardiography",
+            "purpose": "",
+            "care_level": "optional"
+          },
+          {
+            "name": "PCR - dengue",
+            "purpose": "",
+            "care_level": "optional"
+          },
+          {
+            "name": "CVP monitoring",
+            "purpose": "",
+            "care_level": "optional"
+          },
+          {
+            "name": "USG guided measurement of collapsibility of IVC for monitoring hypovolemia",
+            "purpose": "",
+            "care_level": "optional"
+          }
+        ],
+        "drugs": [
+          {
+            "name": "Paracetamol",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "for fever",
+            "population": ""
+          },
+          {
+            "name": "Ringer's Lactate/ NS",
+            "dose": "10 ml/kg/hr",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "",
+            "population": ""
+          },
+          {
+            "name": "crystalloid or colloid",
+            "dose": "20 ml/ kg",
+            "route": "in 15 minutes",
+            "frequency": "",
+            "duration": "",
+            "indication": "shock",
+            "population": ""
+          },
+          {
+            "name": "RL",
+            "dose": "15ml/kg/hr",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "",
+            "population": ""
+          },
+          {
+            "name": "Colloids",
+            "dose": "10ml/kg/hr",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "",
+            "population": ""
+          },
+          {
+            "name": "RL",
+            "dose": "10-15ml/kg/hr",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "",
+            "population": ""
+          },
+          {
+            "name": "RL",
+            "dose": "3-5ml/kg/hr",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "",
+            "population": ""
+          },
+          {
+            "name": "RL",
+            "dose": "5-7ml/kg/ 1-2hr",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "",
+            "population": ""
+          },
+          {
+            "name": "Colloids",
+            "dose": "10-20ml/kg",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Assess airway, breathing, circulation & start oxygen inhalation",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "In case of shock, start bolus and arrange for urgent referral with continuous monitoring by a health professional to facilities with a PICU",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Symptomatic ambulatory treatment",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Administer Paracetamol for fever: avoid NSAIDs",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "Daily monitoring: clinical, PCV, platelets",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Cold extremities, restlessness",
+          "Acute abdominal pain",
+          "Decreased urine output",
+          "Bleeding and hemoconcentration",
+          "Rising PCV & thrombocytopenia without clinical symptopms"
+        ],
+        "red_flags": [
+          "Fluid accumulation with respiratory distress",
+          "Severe bleeding",
+          "Impaired consciousness"
+        ],
+        "complications": [
+          "Shock (DSS)",
+          "Blood loss",
+          "Acidosis",
+          "Cardiac dysfunction",
+          "Anemia",
+          "Myocardial dysfunction"
+        ],
+        "differential_diagnoses": [],
+        "procedures": [],
+        "patient_advice": [
+          "Avoid NSAIDs"
+        ]
+      }
+    }
+  ]
+}

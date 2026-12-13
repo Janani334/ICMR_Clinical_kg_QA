@@ -1,0 +1,159 @@
+{
+  "source_pdf": "1768800257_acuteurinaryretentioninmen3.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\n• Old age\n• Severe lower urinary tract symptoms (LUTS)\n• Low peak ﬂow rate\n• High postvoid residual urine (PVR)\n• Enlarged prostate or large median lobe\n• High serum PSA\n• Symptom worsening\n• Increasing PVR during medical therapy\n• Surgical procedure with general or \nloco-regional anaesthesia\n• Bladder over-distension (eg prolonged journey)\n• Exposure to cold\n• Medications with sympathomimetic or \nanticholinergic effects, diuretics, alcohol intake\n• Feacal impaction\nStandard Treatment Workﬂow (STW)\nACUTE URINARY RETENTION IN MEN (AUR)\nICD-11-MF50.3\nASEPTIC AND ATRAUMATIC CATHETERIZATION TO PREVENT LIFE LONG MISERY OF STRICTURE\nABBREVIATIONS\nREFERENCES\nIPSS: International Prostate \nSymptom Score\nTWOC: Trial Without Catheter\nBPH: Benign Prostatic \nHyperplas\nWW:Watchful waiting\nPrior history of r/c \nacute retention ± \nsevere obstructive \nlower urinary tract \nsymptoms\nNo prior history\nα blockers for \n2-4 days \nT.W.O.C\n  EXAMINATION\nDEFINITION:\nEmergency \ncondition \ncharacterized \nby a sudden \nand painful \ninability to void \nvoluntarily \ndespite having \na full bladder \nVesical \nCalculus\nUrethral \nStricture\nUrethral \nCalculus\nAcute \nProstatitis\nDESIRABLE\nCBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine \nanalysis& Urine culture of the drained urine\nOPTIONAL (ONLY BY SPECIALISTS)\n  NOT TO BE DONE ROUTINELY\n• Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies\n  INDICATIONS FOR HOSPITALIZATION\n• Patients of AUR with significant \ncomorbidities\n• Patient of AUR with complications \nlisted above\nCOMPLICATIONS DUE TO AUR\n• Urinary tract infection\n• Acute kidney injury\nBLADDER SPASM\n• Suprapubic pain with \npericatheteric leak\n• Council and analgesics\n• Check that bladder is empty\n• Don't change catheter unless \nblocked\n  FOR CATHETERIZATION\n• Fever\n• Enlarged tender palpable bladder dull on percussion \n• Phimosis, meatal stenosis, urethral induration, stone, urethral \ndischarge\n• DRE for estimating prostatic size, consistency, tenderness ; exclude \nfecal impaction \n• Focused neurological examination-anal tone, perianal sensation \nand bulbocavernous reflex\nKeep catheter\n1-3 days*\nAttempt gentle urethral catheterization\nAt PHC/CHC\nSuprapubic cystostomy if \nadequately trained\nOR\nRefer to urologist\nIf fails,\nrefer to urologist\nPrecipitated AUR \ndue to\nSpontaneous AUR \ndue to BPH\nCatheterization successful\nDrugs\nDiabetes\nNeurological disturbances\nUrethral stricture\nPelvic and Perineal Surgery\nFecal impaction\nUrinary/ peri anal Infection\nCatheterization fails\nTreat the cause\nTrial without catheter\nCa Prostate\nFaecal \nimpaction \n  As AUR is an acute emergency, no investigation is required before catheterization to relieve symptoms.  The volume of urine \ndrained should be documented.\nSurgery\nSucceeds\nSurgery\nFails\nContinue \nmedical \nmanagement\n  COMPLICATIONS DUE TO \nCATHETERIZATION\n• Post obstructive diuresis with \ndys-electrolytemia\n• Transient decompression hematuria\n• Urethral injury during \ncatheterization\n• Nature and duration of urinary symptoms prior to AUR\n• Associated symptoms like fever, weight loss, sensory loss or \nweakness of lower limbs\n• Past history of retentions\n• Rule out precipitating causes like diabetes mellitus, alcohol \nconsumption, recent surgery, UTI, constipation, cold exposure, \nprolonged travel and neurological conditions\n• Medication history\n• Look for risk factors\n  HISTORY\n  RISK FACTORS OF SPONTANEOUS AUR \n  RISK FACTORS OF PRECIPITATED AUR \n  CAUSES\nTHAT BLOCK \nTHE PASSAGE\nBPH\nNeurological diseases e.g. spinal cord compression, \ntransverse myelitis, stroke, head injury\nDrug induced eg. opiods, anticholinergics, \nanti-histaminics, anti-diarrhoeals, flavoxate\n  INVESTIGATIONS\n  MANAGEMENT ALGORITHM\nAT DH/Tertiary center\nNovember/ 2025\n- Use a aseptic technique with proper cleaning\n- Use adequate lubrication\n- Use a 14 or 12 Fr Foley urethral catheter \n- Do not remove catheter earlier than a day\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are \nbased on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the \ntreating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: https://dhr.gov.in/ © Department of Health \nResearch, Ministry of Health & Family Welfare, Government of India.\nTHAT PARALYSE \nDETRUSOR\n1. Rosenstein D, McAninch JW. Urologic emergencies. Med Clin North Am. 2004;88(2):495-518\n2. Billet M, Windsor TA. Urinary Retention. Emerg Med Clin North Am. 2019 Nov;37(4):649-660",
+      "extraction": {
+        "disease_name": "Acute Urinary Retention in Men",
+        "specialty": "Urology",
+        "icd_codes": [
+          "MF50.3"
+        ],
+        "symptoms": [
+          "sudden and painful inability to void voluntarily",
+          "severe lower urinary tract symptoms",
+          "suprapubic pain"
+        ],
+        "signs": [
+          "full bladder",
+          "Fever",
+          "Enlarged tender palpable bladder dull on percussion",
+          "Phimosis, meatal stenosis, urethral induration, stone, urethral discharge"
+        ],
+        "risk_factors": [
+          "Old age",
+          "Severe lower urinary tract symptoms (LUTS)",
+          "Low peak flow rate",
+          "High postvoid residual urine (PVR)",
+          "Enlarged prostate or large median lobe",
+          "High serum PSA",
+          "Symptom worsening",
+          "Increasing PVR during medical therapy",
+          "Surgical procedure with general or loco-regional anaesthesia",
+          "Bladder over-distension",
+          "Exposure to cold",
+          "Medications with sympathomimetic or anticholinergic effects, diuretics, alcohol intake",
+          "Feacal impaction"
+        ],
+        "investigations": [
+          {
+            "name": "CBC",
+            "purpose": "Desirable investigation",
+            "care_level": "desirable"
+          },
+          {
+            "name": "S. Glucose",
+            "purpose": "Desirable investigation",
+            "care_level": "desirable"
+          },
+          {
+            "name": "S. Creatinine and Electrolytes",
+            "purpose": "Desirable investigation",
+            "care_level": "desirable"
+          },
+          {
+            "name": "USG KUB",
+            "purpose": "Desirable investigation",
+            "care_level": "desirable"
+          },
+          {
+            "name": "Urine analysis",
+            "purpose": "Desirable investigation",
+            "care_level": "desirable"
+          },
+          {
+            "name": "Urine culture of the drained urine",
+            "purpose": "Desirable investigation",
+            "care_level": "desirable"
+          },
+          {
+            "name": "Cystoscopy",
+            "purpose": "Optional, not to be done routinely",
+            "care_level": "specialist"
+          },
+          {
+            "name": "CT / MRI",
+            "purpose": "Optional, not to be done routinely",
+            "care_level": "specialist"
+          },
+          {
+            "name": "RGU + MCU",
+            "purpose": "Optional, not to be done routinely",
+            "care_level": "specialist"
+          },
+          {
+            "name": "Urodynamic studies",
+            "purpose": "Optional, not to be done routinely",
+            "care_level": "specialist"
+          }
+        ],
+        "drugs": [
+          {
+            "name": "alpha blockers",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "2-4 days",
+            "indication": "No prior history",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Attempt gentle urethral catheterization",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Suprapubic cystostomy if adequately trained OR refer to urologist if catheterization fails",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Keep catheter 1-3 days",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Trial Without Catheter (TWOC)",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Patients of AUR with significant comorbidities",
+          "Patient of AUR with complications listed above"
+        ],
+        "red_flags": [],
+        "complications": [
+          "Urinary tract infection",
+          "Acute kidney injury",
+          "Post obstructive diuresis with dys-electrolytemia",
+          "Transient decompression hematuria",
+          "Urethral injury during catheterization"
+        ],
+        "differential_diagnoses": [
+          "Vesical Calculus",
+          "Urethral Stricture",
+          "Urethral Calculus",
+          "Acute Prostatitis",
+          "Ca Prostate",
+          "Faecal impaction"
+        ],
+        "procedures": [
+          "Aseptic and atraumatic catheterization",
+          "Suprapubic cystostomy",
+          "Surgery"
+        ],
+        "patient_advice": [
+          "Counsel and analgesics for bladder spasm",
+          "Check that bladder is empty",
+          "Don't change catheter unless blocked"
+        ]
+      }
+    }
+  ]
+}

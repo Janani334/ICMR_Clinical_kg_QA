@@ -1,0 +1,201 @@
+{
+  "source_pdf": "1725952292_ent_acute_rhinosinusitis.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW) for the Management of\nACUTE RHINOSINUSITIS\nICD 10 J01.90 \n   CLINICAL EXAMINATION \nINDICATIONS OF PARENTERAL \nANTIBIOTIC THERAPY\n∙ Orbital/ intracranial \ncomplications\n∙ Non-resolution of symptoms \nwith atleast 7 days of oral \nantibiotics\n∙ Worsening of symptoms while \non oral antibiotics \nPRELIMINARY \n∙ Anterior rhinoscopy: Discharge, bleeding, crusting, polyposis \n∙ Oral examination: Dental caries, post nasal drip, palatal discolouration\n∙ Assess for contributory factors listed above \nDESIRABLE\n∙ Nasal endoscopy\nRED FLAGS FOR REFERRAL TO DISTRICT HOSPITAL\n∙ Known diabetic/ immunocompromised \n∙ Suspicion of complications viz. (A) Orbital involvement  (Periorbital edema/ erythema, displaced globe,\n  ophthalmoplegia, visual disturbance); (B) Meningitis/ altered sensorium; (C) Frontal fullness.\n∙ Non-resolution with oral antibiotics for ten days\n∙ Pointers of invasive fungal sinusitis (Facial hypoesthesia, facial skin/palatal/turbinate discoloration)\nLABORATORY INVESTIGATIONS \nDesirable in non-resolving/worsening cases despite antibiotic \ntherapy\n  \n∙ Endoscopy- for guided nasal swabs/ KOH smear \n∙ CT PNS (for suspected complications / non-resolving cases on \nantibiotics for 14 days)\n∙ Screen for Diabetes / Immunodeﬁciency\nMANAGEMENT  \nPHC / PRIMARY LEVEL\nDuration of treatment 7-14 days\n∙ Oral antibiotics- Amoxycillin/ Coamoxyclav for 7-10 days. Levoﬂoxacin and Azithromycin can be  \n  opted for patients intolerant/ sensitive to penicillins.\n∙ Topical budesonide/ mometasone nasal spray once/twice a day for 2 weeks provides earlier  \n  symptomatic relief.\n∙ Normal saline nasal washes help in clearing secretions and improved effect of topical \n  medications\n∙ Topical/ oral decongestant (Oxymetazline/ pseudoephedrine) for 3-5 days relieves symptoms.\n∙ Adequate hydration and steam inhation.\n∙ Antihistaminics (patients with co-existing allergy).\nDISTRICT HOSPITAL\n• Surgical interventions to manage: \n• Underlying anatomical conditions causing recurrent acute sinusitis like- DNS/ adenoid \nhypertrophy/ anatomical variations seen on CT\n• Ophthalmology referral for suspected intraorbital complications\n• Dental deferral for suspected dental origin infection.\n• Invasive fungal sinusitis- start antifungal medications, control underlying \nimmunocompromising co-morbidity and consider debridement.\nTERTIARY LEVEL\n   Cases of acute invasive fungal sinusitis/ \ncomplicated acute bacterial sinusitis \nand patients with \nimmunocompromised status may be \nreferred for management. \n      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES\nREFERENCES\n1. Indian Council of Medical Research. Treatment Guidelines for Antimicrobial Use in Common Syndromes. New Delhi, India, 2017.\n 2. Fokkens W, Lund V, Mullol J, et al. EPOS 2012: European Position Paper on Rhinosinusitis and Nasal Polyps 2012. Rhinol 2012;50(Suppl 23):1-298.\n3. Sharma V, Saxena RK, Sharma S, Sharma G, Dhasmana DC, Mishra KC. Comparative Eﬃcacy and safety of various anti-microbials in patients of acute rhinosinusitis at tertiary-care hospital in Uttarakhand. Indian \nJour Otol Head & Neck Surg, 2011, Oct ; 63 (4): 364 - 9 \n4. Blomgren K, Eliander L, Hytönen M, Ylinen S, Laitio M, Virkkula P. How patients experience antral irrigation. Clin Med Insights Ear Nose Throat. 2015;8:13-7.\nCT: Computerized tomogram\nPHC: Primary Health Center\nDNS: Deviated Nasal Septum\nLPR: Laryngo Pharyngeal Reﬂux\nABBREVIATIONS\nWHEN TO SUSPECT?\nUsually a sequela of viral \ninfection which causes \nciliary impairment and \nbacterial superinfection\nDiagnosis- persistence of \nnasal blockage/ nasal \ndischarge and facial pain/ \nhyposmia beyond 7 days \n(maximum upto 3 months)\nRecurrent acute sinusitis is episodes of acute sinusitis interspersed \nwith symptom free intervals of more than 3 months in duration. \nSymptoms with duration less than 7 days are treated as viral upper \nrespiratory infection. \nInvasive fungal sinusitis is suspected if in addition to above symptoms \nthe following are present: facial hyposthesia, facial skin/palatal/ turbinate \ndiscoloration and proptosis/ diplopia/ reduced or loss of vision\nChildren may present with acute febrile illness/cough \nassociated with these symptoms.\nRELATED CLINICAL SCENARIOS\n∙ Consider alternate diagnosis if: Unilateral symptoms/ Bleeding/ Crusting/ Cacosmia (foul smell)\n∙ Rule out other contributory factors: Allergy/ upper alveolar dental caries/ DNS/ LPR/ smoking.\n∙ Rhinorrhoea and nasal congestion in second trimester of pregnancy is considered hormonal in etiology and is to be managed with \nsaline irrigation/ drops\nALTERNATIVE CLINICAL SCENARIOS\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nOctober/ 2019\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are \nbased on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the \ntreating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.\n© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nstw.icmrorg.in",
+      "extraction": {
+        "disease_name": "Acute Rhinosinusitis",
+        "specialty": "ENT",
+        "icd_codes": [
+          "J01.90"
+        ],
+        "symptoms": [
+          "nasal blockage",
+          "nasal discharge",
+          "facial pain",
+          "hyposmia",
+          "cough",
+          "acute febrile illness",
+          "facial hypoesthesia",
+          "proptosis",
+          "diplopia",
+          "reduced or loss of vision"
+        ],
+        "signs": [
+          "Discharge",
+          "bleeding",
+          "crusting",
+          "polyposis",
+          "Dental caries",
+          "post nasal drip",
+          "palatal discolouration",
+          "Periorbital edema/ erythema",
+          "displaced globe",
+          "ophthalmoplegia",
+          "visual disturbance",
+          "Meningitis/ altered sensorium",
+          "Frontal fullness",
+          "facial skin/palatal/turbinate discoloration"
+        ],
+        "risk_factors": [
+          "Known diabetic",
+          "immunocompromised",
+          "Allergy",
+          "upper alveolar dental caries",
+          "DNS",
+          "LPR",
+          "smoking"
+        ],
+        "investigations": [
+          {
+            "name": "Anterior rhinoscopy",
+            "purpose": "clinical examination",
+            "care_level": "primary"
+          },
+          {
+            "name": "Oral examination",
+            "purpose": "clinical examination",
+            "care_level": "primary"
+          },
+          {
+            "name": "Nasal endoscopy",
+            "purpose": "desirable examination",
+            "care_level": "primary"
+          },
+          {
+            "name": "Endoscopy- for guided nasal swabs/ KOH smear",
+            "purpose": "desirable in non-resolving/worsening cases",
+            "care_level": "secondary"
+          },
+          {
+            "name": "CT PNS",
+            "purpose": "for suspected complications / non-resolving cases on antibiotics for 14 days",
+            "care_level": "secondary"
+          },
+          {
+            "name": "Screen for Diabetes / Immunodeﬁciency",
+            "purpose": "desirable in non-resolving/worsening cases",
+            "care_level": "secondary"
+          }
+        ],
+        "drugs": [
+          {
+            "name": "Amoxycillin/ Coamoxyclav",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "7-10 days",
+            "indication": "acute rhinosinusitis",
+            "population": "adult / child"
+          },
+          {
+            "name": "Levoﬂoxacin",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "patients intolerant/ sensitive to penicillins",
+            "population": "adult / child"
+          },
+          {
+            "name": "Azithromycin",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "patients intolerant/ sensitive to penicillins",
+            "population": "adult / child"
+          },
+          {
+            "name": "Topical budesonide/ mometasone nasal spray",
+            "dose": "",
+            "route": "",
+            "frequency": "once/twice a day",
+            "duration": "2 weeks",
+            "indication": "earlier symptomatic relief",
+            "population": "adult / child"
+          },
+          {
+            "name": "Topical/ oral decongestant (Oxymetazline/ pseudoephedrine)",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "3-5 days",
+            "indication": "relieves symptoms",
+            "population": "adult / child"
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Oral antibiotics- Amoxycillin/ Coamoxyclav for 7-10 days",
+            "care_level": "primary"
+          },
+          {
+            "order": 2,
+            "action": "Topical budesonide/ mometasone nasal spray once/twice a day for 2 weeks",
+            "care_level": "primary"
+          },
+          {
+            "order": 3,
+            "action": "Normal saline nasal washes",
+            "care_level": "primary"
+          },
+          {
+            "order": 4,
+            "action": "Topical/ oral decongestant (Oxymetazline/ pseudoephedrine) for 3-5 days",
+            "care_level": "primary"
+          },
+          {
+            "order": 5,
+            "action": "Adequate hydration and steam inhation",
+            "care_level": "primary"
+          },
+          {
+            "order": 6,
+            "action": "Antihistaminics (patients with co-existing allergy)",
+            "care_level": "primary"
+          }
+        ],
+        "referral_criteria": [
+          "Orbital/ intracranial complications",
+          "Non-resolution of symptoms with atleast 7 days of oral antibiotics",
+          "Worsening of symptoms while on oral antibiotics",
+          "Known diabetic/ immunocompromised",
+          "Suspicion of complications",
+          "Non-resolution with oral antibiotics for ten days",
+          "Pointers of invasive fungal sinusitis"
+        ],
+        "red_flags": [
+          "Orbital/ intracranial complications",
+          "Periorbital edema/ erythema",
+          "displaced globe",
+          "ophthalmoplegia",
+          "visual disturbance",
+          "Meningitis/ altered sensorium",
+          "Frontal fullness",
+          "Facial hypoesthesia",
+          "facial skin/palatal/turbinate discoloration"
+        ],
+        "complications": [
+          "Orbital/ intracranial complications",
+          "Invasive fungal sinusitis"
+        ],
+        "differential_diagnoses": [
+          "Viral upper respiratory infection"
+        ],
+        "procedures": [
+          "Surgical interventions",
+          "debridement"
+        ],
+        "patient_advice": [
+          "Adequate hydration",
+          "steam inhation"
+        ]
+      }
+    }
+  ]
+}

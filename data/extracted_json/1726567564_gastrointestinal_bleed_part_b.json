@@ -1,0 +1,128 @@
+{
+  "source_pdf": "1726567564_gastrointestinal_bleed_part_b.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nUPPER GI ENDOSCOPY (UGIE)\nPORTAL HYPERTENSION (PHT)\nGASTRIC OR DUODENAL ULCER\nPRESENTATION WITH HEMATOCHEZIA OR \nMELENA (BUT NO HEMATEMESIS) AND \nUGIE IS NORMAL\nESOPHAGEAL VARICES: \n• Variceal band ligation is \npreferable \n• Sclerotherapy if band ligation \nnot feasible/ available\nFUNDAL VARICES: \n0.5 - 1 mL of Cyanoacrylate \nglue injection per varix\n  ULCER WITH ACTIVE SPURT/ SLOW \nOOZING/ VISIBLE VESSEL:\nInject around the ulcer 1:10000 \nAdrenaline diluted in saline +  \nhemoclips/ thermal device (APC/ \nelectrocoagulation)\nRESTARTING OF ANTI PLATELETS/ ANTICOAGULANTS (IF INDICATED) \n• After control of bleed: resume low dose Aspirin on day 1\n• Other antiplatelets/ anticoagulants may be resumed by day 3-5\n• Consultation with cardiologist should be taken\nIn case of infectious etiology \ncontinue oral antibiotics for a total \nof 10-14 days\nIF ACTIVE LOWER GI BLEEDING:\n• After stabilisation, if facility for \ncolonoscopy available:\n• Prepare bowel with polyethylene \nglycol solution before colonoscopy\n• Hemostasis can be achieved as in \nUGI bleeding\n• If colonoscopy is normal, consider \nsmall bowel evaluation \n• If facility for colonoscopy not \navailable:\n• Stabilise & refer to a centre with \nfacility for surgery and colonoscopy\n      IN ELDERLY PATIENTS WITH GI BLEEDING, ENSURE THAT MALIGNANCY HAS BEEN RULED OUT\nFURTHER MANAGEMENT\nFURTHER MANAGEMENT\nFURTHER MANAGEMENT\nINTERVENTIONAL MANAGEMENT\nFailure to control bleeding: \nRefer to higher centre where \nsurgical treatment is available\nIf rebleeding: \nTry another attempt to control \nwith endotherapy\nDo relook endoscopy after 24 hours \nif index endoscopy showed active \nbleeding and if the endoscopic\nhemostasis was inadequate\nContinue PPI infusion for 72 hours\nIf unidentiﬁed source on UGIE and \ncolonoscopy, refer to higher centre\nRebleeding: \nRefer to a centre with surgery/ \nangiography\nContinue I.V. antibiotics for 5 days or \nlonger depending on the nature of \ninfection\nRecommendations for transfusion:\n• Consider in case of active bleeding\n• Transfuse platelets if platelet count \nis <50000/ mm3\nIn case of rebleeding: \nTry another attempt to control \nwith endotherapy\n  Continue vasoactive drugs for \ntotal of 5 days in patients with:\n• Active bleeding on endoscopy\n• Patients who are Child-Pugh\n  class C status\n• Received >4 packed red cell \ntransfusions\n• LFT and viral markers\n• USG abdomen\n• Try to ascertain the etiology \nof portal hypertension\nFailure to control bleeding:\nFully covered large bore\nesophageal metal stent or TIPS\nPlan for long term care of \npatients for underlying liver \ndisease\nRepeat endoscopy and \nassessment for EVL after 2 \nweeks, continue EVL every 2 \nto 3 weekly till varices are \neradicated.\nPropranolol (20 mg) 12 hourly, \nincrease incrementally to \nachieve a heart rate of 60/min \nunless contraindicated\nRepeat endoscopy and H. pylori \ntesting at 4- 6 weeks and \nappropriate treatment\nPantoprazole/ Omeprazole (40 \nmg) twice a day for 4 weeks. \nReconsider need for NSAIDs\nTREATMENT AT DISCHARGE \nStandard Treatment Workﬂow (STW)\nACUTE GASTROINTESTINAL BLEED IN ADULTS - PART B\nICD-10-K92.2\nDISCHARGE CRITERIA\nHemodynamically \nstable \nHeart rate <90/min\nPatient is \nconscious\nNo bleeding for at least the past 72 hours (as \nindicated by no further fall in hemoglobin)\nAPC: Argon plasma coagulation\nEVL: Endoscopic variceal ligation\nGI: Gastrointestinal\nH. pylori: Helicobacter pylori\nLFT: Liver function test\nNSAIDs: Non-steroidal anti-inﬂammatory drugs\nPPI: Proton pump inhibitor\nTIPS: Transjugular intrahepatic \n            portosystemic shunt\nUSG: Ultrasonography\nTREATMENT AT DISCHARGE \nTREATMENT AT DISCHARGE \nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.\n©Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nJuly/ 2020\nABBREVIATIONS\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India",
+      "extraction": {
+        "disease_name": "Acute Gastrointestinal Bleed in Adults",
+        "specialty": "Gastroenterology",
+        "icd_codes": [
+          "K92.2"
+        ],
+        "symptoms": [
+          "Hematochezia",
+          "Melena"
+        ],
+        "signs": [],
+        "risk_factors": [],
+        "investigations": [
+          {
+            "name": "Upper GI Endoscopy",
+            "purpose": "Evaluate upper GI bleed",
+            "care_level": ""
+          },
+          {
+            "name": "Colonoscopy",
+            "purpose": "Evaluate lower GI bleed",
+            "care_level": ""
+          },
+          {
+            "name": "Small bowel evaluation",
+            "purpose": "If colonoscopy is normal",
+            "care_level": ""
+          },
+          {
+            "name": "LFT and viral markers",
+            "purpose": "Ascertain etiology of portal hypertension",
+            "care_level": ""
+          },
+          {
+            "name": "USG abdomen",
+            "purpose": "Ascertain etiology of portal hypertension",
+            "care_level": ""
+          },
+          {
+            "name": "H. pylori testing",
+            "purpose": "At 4-6 weeks",
+            "care_level": ""
+          }
+        ],
+        "drugs": [
+          {
+            "name": "Cyanoacrylate",
+            "dose": "0.5 - 1 mL",
+            "route": "injection",
+            "frequency": "per varix",
+            "duration": "",
+            "indication": "Fundal varices",
+            "population": ""
+          },
+          {
+            "name": "Adrenaline",
+            "dose": "1:10000",
+            "route": "diluted in saline",
+            "frequency": "",
+            "duration": "",
+            "indication": "Ulcer with active spurt/slow oozing/visible vessel",
+            "population": ""
+          },
+          {
+            "name": "Aspirin",
+            "dose": "low dose",
+            "route": "oral",
+            "frequency": "on day 1",
+            "duration": "",
+            "indication": "Resume after control of bleed",
+            "population": ""
+          },
+          {
+            "name": "Propranolol",
+            "dose": "20 mg",
+            "route": "",
+            "frequency": "12 hourly",
+            "duration": "",
+            "indication": "Portal hypertension",
+            "population": ""
+          },
+          {
+            "name": "Pantoprazole/ Omeprazole",
+            "dose": "40 mg",
+            "route": "",
+            "frequency": "twice a day",
+            "duration": "4 weeks",
+            "indication": "Treatment at discharge",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [],
+        "referral_criteria": [
+          "Failure to control bleeding",
+          "If unidentiﬁed source on UGIE and colonoscopy"
+        ],
+        "red_flags": [],
+        "complications": [
+          "Rebleeding"
+        ],
+        "differential_diagnoses": [],
+        "procedures": [
+          "Variceal band ligation",
+          "Sclerotherapy",
+          "Cyanoacrylate glue injection",
+          "Hemoclips",
+          "Thermal device (APC/ electrocoagulation)",
+          "Bowel preparation with polyethylene glycol solution",
+          "Endotherapy",
+          "Relook endoscopy",
+          "Fully covered large bore esophageal metal stent",
+          "TIPS"
+        ],
+        "patient_advice": [
+          "In elderly patients with GI bleeding, ensure that malignancy has been ruled out"
+        ]
+      }
+    }
+  ]
+}

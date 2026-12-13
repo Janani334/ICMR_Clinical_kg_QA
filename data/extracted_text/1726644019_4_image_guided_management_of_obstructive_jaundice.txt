@@ -1,0 +1,326 @@
+
+===== PAGE 1 =====
+CHOLANGITIS IN OBSTRUCTIVE JAUNDICE NEEDS AN EARLY BILIARLY DRAINAGE
+ REFERENCES
+ABBREVIATIONS
+1. Collier, J.D. and Webster, G. (2010) Liver and Biliary Tract Disease. In: Nicki, R., Brian, R., Stuart, H., et al., Eds., Davidson’s Textbook of Medicine, 21st Edition, Churchill Livingstone, New York, 926-933.
+2. Perez-Johnston R, Deipolyi AR, Covey AM. Percutaneous Biliary Interventions. Gastroenterol Clin North Am. 2018 Sep;47(3):621-641. doi: 10.1016/j.gtc.2018.04.008. Epub 2018 Jul 7. PMID: 30115441.
+3. Yadav, Ankusha & Condati, Naveen & Mukund, Amar. (2018). Percutaneous Transhepatic Biliary Interventions. Journal of Clinical Interventional Radiology ISVIR. 02. 027-037. 10.1055/s-0038-1642105.
+4. Funaki B. Percutaneous biliary drainage. Semin Intervent Radiol. 2007 Jun;24(2):268-71. doi: 10.1055/s-2007-980050. PMID: 21326804; PMCID: PMC3036415.
+5. Madhusudhan KS, Gamanagatti S, Srivastava DN, Gupta AK. Radiological interventions in malignant biliary obstruction. World J Radiol. 2016 May 28;8(5):518-29. doi: 10.4329/wjr.v8.i5.518. PMID: 27247718; 
+PMCID: PMC4882409.
+Standard Treatment Workﬂow (STW)
+IMAGE GUIDED MANAGEMENT OF OBSTRUCTIVE JAUNDICE
+ICD-10-K83.1
+MANAGEMENT
+CLINICAL FEATURES
+If signs of 
+cholangitis: 
+Jaundice with 
+fever, rigor, pain 
+Urgent referral 
+to higher centre
+Choledocholithiasis/other benign 
+cause needing bile drainage
+• ERCP
+• PTBD# (If ERCP not possible)
+DEFINITIVE TREATMENT 
+• PTBD followed by 
+surgery
+PALLIATIVE TREATMENT
+• PTBD# followed by Biliary stenting 
+• Chemotherapy/Radiotherapy
+INVESTIGATIONS
+ESSENTIAL 
+DESIRABLE 
+OPTIONAL 
+HEMATOLOGICAL
+Hepatitis 
+A/E 
+markers
+KFT, Screen 
+for Hepatitis 
+B/C markers
+LFT, CBC, 
+PT/INR
+IMAGING
+USG 
+Abdomen
+MRCP, CECT 
+Abdomen
+LFT
+• Serum bilirubin – Elevated
+• AST/ALT – Normal to elevated
+• ALP/GGT – Markedly elevated 
+(ALP>GGT)
+CBC
+• Hb: Normal to low
+• TLC: Normal to elevated
+• PT/INR: Normal to 
+elevated
+*USG ABDOMEN
+• Gall bladder stone/mass
+• Dilatation of Common 
+bile duct/intrahepatic 
+biliary radicles
+Gall stones
+GB Mass
+IHBRD
+KEY TO DIAGNOSIS
+• In presence of jaundice
+• High AST/ALT + relatively 
+normal SAP/GGT suggests 
+hepatitis
+• Elevated SAP & GGT + relatively 
+normal AST/ALT suggests 
+obstructive etiology 
+• USG* abdomen would mostly 
+differentiate between obstructive 
+and non-obstructive causes
+COMMON ETIOLOGIES
+• Non obstructive: Hepatitis 
+related- viral hepatitis 
+(A,B,C,E,NASH, alcohol, 
+auto-immune cirrhosis)
+• Obstructive: Mechanical 
+obstruction
+• Benign: stone, sludge, 
+stricture, worm, primary 
+sclerosing cholangitis, 
+bilio-enteric anastomotic 
+stricture (HJ stricture) 
+• Malignant: Carcinoma GB, 
+hepatocellular carcinoma 
+cholangiocarcinoma, 
+hepatic metastasis, 
+pancreatic head 
+carcinoma, extrinsic 
+compression by lymph 
+node/mass, pseudotumor
+PHC
+Patient 
+with 
+clinical 
+features 
+and/or red 
+ﬂag signs
+CHC/DISTRICT HOSPITAL
+• Clinical examination; 
+hematological investigations – 
+LFT, CBC, PT/INR and Imaging – 
+USG abdomen 
+• If cholangitis is suspected – Fluid 
+resuscitation and IV antibiotics 
+and refer to tertiary level care for 
+further management
+TERTIARY CARE
+• Clinical examination, repeat hematological investigations if  > 2 
+weeks.  Imaging – MRCP to conﬁrm diagnosis & look for level of 
+obstruction, CECT abdomen to decide for deﬁnitive vs palliative 
+care
+•  Suspected cholangitis – Fluid resuscitation & I/V antibiotics
+• Biliary drainage (PTBD/ERCP) to make patient ﬁt for 
+surgery/palliative care (chemotherapy/radiotherapy)
+• PTBD preferred for high CBD/hilar obstruction, 
+  ERCP preferred in low CBD obstruction
+  Once the bilirubin 
+starts reducing, the 
+patient can be: 
+taken up for surgery 
+or 
+chemo/radiotherapy 
+or refer back to 
+regional cancer 
+centre
+BASIC HEMATOLOGICAL AND USG FINDINGS IN OBSTRUCTIVE JAUNDICE             
+FOLLOW UP
+• Follow-up with IR in case of non-reducing or rise in bilirubin/sign of cholangitis/ 
+stent block
+• Patients to follow with respective physician (surgeon/medical or radiation 
+oncologist) after successful biliary drainage and normalization of bilirubin
+SCHEMATIC DIAGRAM OF PTBD
+DAYS OF HOSPITALISATION 
+• 1-3 days (non-infected/no 
+cholangitis cases)
+• 7-14 days (Cholangitis, can be 
+prolonged in severely septic 
+patients)
+ PERCUTANEOUS TRANSHEPATIC BILIARY DRAINAGE (PTBD)#
+INDICATIONS
+• Decrease bilirubin to 
+commence appropriate therapy 
+(surgical/palliative)
+• Cholangitis (draining infected 
+bile)
+• Intense pruritus
+CONTRAINDICATIONS
+• Deranged coagulation (correct 
+before procedure)
+• Emergent cases: infuse fresh 
+frozen plasma (FFP) - 10ml/kg 
+body weight prior to the 
+procedure
+• Elective cases: I/V vitamin K 
+injection (5-10 mg) - 3 to 5 days
+• Ascites (to be dried before 
+therapy)
+OUTCOME MEASURES
+  Normal bile drainage through the 
+catheter
+PROCEDURAL DETAILS
+• External drainage for infected 
+cases (aim to establish internal 
+drainage with or without biliary 
+stenting, once the infection is 
+treated. In cases of long-term 
+external drainage – electrolytes 
+should be replaced for ongoing 
+bile salt loss)
+• Internal drainage using internal 
+external drainage catheter for non 
+infected cases else may be 
+considered for primary biliary 
+stenting
+EXPECTED OUTCOMES
+  Reduction in bilirubin to make 
+patient ﬁt for required therapy
+COMPLICATION
+• Development of cholangitis post 
+PTBD
+•  Haemorrhagic output should 
+prompt an immediate evaluation 
+to rule out vascular injury
+AFTER CARE
+• Appropriate antibiotics** : Oﬂoxacin/Ceﬁxime 200 mg 12 hrly for 3-5 days
+• LFT & CBC
+• Clinically stable patient  with reducing bilirubin can be planned for biliary 
+stenting/ deﬁnitive surgery/discharge as per the requirement and suitability
+#PTBD IN CHOLANGITIS: IV antibiotics** and ﬂuids to be started before the 
+procedure: Cefoperazone+Sulbactam in 1:1 ratio, 20-40 mg/kg/day in 
+equal doses after duration of 6-12 hrs; Piperacillin 4 gm +Tazobactam 0.5 
+gms every 8 hrs
+• External drainage till cholangitis subsides (normalization of leucocytosis, 
+and draining bile to become clear – golden brown or light green)
+• Establish internal drainage once infection is treated
+• Plan for deﬁnitive/palliative therapy and manage same as described for 
+non-infected patients
+ Do not suspect obstructive 
+jaundice if:
+ • AST/ALT elevation > 1000 IU 
+ • ALP/GGT normal/mildly 
+   elevated (s/o hepatitis)
+**Respective contraindications, risks and precautions, pediatric 
+dose of antibiotics to be considered before prescription
+CV
+• If non obstructive jaundice: refer 
+to district hospital/tertiary care to 
+be managed by physician 
+(medicine/gastroenterologist/ 
+hepatologist)
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert 
+opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no 
+indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family 
+Welfare, Government of India.
+CLINICAL
+PRESENTATION
+• Jaundice
+• Pruritus
+• Dark 
+coloured 
+urine & Pale 
+stool
+COMMON CAUSES OF BILIARY OBSTRUCTION 
+Ultrasound image showing causes and 
+findings in of obstructive jaundice
+MEDICAL MANAGEMENT FOLLOWED BY 
+• USG/MRCP
+• Lower CBD obstruction: ERCP
+• Higher common bile duct/Hilar 
+Obstruction PTBD#
+MRCP
+• Ascertain level and cause of obstruction in the 
+biliary tree
+• Lower CBD obstruction: ERCP preferred
+• High CBD obstruction: PTBD# preferred
+USG
+• CBD/IHBR dilatation
+• GB stone/Mass
+LFT 
+• Raised serum bilirubin with
+• Markedly raised ALP and/ or GGT
+• Normal/ mildly raised AST/ALT
+GB/CBD stone causing biliary 
+dilatation
+Periampullary mass causing 
+biliary dilatation(obstruction) 
+GB mass/cholangiocarcinoma 
+causing biliary radicle dilatation 
+(obstruction)  
+Percutane-
+ously 
+dilated bile 
+duct is 
+accessed 
+with 
+needle
+Obstruction
+After needle 
+placement 
+wire is used to 
+cross stricture 
+and place 
+catheter/ stent 
+percutaneously
+  Patients with obstructive jaundice having no/ minimal IHBRD with distended GB may be considered for percutaneous cholecystostomy in 
+emergent situations. Similarly, cholecystostomy may be a bridge to surgery in patients with pyocele/mucocele of GB
+CECT ABDOMEN
+• Identify the malignancy 
+and extent of disease
+• Decide for deﬁnitive vs 
+palliative care
+Biliary tract malignancy
+July/ 2024
+  RED FLAGS
+• Cholangitis
+• Pain in right hypochondrium
+• Fever
+• Chills
+• Tachycardia & tachypnoea
+• Patients should be administered IV ﬂuids 
+& antibiotics- Cefoperazone + Sulbactam 
+in a ratio of 1:1 administered IV 20-40 
+mg/kg/day in equal doses over duration 
+of 6-12 hrs 
+ALP:  Alkaline Transferase
+ALT:  Alanine Aminotransferase
+AST:  Aspartate Aminotransferase
+CBC:  Complete Blood Count (Hemogram)
+CBD:  Common Bile Duct
+CECT: Contrast Enhanced Computed  Tomography
+ERCP:    Endoscopic Retrograde  
+ 
+   Cholangiopancreatography
+GB:  
+   Gall Bladder
+GGT:     Gamma Glutamyl Transferase
+IHBRD: Intrahepatic Biliary Radicle  
+ 
+   Dilatation
+IR:  
+  Interventional Radiology
+KFT:    Kidney Function Test 
+LFT:    Liver Function Test
+MRCP: Magnetic Resonance  
+ 
+ 
+  Cholangiopancreatography
+NASH:  Non Alcoholic Steatohepatitis 
+PT/INR:    Prothrombin Time/International  
+ 
+      Normalized Ratio
+PTBD:      Percutaneous Transhepatic   
+                Biliary Drainage
+SAP:         Serum amyloid P
+USG:         Ultrasonography

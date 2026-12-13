@@ -1,0 +1,150 @@
+{
+  "source_pdf": "1725964689_5_plural_tb_18032022.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW) for the Management of\nADULT PLEURAL TUBERCULOSIS\nICD-10-A15.6\nWHEN TO \nSUSPECT?\nHISTORY\n• Fever\n• Pleuritic chest pain\n• Cough\n• Breathlessness\n• Anorexia\n• Weight loss\n• History of TB contact\nEXAMINATION\n• Dullness to percussion \n• Decreased/absent \nbreath sound\nESSENTIAL\n• CXR (to conﬁrm pleural \neffusion)\n• Sputum for AFB/NAAT\n• Refer immediately for pleural \ntap\n• Thoracentesis \n(ultrasound-assisted)\n• Pleural ﬂuid analysis : \n› Cell count (total and differential)\n› Protein\n› Glucose\n› Gram stain\n› Bacterial cultures\n› Stain for acid-fast bacilli\n› Adenosine deaminase (ADA)\n› NAAT\n› Cytology evaluation\nABBREVIATIONS\nMANAGEMENT\nINVESTIGATIONS\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nMarch/ 2022\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are \nbased on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the \ntreating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.\n© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nDIAGNOSTIC\nDESIRABLE\n• CT chest (before \npleural biopsy)\n• Pleural biopsy \n(image-guided/thorac\noscopic) (If diagnosis \nis uncertain)\n• Histopathology \n• MGIT\nPleural effusion\nYes\nSputum examination and \nthoracentesis\nAlternate etiology: \ntransudative, exudative \n(bacterial, malignancy)\nTreat accordingly\nSputum or pleural ﬂuid \npositive for AFB or NAAT\nPleural ﬂuid ADA\n40-69 U/L\n< 40 U/L\n≥70 U/L\nPleural biopsy\nTreat based on results of \nbiopsy and microbiological \nexamination\nAge <40 years, fever, non-smoker, \nalternate etiology unlikely\nInitiate empiric anti-TB therapy\nIf no response in 4 weeks\nInitiate empiric anti-TB \ntherapy\nStart anti-TB treatment\nNo\nNo\nYes\nTREATMENT AND RESPONSE\n• As per NTEP\n• Therapeutic pleural tap can be done under \nultrasound assistance if the effusion is large, and \nthe patient is breathless\nWHEN TO REFER?\n• Facility for ultrasound assistance is not available\n• Diagnosis is not established after thoracentesis and \nfacilities for pleural biopsy is not available\n• Drug-resistant TB is detected: according to NTEP\n• Worsening pleural effusion on follow up\nFOLLOW UP\n• Most patients who respond to treatment will have \nimprovement in their general condition by 2 \nweeks, and signiﬁcant improvement in pleural \neffusion by 4-8 weeks \n• Disappearance of constitutional symptoms with \ndecrease in pleural effusion suggests \nresponsiveness to treatment\n• Increase in pleural effusion can suggest \n› Paradoxical reaction or \n› Drug-resistant TB or\n› Alternative etiology\n• A follow up CXR at 4-8 weeks after starting ATT is \nuseful to assess progress\n      REFERENCES\n1. National TB Elimination Programme, Central TB Division. Training modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India  \nhttps://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  Last access on 11 March, 2022.\n2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, \nGovernment of India. https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 11 March, 2022.\n3. Sharma SK, Ryan H, Khaparde S, et al. Index-TB guidelines: Guidelines on extrapulmonary tuberculosis for India. Indian J Med Res. 2017;145(4):448-463. doi:10.4103/ijmr.IJMR_1950_16\n4. Lo Cascio CM, Kaul V, Dhooria S, Agrawal A, Chaddha U. Diagnosis of tuberculous pleural eﬀusions: A review. Respir Med. 2021;188:106607. doi:10.1016/j.rmed.2021.106607.\n5. Light RW. Update on tuberculous pleural eﬀusion. Respirology. 2010 Apr;15(3):451-8. doi: 10.1111/j.1440-1843.2010.01723.x.\nAFB: Acid-fast Bacilli\nCT: Computed Tomography\nCXR: Chest Radiograph\nMGIT: Mycobacterial Growth Indicator Tube\nNAAT: Nucleic Acid Ampliﬁcation Test\nNTEP: National Tuberculosis Elimination Programme\nTB: Tuberculosis\nATT: Anti Tubercular Treatment\nADA: Adenosine Deaminase",
+      "extraction": {
+        "disease_name": "Adult Pleural Tuberculosis",
+        "specialty": "Pulmonology",
+        "icd_codes": [
+          "A15.6"
+        ],
+        "symptoms": [
+          "Fever",
+          "Pleuritic chest pain",
+          "Cough",
+          "Breathlessness",
+          "Anorexia",
+          "Weight loss",
+          "History of TB contact"
+        ],
+        "signs": [
+          "Dullness to percussion",
+          "Decreased/absent breath sound"
+        ],
+        "risk_factors": [],
+        "investigations": [
+          {
+            "name": "CXR",
+            "purpose": "to confirm pleural effusion",
+            "care_level": ""
+          },
+          {
+            "name": "Sputum for AFB/NAAT",
+            "purpose": "diagnostic",
+            "care_level": ""
+          },
+          {
+            "name": "Thoracentesis",
+            "purpose": "ultrasound-assisted",
+            "care_level": ""
+          },
+          {
+            "name": "Pleural fluid analysis",
+            "purpose": "Cell count (total and differential), Protein, Glucose, Gram stain, Bacterial cultures, Stain for acid-fast bacilli, Adenosine deaminase (ADA), NAAT, Cytology evaluation",
+            "care_level": ""
+          },
+          {
+            "name": "CT chest",
+            "purpose": "before pleural biopsy",
+            "care_level": ""
+          },
+          {
+            "name": "Pleural biopsy",
+            "purpose": "image-guided/thoracoscopic (If diagnosis is uncertain)",
+            "care_level": ""
+          },
+          {
+            "name": "Histopathology",
+            "purpose": "diagnostic",
+            "care_level": ""
+          },
+          {
+            "name": "MGIT",
+            "purpose": "diagnostic",
+            "care_level": ""
+          }
+        ],
+        "drugs": [],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Refer immediately for pleural tap",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Thoracentesis (ultrasound-assisted)",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Sputum examination and thoracentesis",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Treat accordingly for alternate etiology: transudative, exudative (bacterial, malignancy)",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "Start anti-TB treatment if sputum or pleural fluid positive for AFB or NAAT",
+            "care_level": ""
+          },
+          {
+            "order": 6,
+            "action": "Initiate empiric anti-TB therapy if pleural fluid ADA >=70 U/L",
+            "care_level": ""
+          },
+          {
+            "order": 7,
+            "action": "Initiate empiric anti-TB therapy if pleural fluid ADA 40-69 U/L and age <40 years, fever, non-smoker, alternate etiology unlikely",
+            "care_level": ""
+          },
+          {
+            "order": 8,
+            "action": "Pleural biopsy if pleural fluid ADA < 40 U/L or if no response in 4 weeks",
+            "care_level": ""
+          },
+          {
+            "order": 9,
+            "action": "Treat based on results of biopsy and microbiological examination",
+            "care_level": ""
+          },
+          {
+            "order": 10,
+            "action": "As per NTEP",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Facility for ultrasound assistance is not available",
+          "Diagnosis is not established after thoracentesis and facilities for pleural biopsy is not available",
+          "Drug-resistant TB is detected: according to NTEP",
+          "Worsening pleural effusion on follow up"
+        ],
+        "red_flags": [],
+        "complications": [
+          "Paradoxical reaction",
+          "Drug-resistant TB",
+          "Alternative etiology"
+        ],
+        "differential_diagnoses": [
+          "Transudative effusion",
+          "Exudative effusion (bacterial, malignancy)"
+        ],
+        "procedures": [
+          "Pleural tap",
+          "Thoracentesis",
+          "Pleural biopsy",
+          "Therapeutic pleural tap"
+        ],
+        "patient_advice": []
+      }
+    }
+  ]
+}

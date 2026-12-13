@@ -1,0 +1,136 @@
+{
+  "source_pdf": "1726568619_respiratory_distress.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW)\nRESPIRATORY DISTRESS IN NEONATES\nICD-10-P22.0\nRESPIRATORY DISTRESS OR LOW SPO2 (<91%)\nStart oxygen by nasal cannula @ 0.5-1 LPM*\nSpO2 <91%\n  ASSESS AND TREAT THE UNDERLYING CAUSE\n• RESPIRATORY DISTRESS SYNDROME (RDS): Consider surfactant replacement therapy as per indication\n• PNEUMONIA-SEPSIS: Treat with antibiotics as per unit’s protocol (refer to sepsis STW)\nBW: Birth weight  \n \n \n \n \nGA: Gestational age \n \n \nRR: Respiratory rate\nCPAP: Continuous positive airway pressure \n \nIV: Intravenous  \n \n \nSAS: Silverman Anderson score\nCFT: Capillary ﬁlling time \n \n \n \nRD: Respiratory distress\n      PREVENT HYPOXIA AND  HYPEROXIA \nABBREVIATIONS\nREFERENCES\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.\n©Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nJuly/ 2020\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nRESPIRATORY SUPPORT\n• SpO2< 91%: Oxygen by nasal prongs(NP) 0.5 -1.0 Lpm  \n(max. 2 Lpm)\n• Gestation ≥ 32 weeks: CPAP if  SAS 4 >, OR no \nimprovement with NP oxygen\n• Gestation < 32 weeks: CPAP if SpO2< 91% OR SAS 1-3\n• Those with severe RD (SAS of 5 >; FiO2 of  more than \n60-70%), unresponsive to CPAP, having shock or \nrepeated episodes of apnea, may require mechanical \nventilation and referral ( See STW on Transport)\nSILVERMAN ANDERSON SCORE (SAS)\nWHAT NOT TO DO \n• DO NOT let SpO2 exceedc 95% while supplementing oxygen. High oxygen saturation is a risk factor for \nretinopathy of prematurity\n• DO NOT give unnecessary IV ﬂuids, antibiotics, blood products or drugs\n• DO NOT perform unnecessary investigations (CBC, CRP, routine ABG)\n• DO NOT do routine chest X-ray in all neonates with RD. Perform chest X-ray if RD is persisting beyond 6 \nhours of age, there is worsening or a diagnostic dilemma\nNo improvement\nConsider CPAP\nIncrease flow up to 2 LPM\nConsider using oxygen hood if no \nretractions/grunt\nMonitor clinically and SpO2\nClinical deterioration, \nSpO2 <91%\nSpO2 >95%: Wean \nOxygen flow\nSpO2 91-95%\n1. Oxygen therapy in neonates, and Surfactant Replacement therapy in neonates. Evidence-based Clinical Practice Guidelines. National \nNeonatology Forum India. Available at www.nnﬁ.org/cpg \nPresence of any one: \nTachypnea (RR >60 \nbpm), OR lower \nchest retractions, \nnasal flaring, \ngrunting OR \ncyanosis\nACTIONS\n• Rapid assessment of TABC (temperature, airway, breathing, circulation) and stabilize \nthe baby\n• Admit the baby in SNCU/NICU\n• Nurse in a radiant warmer/incubator; monitor with continuous pulse oximetry\n• Quantify the severity of RD using Silverman Anderson Score [SAS]\n• Closely monitor RR, SAS, SpO2, and CFT\n• Most neonates with RD can be fed enterally (by breastfeeding [if RR<70 bpm and not \non respiratory support] or orogastric tube). Those with severe distress or any \ncontraindication to enteral feeding should be given IV ﬂuids \nGOALS\n• To alleviate the work of breathing by providing appropriate respiratory support\n• To maintain oxygen saturations from 91% to 95%\n• Identify and treat the underlying cause\n*Consider early CPAP if gestation <32 weeks, AND SpO2 <91% OR \nSAS 3 or more",
+      "extraction": {
+        "disease_name": "Respiratory Distress in Neonates",
+        "specialty": "Neonatology",
+        "icd_codes": [
+          "P22.0"
+        ],
+        "symptoms": [
+          "Tachypnea",
+          "lower chest retractions",
+          "nasal flaring",
+          "grunting",
+          "cyanosis"
+        ],
+        "signs": [
+          "SpO2 <91%",
+          "respiratory distress",
+          "tachypnea (RR >60 bpm)",
+          "apnea"
+        ],
+        "risk_factors": [
+          "prematurity",
+          "high oxygen saturation"
+        ],
+        "investigations": [
+          {
+            "name": "Chest X-ray",
+            "purpose": "Perform if RD is persisting beyond 6 hours of age, there is worsening or a diagnostic dilemma",
+            "care_level": ""
+          },
+          {
+            "name": "CBC",
+            "purpose": "unnecessary investigations",
+            "care_level": ""
+          },
+          {
+            "name": "CRP",
+            "purpose": "unnecessary investigations",
+            "care_level": ""
+          },
+          {
+            "name": "routine ABG",
+            "purpose": "unnecessary investigations",
+            "care_level": ""
+          }
+        ],
+        "drugs": [
+          {
+            "name": "surfactant",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "Respiratory Distress Syndrome (RDS)",
+            "population": ""
+          },
+          {
+            "name": "antibiotics",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "Pneumonia-sepsis",
+            "population": ""
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Rapid assessment of TABC (temperature, airway, breathing, circulation) and stabilize the baby",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Admit the baby in SNCU/NICU",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Nurse in a radiant warmer/incubator; monitor with continuous pulse oximetry",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Quantify the severity of RD using Silverman Anderson Score [SAS]",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "Start oxygen by nasal cannula @ 0.5-1 LPM",
+            "care_level": ""
+          },
+          {
+            "order": 6,
+            "action": "Closely monitor RR, SAS, SpO2, and CFT",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "severe RD (SAS of 5 >; FiO2 of more than 60-70%), unresponsive to CPAP, having shock or repeated episodes of apnea"
+        ],
+        "red_flags": [
+          "SpO2 <91%",
+          "Clinical deterioration",
+          "shock",
+          "repeated episodes of apnea"
+        ],
+        "complications": [
+          "retinopathy of prematurity"
+        ],
+        "differential_diagnoses": [
+          "Respiratory Distress Syndrome (RDS)",
+          "Pneumonia-sepsis"
+        ],
+        "procedures": [
+          "CPAP",
+          "Mechanical ventilation",
+          "Oxygen by nasal prongs"
+        ],
+        "patient_advice": [
+          "DO NOT let SpO2 exceed 95% while supplementing oxygen",
+          "DO NOT give unnecessary IV fluids, antibiotics, blood products or drugs",
+          "DO NOT perform unnecessary investigations",
+          "DO NOT do routine chest X-ray in all neonates with RD"
+        ]
+      }
+    }
+  ]
+}

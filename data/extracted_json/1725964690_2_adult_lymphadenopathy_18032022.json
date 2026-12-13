@@ -1,0 +1,136 @@
+{
+  "source_pdf": "1725964690_2_adult_lymphadenopathy_18032022.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW) for the Management of\nADULT LYMPH NODE TUBERCULOSIS  \nICD-10-A18.2\n• Swelling (>1 cm) in neck, armpit or groin (>2 cm) +/- redness, ﬂuctuation, sinus \ndischarge\n• May or may not be associated with fever, weight loss, night sweats or cough\n• History of similar swelling in the past / past history of tuberculosis\n• History of contact with a patient with a diagnosis of TB\nDIAGNOSTIC ALGORITHM\nABDOMINAL/MEDIASTINAL (INACCESSIBLE)\nABBREVIATION\nREFERENCES\nSend for NAAT#\n+ve\nFNAC / LN aspirate\nLymphnode enlargement > 1cm ± systemic symptoms*\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are \nbased on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the \ntreating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.\n© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nMarch/ 2022\nWHEN TO SUSPECT?\n1. National TB Elimination Programme, Central TB Division. Training Modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India.   \nhttps://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  Last accessed on 11 March, 2022.\n2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, Government of India. \nhttps://tbcindia.gov.in/showﬁle.php?lid=3590 Last accessed on 11 March, 2022.\n3. Gaikwad P, Samuel VM, Rupali P. Tb or not Tb. Paradoxical response and the role of selective lymphadenectomy in tuberculous cervical lymphadenitis. Indian J of Applied Research, October 2016; Vol 6(10): 40-43.\n4. Alsultan A, Peloquin CA. Therapeutic drug monitoring in the treatment of tuberculosis: an update. Drugs, 2014 Jun; 74(8):839-54. Erratum in: Drugs. 2014 Jun; 74(9):2061. \nCOMPLICATIONS\n• Abscess formation\n• Rupture may lead to sinus formation\nREFER TO HIGHER CENTRE IF\n• Non responders\n• Needs treatment for Drug Resistance\n• Large Nodal Mass/Abscess requiring \nsurgical intervention\n• \n-ve\nTreat as LN TB\nLN biopsy (refer if indicated)\nLN tissue for\n• NAAT\n•  Cultures$/ LPA\nSend for NAAT#\n+ve\nSputum / induced sputum\n-ve\nTreat as LN TB\nRefer for FNAB \nTissue for\n• NAAT\n•  Cultures/ LPA\n*Tender LN, ﬂuctuation, pain, fever, weight loss, night sweats\n#Xpert/TrueNat/ ICMR or CTD approved test\n$MGIT/LJ \nASSESS RESPONSE TO THERAPY AT 3-4 MONTHS\n• Resolution: Decrease in size of LN with \nsettling of systemic symptoms \n• Delayed response -Paradoxical reaction: \nIncrease in size of LN or new signs of \ninﬂammation (up to 3 months of starting \ntreatment) OR appearance of new LN at  \nsame/other site\n• May require tissue cultures, if not done, to \nrule out treatment failure/resistance\n• Therapeutic drug monitoring to ensure \nadequate drug levels\n• If cultures reveal susceptible TB it is likely \ndue to paradoxical worsening: May require \nanti-inﬂammatory agents (inaccessible)/ \nsurgical removal (accessible)\nResponse to therapy at 3 months\nYes\nNo\nSymptom resolution\nContinue ATT\nIncrease in size of LN ± \nsigns of inﬂammation\nConstitutional \nsymptoms persist\nCheck old culture report \nSend new cultures if not \navailable\nR/o alternate \ndiagnosis\nSusceptible TB\nDrug resistant TB\nParadoxical \nworsening\nTherapeutic drug \nmonitoring\nRefer to higher centre\nRefer to DOTS \nplus centre\nATT: Anti Tubercular Treatment\nBCG: Bacille Calmette Guerin\nCTD: Central TB Division\nDOT: Directly Observed Treatment  \n           Short-course\nLPA:   Line Probe Assay\nMGIT: Mycobacterial Growth Indicator  \n            Tube  \nMTB:   Mycobacterium Tuberculosis\nNAAT: Nucleic Acid Ampliﬁcation Test\nNTEP: National TB Elimination \n             Programme\nPCR: Polymerase Chain Reaction\nTB: Tuberculosis\nTreatment : As per NTEP Guidelines\nBCG LYMPHADENITIS\n• Age is usually < 2 years\n• Axillary and/or supraclavicular LN on same side as BCG \nvaccination (usually given on left)\n• No systemic symptoms in immunocompetent children\n• Treatment:\n• Wait & watch if small\n• If large & suppurative, repeated aspiration or rarely  \nincision & drainage is required \nNAAT/AFB smear positivity can not differentiate between BCG & MTB\nFNAB: Fine Needle Aspiration Biopsy\nFNAC: Fine Needle Aspiration  \n              Cytology\nLJ: Lowenstein Jensen\nLN: Lymph Node\nWHEN TO \nSUSPECT?",
+      "extraction": {
+        "disease_name": "Adult Lymph Node Tuberculosis",
+        "specialty": "Tuberculosis / Respiratory Medicine",
+        "icd_codes": [
+          "A18.2"
+        ],
+        "symptoms": [
+          "Fever",
+          "Weight loss",
+          "Night sweats",
+          "Cough",
+          "Pain"
+        ],
+        "signs": [
+          "Swelling (>1 cm) in neck, armpit or groin (>2 cm)",
+          "Redness",
+          "Fluctuation",
+          "Sinus discharge",
+          "Tender LN",
+          "Lymphnode enlargement > 1cm",
+          "Increase in size of LN ± signs of inflammation",
+          "Appearance of new LN at same/other site"
+        ],
+        "risk_factors": [
+          "History of similar swelling in the past",
+          "Past history of tuberculosis",
+          "History of contact with a patient with a diagnosis of TB"
+        ],
+        "investigations": [
+          {
+            "name": "NAAT",
+            "purpose": "Diagnostic evaluation of lymph node aspirate, sputum, or tissue",
+            "care_level": ""
+          },
+          {
+            "name": "FNAC",
+            "purpose": "Lymph node aspirate for NAAT",
+            "care_level": ""
+          },
+          {
+            "name": "LN biopsy",
+            "purpose": "Obtain tissue for NAAT, cultures, and LPA",
+            "care_level": ""
+          },
+          {
+            "name": "Cultures",
+            "purpose": "Mycobacterial culture (MGIT/LJ)",
+            "care_level": ""
+          },
+          {
+            "name": "LPA",
+            "purpose": "Line Probe Assay on tissue",
+            "care_level": ""
+          },
+          {
+            "name": "Sputum / induced sputum",
+            "purpose": "Send for NAAT",
+            "care_level": ""
+          },
+          {
+            "name": "Therapeutic drug monitoring",
+            "purpose": "Ensure adequate drug levels",
+            "care_level": ""
+          }
+        ],
+        "drugs": [
+          {
+            "name": "Anti Tubercular Treatment",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "Tuberculosis",
+            "population": "Adult"
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Perform FNAC / LN aspirate and send for NAAT",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Assess response to therapy at 3-4 months",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Continue ATT if symptom resolution and decrease in size of LN",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Check old culture report or send new cultures if constitutional symptoms persist or size increases",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Non responders",
+          "Needs treatment for Drug Resistance",
+          "Large Nodal Mass/Abscess requiring surgical intervention"
+        ],
+        "red_flags": [
+          "Abscess formation",
+          "Rupture may lead to sinus formation",
+          "Constitutional symptoms persist",
+          "Increase in size of LN ± signs of inflammation"
+        ],
+        "complications": [
+          "Abscess formation",
+          "Sinus formation"
+        ],
+        "differential_diagnoses": [],
+        "procedures": [
+          "FNAC",
+          "LN biopsy",
+          "Surgical removal",
+          "Repeated aspiration",
+          "Incision & drainage"
+        ],
+        "patient_advice": [
+          "Wait & watch if small (in BCG lymphadenitis)"
+        ]
+      }
+    }
+  ]
+}

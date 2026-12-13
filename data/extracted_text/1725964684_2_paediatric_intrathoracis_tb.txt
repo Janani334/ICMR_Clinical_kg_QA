@@ -1,0 +1,332 @@
+
+===== PAGE 1 =====
+Unexplained docu-
+mented weight loss 
+of  ≥ 5% in last 3 
+months
+• Temperature, Weight, Mid Arm Circumference (MAC), Lymphadenopathy, cold abscess, discharging sinus
+• Chest examination ﬁndings depend upon underlying pathology like consolidation, pleural effusion etc.
+Unremitting cough for 
+2 weeks or more
+Documented, persistent unex-
+plained fever for 2 weeks or more 
+No weight gain 
+despite adequate 
+nutrition
+Unexplained loss of 
+appetite
+Standard Treatment Workﬂow (STW) for the Management of
+PAEDIATRIC INTRATHORACIC TUBERCULOSIS 
+ (PULMONARY, PLEURAL, MEDIASTINAL) 
+ICD-10-A15
+EXAMINATION
+INVESTIGATIONS
+DIAGNOSTIC ALGORITHM 
+      REFERENCES
+1. National TB Elimination Programme, Central TB Division. Training Modules for Programme managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India  
+https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  Last access on 06 March, 2022.
+2. Guidelines for Programmatic Management of Drug Resistant Tuberculosis in India March 2021.  National TB elimination programme, Central TB Division, Ministry of Health & Family Welfare, Government of India 
+https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 06 March, 2022.
+Essential
+• Chest x-ray 
+› TB suggestive: Hilar/ paratracheal lymph 
+nodes, ﬁbrocavitory disease, Miliary pattern 
+›  Non Speciﬁc : effusion, consolidation, 
+bronchopneumonia, other shadows etc.
+• Sputum/Induced Sputum/Gastric Lavage/ 
+Aspirate /pleural ﬂuid for NAAT 
+ • Smear examination (if NAAT unavailable) 
+ • If facilities exist, send aliquot of sample for 
+culture, if NAAT negative for MTB
+ • Pleural tap**: Gross, Cytology, Biochemistry, 
+NAAT, MGIT/LJ, ZN if NAAT not available
+**If can’t be done at primary level then refer
+  Desirable
+• Chest x-ray of family members
+  Optional (to be done in institutions)
+• CECT scan
+• Pleural Biopsy
+• Image guided (USG/CT) 
+mediastinal LN biopsy
+•  Bronchoscopy & BAL
+ABBREVIATIONS
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+March/2022
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+Chest pain  (speciﬁc to 
+pleural effusion)
+Contact with TB patients in past 
+2 years
+DO NOT DO
+• TST/Mantoux test 
+› Overemphasized, supportive 
+only
+› Not to diagnose TB or to start 
+ATT on basis of +ve TST ONLY
+• Serological tests- IGRA 
+(Quantiferon/Quantiferon-Gold etc)
+• Pleural ﬂuid ADA 
+ Do HIV testing for all cases with TB
+ALGORITHM FOR PEDIATRIC INTRATHORACIC TB  AMONG CHILDREN WITH NO RISK FACTORS FOR DRUG RESISTANCE
+• Persistent Fever ≥2weeks, without  a known cause  and/or
+• Unremitting cough for ≥2weeks  and/or
+• Weight loss  ≥5%; or no weight gain in past 3 months despite adequate nutrition; or 
+failure of nutritional rehabilitation in babies with SAM
+• With or without contact with patient with Pulmonary TB in past 2 years
+  Chest X-ray
+CXR suggestive
+  CXR Non speciﬁc shadows
+  CXR Normal
+Give antibiotics (Amoxyclav  
+or Amoxicillin & avoid 
+quinolones, linezolid)
+Skip if already taken
+  Persistent shadow & 
+symptoms
+• Check  for EPTB
+• Needs detailed 
+investigation for TB/ 
+alternate diagnosis. 
+May need CECT 
+chest / other 
+investigations as per 
+symptoms
+• Consider referral to 
+higher center for 
+further 
+investigations
+Sputum/GA/IS for 
+approved NAAT for 
+MTB
+MTB +ve
+Microbiologically 
+conﬁrmed TB case
+Rif resistance 
++ve follow 
+DRTB pathway
+• Look for signiﬁcantly enlarged peripheral LN & 
+test LN aspirate for MTB
+• Repeat NAAT with good sample/ alternative 
+sample (BAL/aspirate) as per feasibility
+• May seek review from a higher centre
+Rif resistance -ve 
+Give 1st line ATT
+MTB -ve or if repeat 
+test not feasible
+No alternative diagnosis 
+treat as clinically diagnosed 
+probable TB case
+PEDIATRIC TB  FURTHER WORK-UP ALGORITHM UNDER U-DST
+NAAT
+MTB  -ve
+Clinically diagnosed 
+TB case with no risk 
+factors for DRTB
+  MTB +ve
+  Treat with 
+standard 
+regime  
+2HRZE/4RHE
+Add Pyridoxine 
+10 mg/day 
+Rif resistance -ve
+Rif resistance +ve$
+Repeat NAAT
+FL-LPA  
+SL - LPA*
+Reinvestigate  
+for nonresponse 
+including  for 
+DRTB 
+Rif resistance -ve
+H Resistant (inhA and/or 
+KatG mutation)
+Eto resistance (inhA 
+mutation)
+FQ and/or SLI 
+Resistance
+ FL-LPA**
+No response  
+in 4 weeks   
+H Resistant
+Not detected
+Presumed TB 
+cases
+WHEN TO 
+SUSPECT?
+ISONIAZID (H)
+RIFAMPICIN (R)
+PYRAZINAMIDE (Z)
+ETHAMBUTOL (E)
+7-15 mg/kg (maximum dose 300mg/day)
+10-20 mg/kg (maximum dose 600mg/day)
+30-40 mg/kg (maximum 2000mg/day)
+15-25 mg/kg (maximum 1500mg/day)
+TYPE OF PATIENTS
+Microbiologically conﬁrmed RS 
+Pulmonary TB
+2HRZE + 4HRE
+TB TREATMENT 
+REGIMENS
+Clinically diagnosed Pulmonary TB
+Drug sensitive previously treated TB 
+(recurrent, failure, treatment after 
+default)*
+*DR TB algorithm-DST
+WEIGHT 
+BAND
+Number of tablets (dispersible FDCs)
+HRZ
+50/75/15
+Continuation phase
+E
+100
+HR
+50/75
+E
+100
+4-7 kg
+8-11 kg
+12-15 kg
+16-24 kg
+25-29 kg
+30-39 kg
+1
+2
+3
+4
+3 + 1A*
+2 + 2A*
+1
+2
+3
+4
+3 
+2 
+1
+2
+3
+4
+3 + 1A*
+2 + 2A*
+1
+2
+3
+4
+3
+2
+Intensive phase
+• Consider steroids in miliary TB 
+with hypoxia, Endobronchial 
+TB massive bilateral effusion 
+with distress
+• Prednisone dose 2 mg/kg 
+daily or Dexamethasone 0.6 
+mg/kg/day for 4 weeks
+• Reduce dose gradually over 
+next 4 weeks before stopping
+• Pyridoxine 10 mg/day for 6 
+months
+• Nutritional support
+• Treat co-morbid conditions: 
+HIV, SAM
+ABBREVIATIONS
+MONITORING
+  When to assess
+• Within 2 weeks of starting therapy for checking that- correct dose, combination of drugs is 
+being taken, adherence and tolerance to drugs
+• Then every month till completion of treatment
+  What to assess
+• Appropriateness of therapy: 
+• Correct combination, acceptance/tolerance
+• Counsel about need to complete & not miss on doses (Inform, if doses are missed)
+• Response to therapy:
+• Clinical (symptoms, adverse effects, weight, dose revision)
+• X-ray at end of therapy
+• Do X-ray for worsening at any time OR slow resolution OR persistent symptoms at end of IP
+• NAAT is not appropriate follow up tool for monitoring progress of disease
+• Smear examination at end of treatment (to declare outcome)
+• Repeat microbiological test (smear, MGIT, NAAT) at end of IP & at end of therapy, if still 
+symptomatic or any deterioration/failure to respond
+• After treatment completion: follow up patients clinically at end of 6, 12, 18 & 24 months
+*A=Adult FDC (HRZE = 75/150/400/275; HRE = 75/150/275)
+MANAGING TREATMENT INTERRUPTIONS (NON-ADHERENCE)
+Interruption up to 4 weeks
+Resume therapy
+(Restart if missed within 1st 4 weeks)
+Reinvestigate for DRTB
+Rif resistance not detected
+Rif resistance detected
+Treat as MDRTB
+Retreat with 1st line drugs and
+Check for INH resistance and treat 
+• In case interruption happens in CP & on retrieval, the patient has 
+no clinical evidence of active disease & tests for DRTB are 
+negative, the remaining treatment course to be completed
+• Resons for interruption should always be evaluated & addressed 
+in all cases (Address myths/fear or any intolerance)
+Interruption over 4 weeks
+Fibrocavitary shadows 
+Suggestive of TB
+Miliary Shadows 
+Suggestive of TB
+Hilar LN enlargement 
+Suggestive of TB
+Paratracheal LN Suggestive 
+of TB
+Pleural Effusion 
+Pleural ﬂuid for NAAT, 
+cytology, biochemistry 
+& Sputum/GA/IS for 
+NAAT for MTB
+Microbiologically 
+conﬁrmed TB case
+Straw colored, exudative 
+effusion
+MTB -ve
+MTB +ve
+MTB -ve
+MTB 
++ve
+$RR detected in new case with no risk factors for DRTB needs retesting if only 
+MTB detected is very low as it makes Rif resistance detection less reliable
+* SLLPA may be done directly if smear +ve else send for MGIT followed  by  
+SLLPA or  LC DST (Mfx 2.0, Km, Cm, Lzd)
+**LPA may be done directly if smear +ve else send for MGIT followed by  FLPA 
+to evaluate for  H (inhA and/ or KatG mutn) and Eto (inhA) resistance   
+ADA: Adenosine Deaminase
+BAL: Broncho-alveolar lavage
+CBNAAT: Cartidge-based Nucleic Acid 
+Ampliﬁcation test
+CECT: Contrast enhanced CT
+CP: Continuation phase
+CT: Computed tomography
+DRTB: Drug resistant TB
+DST: Drug sensitivity test
+EPTB: Extra-pulmonary TB
+ETO: Ethionamide
+FDC: Fixed dose combination
+FL-LPA: First line - Line probe assay
+FQ: Fluoroquinolones
+GA: Gastric aspirate
+H: Isoniazid
+HIV: Human Immunodeﬁciency virus
+HRZE: Isoniazid; Rifampicin; Pyrazinamide; Ethambutol
+IGRA: Interferon Gamma Release assay
+IS: Induced sputum
+LN: Lymph node
+MAC: Mid Arm Circumference
+MTB: Mycobacterium Tuberculosis
+NAAT: Nucleic acid ampliﬁcation test
+PPD: Puriﬁed Protein Derivative
+RIF: Rifampicin
+SAM: Severe acute malnutrition
+SLI: Second line injectables
+SL-LPA: Second line - Line probe assay
+TST: Tuberculin skin test
+USG: Ultrasonography
+ZN: Ziehl Neelson

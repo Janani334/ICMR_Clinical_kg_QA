@@ -1,0 +1,467 @@
+
+===== PAGE 1 =====
+Standard Treatment Workﬂow (STW)
+ACUTE RHEUMATIC FEVER
+ICD-10-I01.9
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+PATHOPHYSIOLOGY
+CLINICAL PRESENTATION
+DIAGNOSIS BASED ON JONES CRITERIA 
+Rheumatic fever (RF) is an acute, nonsuppurative inﬂammatory disease complicating untreated 
+or partially treated Group A Streptococcus (GAS) pharyngitis
+Carditis (50%) – Most devastating manifestation 
+• Tachycardia
+• Dyspnoea
+• Heart Failure
+• Murmur on auscultation
+Arthritis (80%) – Most common manifestation
+• Multiple joints
+• Migratory – lasts <1 week in a joint
+• Large joints – ankles, knees & wrist
+• Exquisite tenderness with redness & swelling
+• Prompt response to NSAIDs
+• Leaves no deformity
+Chorea (10%) - 2-6 months after streptococcal sore 
+throat
+• Quasipurposive, involuntary movements with 
+emotional lability
+• Best seen in hands, arms, tongue and face 
+• Affects ﬁne motor movement like handwriting
+Erythema marginatum (5%) 
+Transient pink macule with fading centre
+Mostly located on the trunk and limbs
+aLow-risk populations ARF incidence ≤2/ 
+per 100 000 school-aged children or all-age 
+RHD prevalence of ≤1/per 1000 population 
+per year 
+bSubclinical carditis is pathological 
+echocardiographic valvulitis 
+cPolyarthralgia should only be considered 
+as a major manifestation in moderate-to 
+high-risk populations after exclusion of 
+other conditions. Joint manifestations can 
+only be considered in either the major or 
+minor categories but not both in the same 
+patient
+Erythema marginatum and subcutaneous 
+nodules are 'stand-alone major criteria
+Subcutaneous nodules – rare
+Painless, pea-sized, hard nodules
+On extensor surfaces of limbs, skull and back
+Repeated group A 
+Streptococcus infections
+RHD
+Priming of immune response
+Repeated or ongoing infections 
+Risk factors:
+Overcrowding
+Poor orodental & personal hygiene limited 
+access to healthcare
+Susceptible host:
+School going children
+(5-15 years age)
+Precipitating event:
+Group A Streptococcal pharyngitis
+Molecular mimicry between group A 
+Streptococcus antigens and host tissues
+Exaggerated T-cell mediated immune 
+response
+------------------------
+First 
+episode 
+of ARF
+LABORATORY INVESTIGATIONS
+  
+      Essential  
+ 
+   
+        Optional
+1.
+Pediatric autoimmune neuropsychiatric disorders (PANDAS)- 
+autoimmune disorder
+2. Post streptococcal reactive arthritis (PSRA)-                                                 
+small joint arthritis, poor response to NSAIDs
+3. Juvenile rheumatoid arthritis 
+4. Infective endocarditis
+  DIFFERENTIAL DIAGNOSIS
+For all patient populations with evidence of preceding group A streptococcal infection
+Diagnosis: 
+Initial ARF 
+ 
+ 
+ 
+2 major or 1 major plus 2 minor Criteria
+Recurrent ARF  
+ 
+ 
+2 major or 1 major and 2 minor or 3 minor Criteria
+Recurrent ARF in RHD 
+ 
+2 minor (No major criteria needed)
+Criteria
+Major 
+Low-risk populationsa 
+ 
+ 
+       Moderate and high-risk populationsa
+Carditis (Clinical and/or subclinical)b        Carditis (Clinical and/or subclinical)b
+Arthritis (Polyarthritis only) 
+ 
+       Arthritis (Monoarthritis or polyarthritis  
+  
+ 
+ 
+ 
+ 
+ 
+       or polyarthralgia)c
+Chorea  
+ 
+ 
+ 
+ 
+       Chorea
+Erythema marginatum 
+ 
+ 
+       Erythema marginatum
+Subcutaneous nodules 
+ 
+ 
+       Subcutaneous nodules
+Minor
+Polyarthralgiac 
+ 
+ 
+ 
+ 
+Monoarthralgia
+Fever (≥38.5°C) 
+ 
+ 
+ 
+ 
+Fever (≥38°C)
+ESR >60 mm/h and/or CRP ≥3 mg/dL  
+ESR >30 mm/h and/or CRP ≥3 mg/dL
+Prolonged PR on ECG (for age)  
+ 
+Prolonged PR on ECG (for age)
+(unless carditis is a major criterion) 
+ 
+(unless carditis is a major  criterion)
+Essential
+Throat culture or antigen positive for streptococcal sore throat OR elevated ASO titers 
+(>320 U)
+• TLC, DLC
+• ESR, CRP
+• ECG (12 lead)
+• Chest X ray
+• Anti-streptolysin O
+• Echocardiogram
+• Throat swab antigen
+• Throat swab culture
+• Anti DNAse-B
+July/ 2024
+===== PAGE 2 =====
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert 
+opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no 
+indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family 
+Welfare, Government of India.
+Standard Treatment Workﬂow (STW)
+ACUTE RHEUMATIC FEVER
+(Continued)
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+MANAGEMENT
+Category of Patient 
+ 
+ 
+ 
+Duration
+Patients without carditis       5 years after the last ARF episode
+ 
+ 
+ 
+ 
+        or until 21 years age (whichever is 
+ 
+ 
+ 
+ 
+        longer)
+Patients with carditis but      10 years after the last acute episode 
+no RHD  
+ 
+      
+        or until 25 years age (whichever is
+ 
+ 
+ 
+ 
+        longer)
+ 
+ 
+Patients with RHD who         At least until 40 years age         
+have undergone valve          (preferably lifelong)
+surgery (repair or 
+replacement) 
+Anti-inﬂammatory therapy & supportive care
+Clinical Manifestation  
+      
+ 
+ 
+ 
+Treatment Schedule 
+ 
+ 
+ 
+ 
+ 
+ 
+         Duration
+Moderate/Severe carditis     
+Prednisolone 2mg/kg/day once daily (Aspirin while tapering Prednisolone) 
+ 
+      8-12 WKS
+Mild carditis 
+ 
+      
+Aspirin 75-100mg/day divided into 4 doses 
+ 
+ 
+ 
+ 
+ 
+ 
+      2-4 WKS
+Polyarthritis 
+ 
+      
+Aspirin 75-100mg/day divided into 4 doses or Naproxen 10-20mg/kg/day  
+ 
+      2-4 WKS
+Chorea 
+ 
+ 
+      
+Carbamazepine 4-10mg/kg/day or Valproic acid 20-30mg/kg/day or 
+ 
+   Variable depending upon 
+ 
+ 
+ 
+ 
+ 
+Haloperidol 2-6mg/day  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+     the need of the patient 
+ 
+ 
+ 
+Secondary prophylaxis
+ 
+Agent 
+ 
+              Dose 
+ 
+                 Route
+Benzathine penicillin 
+≤27kg 6,00,000U  
+       Intramuscular 
+(Penicillin G) 
+   
+>27kg 12,00,000U
+ 
+ 
+ 
+ 
+ 
+    
+ 
+ 
+ 
+ 
+ 
+ 
+or 
+ 
+Phenoxymethyl 
+ 
+250mg twice daily  
+    
+     Oral
+penicillin(penicillin V)
+For individuals allergic to penicillin
+Erythromycin 
+ 
+250mg twice daily           
+    Oral
+ABBREVATIONS
+REFERENCES
+Primary prophylaxis
+Conﬁrmed diagnosis of Acute Rheumatic Fever
+ARF: Acute Rheumatic Fever
+ASO: Antistreptolysin O
+CRP: C-reactive protein
+DLC: Differential Leukocyte Count
+ECG: Electrocardiogram
+ESR: Erythrocyte Sedimentation Rate
+NSAIDs: Non-Steroidal Anti-Inﬂammatory Drugs 
+PANDAS: Pediatric Autoimmune Neuropsychiatric 
+Disorders Associated with Streptococcal Infections
+RHD: Rheumatic Heart Disease
+TLC: Total Leukocyte Count
+1.
+Gewitz MH, Baltimore RS, Tani LY, Sable CA, Shulman ST, Carapetis J, Remenyi B, Taubert KA, Bolger AF, Beerman L, Mayosi BM, Beaton A, Pandian NG, Kaplan EL; 
+American Heart Association Committee on Rheumatic Fever, Endocarditis, and Kawasaki Disease of the Council on Cardiovascular Disease in the Young. Revision of the 
+Jones Criteria for the diagnosis of acute rheumatic fever in the era of Doppler echocardiography: a scientiﬁc statement from the American Heart Association. Circulation. 
+2015 May 19;131(20):1806-18. doi: 10.1161/CIR.0000000000000205. Epub 2015 Apr 23. Erratum in: Circulation. 2020 Jul 28;142(4):e65. PMID: 25908771.
+2.
+Kumar RK, Antunes MJ, Beaton A, Mirabel M, Nkomo VT, Okello E, Regmi PR, Reményi B, Sliwa-Hähnle K, Zühlke LJ, Sable C; American Heart Association Council on 
+Lifelong Congenital Heart Disease and Heart Health in the Young; Council on Cardiovascular and Stroke Nursing; and Council on Clinical Cardiology. Contemporary 
+Diagnosis and Management of Rheumatic Heart Disease: Implications for Closing the Gap: A Scientiﬁc Statement From the American Heart Association. Circulation. 2020 
+Nov 17;142(20):e337-e357. doi: 10.1161/CIR.0000000000000921. Epub 2020 Oct 19. Erratum in: Circulation. 2021 Jun 8;143(23):e1025-e1026. PMID: 33073615.
+3.
+Handbook on prevention and control of rheumatic fever and rheumatic heart diseases. Directorate General of Health Services. Government of India 2015. accessed online 
+on July 18, 2023.
+Primary manifestation (monitor for carditis in all patients)
+Polyarthritis 
+Monoarthritis
+(in moderate - high risk populations)
+Chorea
+Carditis
+Check for 
+carditis
+Check for 
+carditis
+Start NSAIDS or 
+Salicylates
+Response to 
+treatment
+Taper dose
+Yes
+Continue for 2-4 weeks 
+No
+Sedatives, 
+Haloperidol
+Monitor for activity 
+rebound
+Moderate/severe 
+(heart failure)
+Prednisolone 8-12 
+weeks 
+Heart failure treatment 
+(bed rest, diuretics, 
+digoxin vasodilators, etc)
+Response to 
+treatment?
+Monitor for
+activity rebound 
+Monitor for activity rebound
+Secondary prophylaxis
+Yes
+Refer to ARF/RHD expert
+Subclinical/Mild
+Salycilates 4-6 
+weeks
+Taper doses
+ 
+ 
+Agent 
+ 
+ 
+ 
+ 
+ 
+ 
+Dose  
+ 
+ 
+ 
+     
+ 
+ 
+ 
+        Duration
+Benzathine penicillin (Penicillin G)  
+≤27kg 6,00,000U   
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+Once
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+>27kg 12,00,000U
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+or 
+ 
+Phenoxymethyl penicillin(Penicillin V) 
+≤27kg 250mg/dose 
+ 
+ 
+ 
+ 
+ 
+ 
+      
+ 
+ 
+10 days
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+<27kg 500mg/dose
+For individuals allergic to penicillin 
+Amoxicillin   
+ 
+ 
+ 
+ 
+25-50mg/kg/day divided into  3 doses (maximum 1g/day) 
+ 
+ 
+    
+10 days
+Erythromycin  
+ 
+ 
+ 
+ 
+20-40mg/kg/day divided into 2-4 doses (maximum 1g/day)
+Primary prophylaxis (to Eradicate streptococcus)
+      INJECTABLE PENICILLIN IS SAFE; ALLERGY IS UNCOMMON
+July/ 2024

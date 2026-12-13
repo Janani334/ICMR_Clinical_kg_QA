@@ -1,0 +1,127 @@
+
+===== PAGE 1 =====
+Standard Treatment Workﬂow (STW) for the Management of
+ADULT PLEURAL TUBERCULOSIS
+ICD-10-A15.6
+WHEN TO 
+SUSPECT?
+HISTORY
+• Fever
+• Pleuritic chest pain
+• Cough
+• Breathlessness
+• Anorexia
+• Weight loss
+• History of TB contact
+EXAMINATION
+• Dullness to percussion 
+• Decreased/absent 
+breath sound
+ESSENTIAL
+• CXR (to conﬁrm pleural 
+effusion)
+• Sputum for AFB/NAAT
+• Refer immediately for pleural 
+tap
+• Thoracentesis 
+(ultrasound-assisted)
+• Pleural ﬂuid analysis : 
+› Cell count (total and differential)
+› Protein
+› Glucose
+› Gram stain
+› Bacterial cultures
+› Stain for acid-fast bacilli
+› Adenosine deaminase (ADA)
+› NAAT
+› Cytology evaluation
+ABBREVIATIONS
+MANAGEMENT
+INVESTIGATIONS
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+March/ 2022
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+DIAGNOSTIC
+DESIRABLE
+• CT chest (before 
+pleural biopsy)
+• Pleural biopsy 
+(image-guided/thorac
+oscopic) (If diagnosis 
+is uncertain)
+• Histopathology 
+• MGIT
+Pleural effusion
+Yes
+Sputum examination and 
+thoracentesis
+Alternate etiology: 
+transudative, exudative 
+(bacterial, malignancy)
+Treat accordingly
+Sputum or pleural ﬂuid 
+positive for AFB or NAAT
+Pleural ﬂuid ADA
+40-69 U/L
+< 40 U/L
+≥70 U/L
+Pleural biopsy
+Treat based on results of 
+biopsy and microbiological 
+examination
+Age <40 years, fever, non-smoker, 
+alternate etiology unlikely
+Initiate empiric anti-TB therapy
+If no response in 4 weeks
+Initiate empiric anti-TB 
+therapy
+Start anti-TB treatment
+No
+No
+Yes
+TREATMENT AND RESPONSE
+• As per NTEP
+• Therapeutic pleural tap can be done under 
+ultrasound assistance if the effusion is large, and 
+the patient is breathless
+WHEN TO REFER?
+• Facility for ultrasound assistance is not available
+• Diagnosis is not established after thoracentesis and 
+facilities for pleural biopsy is not available
+• Drug-resistant TB is detected: according to NTEP
+• Worsening pleural effusion on follow up
+FOLLOW UP
+• Most patients who respond to treatment will have 
+improvement in their general condition by 2 
+weeks, and signiﬁcant improvement in pleural 
+effusion by 4-8 weeks 
+• Disappearance of constitutional symptoms with 
+decrease in pleural effusion suggests 
+responsiveness to treatment
+• Increase in pleural effusion can suggest 
+› Paradoxical reaction or 
+› Drug-resistant TB or
+› Alternative etiology
+• A follow up CXR at 4-8 weeks after starting ATT is 
+useful to assess progress
+      REFERENCES
+1. National TB Elimination Programme, Central TB Division. Training modules for Programme Managers & Medical Oﬃcers. Ministry of Health & Family Welfare, Government of India  
+https://tbcindia.gov.in/index1.php?lang=1&level=1&sublinkid=5465&lid=3540  Last access on 11 March, 2022.
+2. Guidelines for programmatic management of drug resistant tuberculosis in India March 2021.  National TB Elimination Programme, Central TB Division, Ministry of Health & Family Welfare, 
+Government of India. https://tbcindia.gov.in/showﬁle.php?lid=3590 Last access on 11 March, 2022.
+3. Sharma SK, Ryan H, Khaparde S, et al. Index-TB guidelines: Guidelines on extrapulmonary tuberculosis for India. Indian J Med Res. 2017;145(4):448-463. doi:10.4103/ijmr.IJMR_1950_16
+4. Lo Cascio CM, Kaul V, Dhooria S, Agrawal A, Chaddha U. Diagnosis of tuberculous pleural eﬀusions: A review. Respir Med. 2021;188:106607. doi:10.1016/j.rmed.2021.106607.
+5. Light RW. Update on tuberculous pleural eﬀusion. Respirology. 2010 Apr;15(3):451-8. doi: 10.1111/j.1440-1843.2010.01723.x.
+AFB: Acid-fast Bacilli
+CT: Computed Tomography
+CXR: Chest Radiograph
+MGIT: Mycobacterial Growth Indicator Tube
+NAAT: Nucleic Acid Ampliﬁcation Test
+NTEP: National Tuberculosis Elimination Programme
+TB: Tuberculosis
+ATT: Anti Tubercular Treatment
+ADA: Adenosine Deaminase

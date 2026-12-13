@@ -1,0 +1,177 @@
+
+===== PAGE 1 =====
+Standard Treatment Workﬂow (STW)
+NEONATAL JAUNDICE IN INFANTS ≥ 35 WEEKS
+ICD-10-P59.9
+Examine the baby in bright 
+natural/ white ﬂuorescent light
+Make sure the baby is naked and 
+no yellow/ off white background
+• Gestation < 38 weeks
+• Previous sibling requiring treatment for 
+jaundice
+• Blood group incompatibility (ABO/Rh)
+• High prevalence of G6PD deﬁciency
+• Exclusively breast fed baby with weight loss 
+>3% per day; or >10% cumulative
+• Total serum bilirubin (TSB) / Transcutaneous 
+bilirubin (TcB) value in the high/ 
+high-intermediate risk zone
+SERIOUS JAUNDICE
+• Visible jaundice in ﬁrst 24 hrs OR
+• Yellow palms and soles anytime OR
+• Signs of acute bilirubin 
+encephalopathy (ABE) like poor 
+suck/feeding, lethargy, hypotonia OR
+• Abnormal posturing such as arching, 
+retrocollis, opisthotonus, convulsion, 
+fever, high pitched cry
+Clinical 
+examination 
+every 12 hrs 
+during the 
+initial 3 to 5 
+days of life; 
+use TcB if 
+available
+Does the infant have serious jaundice?
+YES
+YES
+NO
+NO
+NO
+MANAGEMENT
+Start Intensive Phototherapy
+• Document serum bilirubin simultaneously
+• Prepare for exchange blood transfusion (EBT) if signs of ABE 
+are present
+As per TSB, determine if baby requires 
+phototherapy/ EBT if TSB at/more than cut-off?
+Stop phototherapy
+Continue visual 
+assessment/TcB
+(if available) every 12 to 
+24 hrs till discharge
+LOOK FOR THESE RISK FACTORS
+Approach to 
+neonatal 
+jaundice
+VISUAL ASSESMENT
+APPROX SERUM BILIRUBIN
+KRAMER ZONES
+Face and neck
+4 to 6 mg/dL
+8 to 10 mg/dL
+12 to 14 mg/dL
+15 to 18 mg/dL
+>15 to 20 mg/dL
+Chest and upper abdomen
+Lower abdomen and thighs
+Legs and arms/ forearms
+Palms and soles
+ABBREVIATIONS
+REFERENCES 
+· Reinforce breastfeeding at 
+discharge
+· If discharged before 72 hrs; 
+follow up at 48 to 72 hrs 
+after discharge
+DISCHARGE ADVICE
+ASSESSMENT OF SEVERITY OF JAUNDICE
+ASSESS IF
+THE BABY 
+HAS 
+SERIOUS 
+JAUNDICE*?
+ENSURING OPTIMAL PHOTOTHERAPY
+· Keep the baby naked (only small nappy to cover the genitalia 
+  and eye covers)
+· Place the baby close to the lights
+· Phototherapy can be interrupted for feeding & clinical procedures
+· Encourage frequent breastfeeding
+· Monitor temperature regularly
+· Maintain equipment as per manufacturer’s instructions
+• Frequency of  repeat TSB measurement depends on cause, 
+severity, age and gestation
+• Hemolytic jaundice : 6 to 8 hourly during initial 24 to 48 hrs
+• Non-hemolytic jaundice : 12-24 hourly
+ENSURING OPTIMAL EXCHANGE 
+BLOOD TRANSFUSION (EBT)
+· Immediate EBT is 
+recommended if infant shows 
+signs of ABE or if TSB is above 
+the recommended age and risk 
+speciﬁc cut off
+· Exchange volume = Twice the 
+estimated blood volume of 
+80-100 mL/kg
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and 
+are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by 
+the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.
+©Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+July/ 2020
+1
+2
+3
+4
+5
+Encourage frequent breastfeeding
+Avoid exposure to naphthalene balls
+Complete evaluation of newborn is important to 
+evaluate for risk factors and underlying causes
+Do pre-discharge risk assessment
+Sunlight should not be used for treatment of hyperbilirubinemia
+Do not rely on visual assessment/ TcB while the baby is under phototherapy
+Do not give phenobarbitone for treatment of hyperbilirubinemia
+Do not stop breastfeeding
+SOME IMPORTANT DO’S
+SOME IMPORTANT DON’TS 
+Does the infant require TSB measurement ? 
+• Jaundice in ﬁrst 24 hrs ?
+• Beyond 24 hrs: more than 12-14 mg/dL 
+on visual assessment / TcB or near PT 
+cut-off ?
+• Unsure about visual assessment ?
+Stop phototherapy
+TSB falls below 13-14 mg/dL or 2 mg/dL below cut-off
+Examine blanched skin
+Assess severity of jaundice
+ABE: Acute bilirubin encephalopathy 
+ 
+EBT: Exchange blood transfusion 
+ 
+ 
+ 
+TcB: Transcutaneous bilirubin 
+DCT: Direct coombs test  
+ 
+ 
+ 
+G6PD: Glucose-6-phosphate dehydrogenase 
+ 
+TSB: Total serum bilirubin
+      HYPERBILIRUBINEMIA IS A PREVENTABLE CAUSE OF BRAIN DAMAGE 
+YES
+1
+2
+3
+4
+4
+4
+4
+5
+5
+5
+5
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+1. Screening, Prevention and Management of Neonatal Hyperbilirubinemia. Clinical Practice Guidelines. National Neonatology Forum India 2020. 
+www.nnfi.org/cpg
+2.Management of hyperbilirubinemia  in the newborn infant 35 or more weeks of gestation. American Academy of Pediatrics Practice Guidelines . 
+www.cdc.gov
+Investigation:
+· Blood type and DCT (if mother is 'O' or Rh -ve
+· G6PD status 
+· Peipheral smear and reticulocyte count
+Continue phototherapy/prepare for 
+EBT and determine the cause

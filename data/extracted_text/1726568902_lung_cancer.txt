@@ -1,0 +1,211 @@
+
+===== PAGE 1 =====
+Standard Treatment Workﬂow (STW)
+LUNG CANCER
+ICD-10-C34.90
+PATHOLOGY ASSESSMENT
+  Biopsy/ cell block/ smear  
+• Histopathology
+  adenocarcinoma, squamous
+  carcinoma, poorly differentiated
+  carcinoma, small cell carcinoma
+• Immunohistochemistry
+  TTF 1, p40, synaptophysin/ 
+  chromogranin
+• Preserve tissue for molecular
+  analysis
+  Molecular tests for
+  adenocarcinoma: EGFR, ALK,
+  ROS-1
+         
+    
+• Symptomatic & supportive care
+• Refer to oncology centre
+• Palliative chemotherapy (platinum doublet
+in ﬁt patients, single agent chemotherapy 
+for PS 2)
+• Oral TKI if target mutation detected
+• Immunotherapy may be an option in  
+  some patients
+NON SMALL CELL LUNG CARCINOMA
+      Do CECT thorax and abdomen 
+• Non metastatic disease: T1-4, N0-3
+      • Metastatic work up: PET CT and MRI brain
+• Metastatic disease: Any T, any N, M1
+SMALL CELL LUNG CARCINOMA
+• Metastatic disease Any T, any N, M1  
+• Non metastatic disease T1-4, N0-3, M0 
+Do CECT thorax and abdomen 
+• Prophylactic cranial irradiation
+• Symptomatic & supportive care
+• Palliative chemotherapy 
+  carboplatin + etoposide
+      
+Clinical examination:
+• Palpable lymph nodes 
+• Chest wall tenderness
+• Skeletal tenderness
+• Pleural effusion          
+IMPORTANT ASSESSMENT PARAMETERS
+PRESENTATION
+Age and
+comorbidities 
+Performance
+status  
+INITIAL EVALUATION
+WHEN TO
+ SUSPECT 
+Pulmonary
+function
+CXR
+Sputum cytology 
+Pulmonary reserve: 
+• Effort tolerance
+• Walk test
+• Pulmonary
+  function tests (PFT)     
+• Cough
+• Chest pain
+• Hemoptysis
+• Hoarseness
+• Breathlessness
+• Non resolving pneumonia
+• Mass lesion
+• Symptoms persist even 
+  after treating pneumonia 
+• Pleural ﬂuid cytology 
+• Pleural biopsy (image guidance if available)
+• Cervical lymph node aspiration cytology / biopsy  
+  ADVANCED DISEASE
+DIAGNOSTIC
+CONFIRMATON 
+All lung shadows are not tuberculosis ! Obtain diagnostic investigations before starting empirical ATT !
+MANAGEMENT OF NSCLC
+ABBREVIATIONS
+METASTATIC WORKUP* PET-CT SCAN AND MRI BRAIN
+      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES.
+Early localized : T1-3, N0-2
+Locoregionally advanced : T4, N3
+Metastatic disease. any T, any N, M1
+Concurrent CT+ RT
+Brain/ symptomatic
+bone metastases 
+Other visceral 
+metastases
+EBUS/ EUS ± mediastinoscopy 
+Unﬁt or patient
+refuses surgery
+Pallative radiation;
+Bisphosphonates for bone
+metastases  
+Histology
+Oral TKI or 
+platinum doublet 
+chemotherapy
+Platinum doublet 
+chemotherapy or 
+chemoimmunotherapy
+Non- Squamous
+Squamous carcinoma
+Mutation +ve
+Mutation -ve
+Driver mutation test 
+Platinum doublet 
+chemotherapy or 
+chemoimmunotherapy
+SBRT/ RFA
+T1-2, N0-2
+<N2
+N2
+N3
+Lung resection- lobectomy
+with SMLND
+NACT
+EGFR/ ALK testing/  ROS-1/ NGS Platform
+EGFR +ve
+ALK +ve/
+ROS-1 
+EGFR/ ALK
+-ve/ ROS-1 
+If operated without
+NACT Stage II and III A,
+T>4 cm: 
+• Adjuvant RT for positive 
+  cut margins & pN2
+• Adjuvant chemotherapy
+• Consider Osimertitinib if 
+  EGFR mutation+ 
+Oral TKI
+Oral TKI
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and 
+are based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by 
+the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.
+©Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+AVAILABLE TREATMENT OPTIONS
+• Radiotherapy
+• Pain management
+    • Opioids: morphine, tramadol, oxycodone
+    • Paracetamol, nonsteroidal anti-inﬂammatory drugs
+• Cough suppressants
+• Treatment of chronic obstructive pulmonary disease
+•  Treatment of anemia, anorexia, electrolyte abnormalities  
+PALLIATIVE CARE
+• Chemotherapy doublet:
+    • Carboplatin or cisplatin with pemetrexed or  paclitaxel or gemcitabine or  
+      etoposide
+• EGFR mutation positive: geﬁtinib, afatinib, osimertinib, erlotinib, dacomitinib
+• Immune checkpoint inhibitors: nivolumab, atezolizumab, 
+  pembrolizumab, ipilimumab 
+ALK: Anaplastic lymphoma kinase 
+ 
+ 
+EBUS: Endobronchial ultrasound  
+ 
+PFT: Pulmonary function test 
+SMLND: Systematic lymph node dissection  
+ATT: Anti tubercular therapy 
+ 
+ 
+EGFR: Epidermal growth factor receptor 
+ 
+pN2: Pathological node 
+ 
+T, N, M: Tumour (T), Nodes (N), and Metastases (M) 
+CECT: Contrast-enhanced computed tomography 
+NACT: Neoadjuvant chemotherapy  
+ 
+RFA: Radiofrequency ablation 
+TKI: Tyrosine kinase inhibitors 
+ 
+COPD: Chronic obstructive pulmonary disease 
+NGS: Next generation sequencing  
+ 
+ROS: Ros proto-oncogene 1 
+ 
+CT: Computed tomography  
+ 
+ 
+NSCLC: Non-small cell lung cancer  
+ 
+RT: Radiotherapy  
+ 
+CXR: Chest X Ray  
+ 
+ 
+ 
+PET CT: Positron emission tomography 
+ 
+SBRT: Stereotactic body radiotherapy
+ LIMITED DISEASE 
+• CECT thorax and upper abdomen
+• Obtain tissue for diagnosis 
+percutaneously by image guidance or 
+by bronchoscopy    
+Evaluation and management by multidisciplinary team (MDT) of oncology experts
+• Metastatic work up: PET CT &
+  MRI brain 
+• Consider surgery for T1-2, N0
+• Concurrent CT + RT
+July/ 2020
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India

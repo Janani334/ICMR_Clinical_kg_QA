@@ -1,0 +1,141 @@
+
+===== PAGE 1 =====
+TIMELY CORRECTION OF SHUNT LESION ENABLES NEAR NORMAL QUALITY OF LIFE 
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert 
+opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the treating physician. There will be no 
+indemnity for direct or indirect consequences. Kindly visit the website of ICMR for more information: (icmr.gov.in) for more information. ©Indian Council of Medical Research, Ministry of Health & Family 
+Welfare, Government of India.
+Standard Treatment Workﬂow (STW)
+LEFT TO RIGHT SHUNT LESIONS
+ICD-10-Q21.8
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+INTRODUCTION  
+REFERENCES
+• Most common type of congenital heart 
+defects
+• One of the common causes of infant 
+morbidity and mortality
+• Majority of the lesions are easily 
+correctable if detected on time
+WHEN TO SUSPECT?
+1. Failure to thrive (weight less than 3rd
+centile for age, drop in weight by 
+more than 2 major centile lines)
+2. Feeding difﬁculty (suck-rest-suck 
+cycle) with forehead sweating (cold 
+sweats)
+3. Repeated chest infections/one life 
+threatening infection 
+4. Baseline tachypnea with subcostal 
+and intercostal retractions:                                     
+• Rate > 60/min in less than 1 year old          
+• Rate > 50/min between 1-2 year old
+5. Tachycardia:                                                        
+• Rate > 160/min in less than 1 year old                                                               
+• Rate >140/min between 1-2 year old
+6. Bounding (high volume) pulse (in 
+PDA and APW)
+7. Precordial bulge with active 
+precordium
+8. Loud second heart sound, gallop 
+rhythm, ejection systolic murmur, 
+mid-diastolic murmur (Large shunts 
+may not have loud murmurs)
+9. Hepatomegaly
+10.Dysmorphic features: Down 
+syndrome are known to be 
+associated with Atrioventricular 
+septal defect(AVSD)
+11. Abnormal peripheral pulses 
+especially feeble lower limb pulses
+INVESTIGATIONS
+  Essential
+•
+X-ray Chest, Echo
+•
+ECG - To watch for unexpected abnormal axis, rate, rhythm and QRS complex
+•
+CBC, Electrolytes - Depending on clinical conditions and speciﬁc clinical circumstances 
+Timely referral to higher centre with 
+pediatric cardiac facility
+• Shunt lesions are conﬁrmed by 
+echocardiography 
+• Large post tricuspid shunts require early 
+referral
+Drugs
+• Furosemide: 1-2 mg/kg/dose twice or thrice 
+daily (reduce or temporarily stop during 
+diarrhea or vomiting). Oral suspension 
+contains 10 mg/ml. So can be given as 0.1 
+ml/kg/dose twice or thrice daily
+• Add Spironolactone if Furosemide is 
+administered more frequently than once daily 
+• Digoxin: 5 microgram/kg/dose twice daily. Oral 
+preparation contains 50 microgram/ml. So 
+can be given as 0.1 ml/kg/dose twice daily
+General Advice
+• Educating parents about importance of 
+maintaining hygiene to prevent infections
+• Promoting breastfeeding if tolerated. If 
+breastfeeding is difﬁcult then teach 
+gavage/spoon feeding, preferably with 
+expressed breast milk
+• Use top milk in case of reduced breastmilk 
+output. Average volume intake should be 
+approximately 120 mL/kg/day
+• Include energy dense weaning foods in those 
+beyond 6 months of age
+• Continue vaccination as per Indian Academy 
+of Pediatrics (IAP) schedule
+• Vitamin D3, calcium and iron 
+supplementation to be continued as per IAP 
+recommendations and clinical requirement
+• Pre-tricuspid shunts:
+◦Atrial septal defect (ASD): Usually 
+asymptomatic. Presents 
+commonly as incidentally 
+detected murmur
+• Post-tricuspid shunts:
+◦Ventricular septal defect (VSD)
+◦Patent ductus arteriosus (PDA)
+◦Aorto-pulmonary window (APW)
+Large post-tricuspid shunts present 
+early (usually by 1.5-2 months of age) 
+with signs of cardiac failure like 
+feeding and breathing difﬁculty 
+along with failure to thrive
+• Left to right shunt lesions lead to 
+passage of oxygenated blood from left 
+side of heart to right side and into the 
+lungs
+• As a result there is increased ﬂow to the 
+lungs and over circulation of blood 
+within the lungs and left side of the 
+heart
+• Majority of symptoms of shunt lesions 
+are due to this over circulation
+Cardiomegaly & increased 
+vascular markings in 
+shunt lesion
+12-lead ECG showing left axis deviation in a patient with AV septal defect
+PHYSIOLOGY
+COMMON LEFT TO RIGHT SHUNT LESIONS
+MANAGEMENT
+Harrison sulcus
+Precordial bulge (left side)
+1.
+Khadilkar V, Yadav S, Agrawal K, Tamboli S, et al. Revised IAP Growth Charts for Height, Weight and Body Mass Index for 5 to 18-year-old Indian Children. Indian 
+Pediatr 2015;52: 47-55
+2.
+Saxena A, Relan J, Agarwal R, Awasthy N, Azad S, Chakrabarty M, Dagar KS, Devagourou V, Dharan BS, Gupta SK, Iyer KS, Jayranganath M, Joshi R, Kannan B, 
+Katewa A, Kohli V, Kothari SS, Krishnamoorthy KM, Kulkarni S, Kumar RM, Kumar RK, Maheshwari S, Manohar K, Marwah A, Mishra S, Mohanty SR, Murthy KS, 
+Rao KN, Suresh PV, Radhakrishnan S, Rajashekar P, Ramakrishnan S, Rao N, Rao SG, Chinnaswamy Reddy HM, Sharma R, Shivaprakash K, Subramanyan R, 
+Kumar RS, Talwar S, Tomar M, Verma S, Vijaykumar R. Indian guidelines for indications and timing of intervention for common congenital heart diseases: 
+Revised and updated consensus statement of the Working group on management of congenital heart diseases. Ann Pediatr Cardiol. 2019 
+Sep-Dec;12(3):254-286. doi: 10.4103/apc.APC_32_19. PMID: 31516283; PMCID: PMC6716301.
+3.
+Kumar RK, Prabhu S, Jain S, Venkatesh S, Ahmed Z. IAP Speciality series on Pediatric Cardiology. Jaypee Publishers, 2022, 3rd Ed: 267-320 
+July/ 2024
+Ventricular Septal Defect 
+Patent Ductus Arteriosus

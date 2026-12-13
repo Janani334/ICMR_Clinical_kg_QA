@@ -1,0 +1,206 @@
+{
+  "source_pdf": "1725952346_neurology_acute_paralysis.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nStandard Treatment Workﬂow (STW) for the \nAPPROACH TO ACUTE PARALYSIS\nICD 10 G82, G83\nPRESENTATION WITH ACUTE ONSET (WITHIN HOURS TO DAYS) PARAPLEGIA OR QUADRIPLEGIA              \nAre There Any Signs Of Upper Motor Neuron (UMN) \nInvolvement?\n• Brisk reﬂexes\n• Extensor plantar \n• Increased tone \n• Sensory level \n• Bladder or bowel incontinence\nNO\nYES\n Is the weakness predominantly \nproximal or distal?\n  Likely to be : \n∙ Acute myelopathy like \ntuberculosis\n∙ Trauma\n∙ Tumor \n∙ Transverse myelitis \n∙ Epidural abscess\n∙ Spinal cord stroke\n      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES\n    Likely to be : \n  • Guillain Barre Syndrome (GBS) or \n  • Hypokalemic periodic paralysis.\n \n  Presence of Lower Motor Neuron \n(LMN) signs like wasting, absent \nreﬂexes and sensory impairment  \nWEAKNESS \nPROXIMAL\nWEAKNESS \nDISTAL\n• Transfer/ refer to nearest district \nhospital/ medical college with \nNCS and EMG facilities.\n• CSF for cells and biochemistry\n• Treatment as per diagnosis\n• After treatment follow up at CHC \nfor medications and \nrehabilitation\n MANAGEMENT\nREFLEXES \nABSENT\nREFLEXES \nPRESENT\n• Check pulse BP and respiration\n• Check serum K+ levels\n• Intubate if unable to complete \nsentences, single breath count low \nand breath holding time low and \nchest expansion poor\n• Transfer/ refer to nearest District \nHospital/ medical college with \nfacility for doing plasma exchange \nor giving IVIg and presence of \nventilator.\n• After treatment follow up at CHC \nfor medications and rehabilitation\nMANAGEMENT\n• Check pulse, BP and respiration\n• If retention of urine present \nthen catheterize\n• Transfer/ refer to nearest district \nhospital/ medical college with \nMRI facility\n• Treatment will depend on MRI \nand other investigation\n• After treatment follow up at \nCHC for medications and \nrehabilitation\nMANAGEMENT\nIf the weakness is fatigable \nor \nIf extra ocular movements are \naffected\n• Check pulse, BP and respiration\n• Intubate if unable to complete \nsentences, single breath count low \nand breath holding time low and \nchest expansion poor\n• Transfer/ refer to nearest district \nhospital/ medical college with \nfacility for doing NCS, plasma \nexchange or giving IVIg and \npresence of ventilator.\n• After treatment follow up at CHC for \nmedications and rehabilitation \nMANAGEMENT\nIf no sensory impairment and \nnormal extra ocular movements \n  Likely to be :\n• Myopathy (eg polymyositis)\nMANAGEMENT\n• Check pulse, BP and respiration\n• Check serum electrolytes, creatine \nkinase\n• Transfer/ refer to nearest district \nhospital/ medical college with \nfacility for NCS & EMG\n• After treatment follow up at CHC \nfor medications and rehabilitation \n  Likely to be : \n• Myasthenia gravis or \n• Snake bite\n  Likely to be :\n  Acute onset peripheral neuropathy \n(due to toxin/drug)\nADMISSION CRITERIA \n• Any progressive weakness\n• Unable to walk\n• Unable to swallow or choking while drinking \nwater\n• Evidence of respiratory distress like unable \nto complete sentences, falling serial single \nbreath count, respiratory rate >20 or SaO2 \nlevels < 95%\n• Persistent tachycardia >100\n• Fever\n• Bowel and bladder involvement\nDISCHARGE CRITERIA \n• Cause of acute paralysis established\n• Progression of weakness has stopped\n• Able to breathe on his own\n• If present care of tracheostomy taught to \ncare giver\n• If not swallowing- Ryles tube in place and \ncare giver has been taught feeding\n• Care of urinary catheter and constant \nturning taught to the patient\n• Caregiver trained for physiotherapy at \nhome\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nOctober/ 2019\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are \nbased on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the \ntreating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.\n© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nstw.icmr.org.in",
+      "extraction": {
+        "disease_name": "Acute Paralysis",
+        "specialty": "Neurology",
+        "icd_codes": [
+          "G82",
+          "G83"
+        ],
+        "symptoms": [
+          "Paraplegia or quadriplegia",
+          "Bladder or bowel incontinence",
+          "Sensory impairment",
+          "Choking while drinking water"
+        ],
+        "signs": [
+          "Brisk reflexes",
+          "Extensor plantar",
+          "Increased tone",
+          "Sensory level",
+          "Wasting",
+          "Absent reflexes",
+          "Retention of urine",
+          "Fatigable weakness",
+          "Extra ocular movements are affected",
+          "Respiratory distress",
+          "Persistent tachycardia >100",
+          "Fever"
+        ],
+        "risk_factors": [],
+        "investigations": [
+          {
+            "name": "NCS and EMG facilities",
+            "purpose": "Diagnosis",
+            "care_level": ""
+          },
+          {
+            "name": "CSF for cells and biochemistry",
+            "purpose": "Diagnosis",
+            "care_level": ""
+          },
+          {
+            "name": "Serum K+ levels",
+            "purpose": "Check K+ levels",
+            "care_level": ""
+          },
+          {
+            "name": "MRI facility",
+            "purpose": "Diagnosis",
+            "care_level": ""
+          },
+          {
+            "name": "Serum electrolytes, creatine kinase",
+            "purpose": "Diagnosis",
+            "care_level": ""
+          }
+        ],
+        "drugs": [],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Check pulse BP and respiration",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Check serum K+ levels",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Intubate if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Transfer/ refer to nearest District Hospital/ medical college with facility for doing plasma exchange or giving IVIg and presence of ventilator.",
+            "care_level": ""
+          },
+          {
+            "order": 5,
+            "action": "After treatment follow up at CHC for medications and rehabilitation",
+            "care_level": ""
+          },
+          {
+            "order": 6,
+            "action": "Check pulse, BP and respiration",
+            "care_level": ""
+          },
+          {
+            "order": 7,
+            "action": "If retention of urine present then catheterize",
+            "care_level": ""
+          },
+          {
+            "order": 8,
+            "action": "Transfer/ refer to nearest district hospital/ medical college with MRI facility",
+            "care_level": ""
+          },
+          {
+            "order": 9,
+            "action": "Treatment will depend on MRI and other investigation",
+            "care_level": ""
+          },
+          {
+            "order": 10,
+            "action": "After treatment follow up at CHC for medications and rehabilitation",
+            "care_level": ""
+          },
+          {
+            "order": 11,
+            "action": "Check pulse, BP and respiration",
+            "care_level": ""
+          },
+          {
+            "order": 12,
+            "action": "Intubate if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor",
+            "care_level": ""
+          },
+          {
+            "order": 13,
+            "action": "Transfer/ refer to nearest district hospital/ medical college with facility for doing NCS, plasma exchange or giving IVIg and presence of ventilator.",
+            "care_level": ""
+          },
+          {
+            "order": 14,
+            "action": "After treatment follow up at CHC for medications and rehabilitation",
+            "care_level": ""
+          },
+          {
+            "order": 15,
+            "action": "Check pulse, BP and respiration",
+            "care_level": ""
+          },
+          {
+            "order": 16,
+            "action": "Check serum electrolytes, creatine kinase",
+            "care_level": ""
+          },
+          {
+            "order": 17,
+            "action": "Transfer/ refer to nearest district hospital/ medical college with facility for NCS & EMG",
+            "care_level": ""
+          },
+          {
+            "order": 18,
+            "action": "After treatment follow up at CHC for medications and rehabilitation",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "Transfer/ refer to nearest district hospital/ medical college with NCS and EMG facilities.",
+          "Transfer/ refer to nearest District Hospital/ medical college with facility for doing plasma exchange or giving IVIg and presence of ventilator.",
+          "Transfer/ refer to nearest district hospital/ medical college with MRI facility",
+          "Transfer/ refer to nearest district hospital/ medical college with facility for doing NCS, plasma exchange or giving IVIg and presence of ventilator.",
+          "Transfer/ refer to nearest district hospital/ medical college with facility for NCS & EMG"
+        ],
+        "red_flags": [
+          "Any progressive weakness",
+          "Unable to walk",
+          "Unable to swallow or choking while drinking water",
+          "Evidence of respiratory distress like unable to complete sentences, falling serial single breath count, respiratory rate >20 or SaO2 levels < 95%",
+          "Persistent tachycardia >100",
+          "Fever",
+          "Bowel and bladder involvement"
+        ],
+        "complications": [],
+        "differential_diagnoses": [
+          "Acute myelopathy like tuberculosis",
+          "Trauma",
+          "Tumor",
+          "Transverse myelitis",
+          "Epidural abscess",
+          "Spinal cord stroke",
+          "Guillain Barre Syndrome (GBS)",
+          "Hypokalemic periodic paralysis",
+          "Myopathy (eg polymyositis)",
+          "Myasthenia gravis",
+          "Snake bite",
+          "Acute onset peripheral neuropathy (due to toxin/drug)"
+        ],
+        "procedures": [
+          "Catheterize",
+          "Intubate",
+          "Plasma exchange",
+          "Ventilator support"
+        ],
+        "patient_advice": [
+          "Cause of acute paralysis established",
+          "Progression of weakness has stopped",
+          "Able to breathe on his own",
+          "If present care of tracheostomy taught to care giver",
+          "If not swallowing- Ryles tube in place and care giver has been taught feeding",
+          "Care of urinary catheter and constant turning taught to the patient",
+          "Caregiver trained for physiotherapy at home"
+        ]
+      }
+    }
+  ]
+}

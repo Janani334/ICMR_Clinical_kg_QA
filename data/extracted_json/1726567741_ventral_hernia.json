@@ -1,0 +1,122 @@
+{
+  "source_pdf": "1726567741_ventral_hernia.pdf",
+  "chunks": [
+    {
+      "pages": [
+        1
+      ],
+      "text": "\nKEEP A HIGH THRESHOLD FOR INVASIVE \n      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES\nStandard Treatment Workﬂow (STW)\nINCISIONAL/ VENTRAL HERNIA\nICD-10-K43.9\nSymptoms : \n1)  Swelling on anterior abdominal wall\n2) Cough impulse \n3) Reduces on lying down (especially during early phase)\n• Refer to higher centre \n• if defect size > 6 \ncms as it might \nneed component \nseparation\n• uncommon site, \neg subxiphoid, \nsuprapubic, large \nlateral hernias\n• loss of domain\n• Laparoscopic hernia \nrepair suitable for \n•  defect size <6 cms\n•  absence of skin \ncomplications\n  Parastomal hernia\nDEFECT SIZE\n< 2cm\n2-4 cm\n4-8 cm\nMore than 8 cm\nSubxiphoid hernias\nSuprapubic hernias\nIf stoma can be closed, then perform delayed repair,\nIn case of permanent stoma, a ‘Sugarbaker’ technique is generally advisable\nMesh should extend behind pubic bones in case of extraperitoneal repair. \nIPOM should be done after dividing peritoneum so that lower end of \nmesh is in retropubic space\nMesh overlap will extend below diaphragm in case of IPOM or \nextraperitoneal repairs\nComponent separation will be required. Can be anterior component \nseparation or posterior component separation, depending on available \nexpertise. Botox can be used as an adjunct in case of loss of domain\nIPOM plus, open sublay repair, pnlay repair\nIPOM, open sublay repair, onlay repair\nAnatomical repair, IPOM (Open Intraperitoneal onlay mesh)\nPROCEDURE\n• In general, ventral hernias should be repaired, as untreated hernias are at risk of life threatening complications. \n• Exceptions: untreated ascites especially with portal hypertension, severe comorbidities precluding safe surgery, large hernias where \nrepair may cause more morbidity such as bowel injury.\n• Small midline primary hernias less than 2cm diameter may be closed primarily (anatomical repair). Larger hernias and all incisional \nhernias should undergo mesh reinforcement\nMANAGEMENT\nCLINICAL EVALUATION\n1.  Swelling on anterior abdominal wall\n2. Cough impulse +\n3. Reduces on lying down \n4. Severe local pain or generalized colicky pain or fever: generally sign of complications\n• Colicky abdominal pain and irreducible hernia: intestinal obstruction. Immediate surgery for relief of obstruction. Hernia repair \nmay or may  not be done at same time \n• Local redness and severe pain with fever: strangulation. Immediate surgery is needed, and the hernia repair should be deferred \nfor a later date\n5. Rule out other diseases or complications on history, particularly related to respiratory system (as raised intra-abdominal pressure can \nworsen the respiratory condition)\n6. Features of swelling: Reducibility of hernia, size and number of defects\nCHOICE OF REPAIR\n1)\n2)\n3)\n4)\n5)\nRED FLAG SIGNS NEEDING REFERRAL TO HIGHER CENTRE\nPOST OP COMPLICATIONS\nSeroma\nInfection, including mesh infection\nLoss of domain\nNon availability of mesh, for hernias >2cm in size - to be checked\nRecurrence\nLarge hernias (>8-10cm), requiring component separation\nParastomal hernias\nComorbidities\nSkin necrosis\nMesh \nplacement: \nsublay manner \npreferred. Drains \nrecommended\nHistory of surgery at same site\nSevere local pain or generalized colicky pain\nNo\n• Primary Ventral hernia\n• Epigastric hernia\n• Umblical hernia\n• Paraumblical hernia\nYes\n• Incisional Hernia\nGenerally indicative of complications:\n• Obstruction\n• Incarceration\n• Strangulation\nSurgical emergency\nUSG/ CT scan\nto determine \naccurate number \nand size of defects\nInvestigate if:\ndoubtful diagnosis\nMesh \nhernioplasty\nDefect size > 2 cm\nDefect size < 2 cm\nMesh hernioplasty\nPrimary \nanatomical closure\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.\n©Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nJuly/ 2022",
+      "extraction": {
+        "disease_name": "Incisional/ Ventral Hernia",
+        "specialty": "Surgery",
+        "icd_codes": [
+          "K43.9"
+        ],
+        "symptoms": [
+          "Swelling on anterior abdominal wall",
+          "Cough impulse",
+          "Reduces on lying down",
+          "Severe local pain or generalized colicky pain",
+          "Fever"
+        ],
+        "signs": [
+          "Reducibility of hernia",
+          "Size and number of defects",
+          "Colicky abdominal pain and irreducible hernia",
+          "Local redness and severe pain with fever"
+        ],
+        "risk_factors": [
+          "History of surgery at same site"
+        ],
+        "investigations": [
+          {
+            "name": "USG",
+            "purpose": "to determine accurate number and size of defects",
+            "care_level": ""
+          },
+          {
+            "name": "CT scan",
+            "purpose": "to determine accurate number and size of defects",
+            "care_level": ""
+          }
+        ],
+        "drugs": [
+          {
+            "name": "Botox",
+            "dose": "",
+            "route": "",
+            "frequency": "",
+            "duration": "",
+            "indication": "loss of domain",
+            "population": "adult"
+          }
+        ],
+        "treatment_steps": [
+          {
+            "order": 1,
+            "action": "Clinical evaluation",
+            "care_level": ""
+          },
+          {
+            "order": 2,
+            "action": "Investigate if doubtful diagnosis",
+            "care_level": ""
+          },
+          {
+            "order": 3,
+            "action": "Primary anatomical closure for defect size < 2 cm",
+            "care_level": ""
+          },
+          {
+            "order": 4,
+            "action": "Mesh hernioplasty for defect size > 2 cm",
+            "care_level": ""
+          }
+        ],
+        "referral_criteria": [
+          "defect size > 6 cms",
+          "uncommon site, eg subxiphoid, suprapubic, large lateral hernias",
+          "loss of domain",
+          "Large hernias (>8-10cm), requiring component separation",
+          "Parastomal hernias",
+          "Comorbidities",
+          "Non availability of mesh, for hernias >2cm in size - to be checked"
+        ],
+        "red_flags": [
+          "Severe local pain or generalized colicky pain",
+          "Colicky abdominal pain and irreducible hernia",
+          "Local redness and severe pain with fever"
+        ],
+        "complications": [
+          "Obstruction",
+          "Incarceration",
+          "Strangulation",
+          "Seroma",
+          "Infection, including mesh infection",
+          "Loss of domain",
+          "Recurrence",
+          "Skin necrosis"
+        ],
+        "differential_diagnoses": [],
+        "procedures": [
+          "Laparoscopic hernia repair",
+          "Component separation",
+          "Anterior component separation",
+          "Posterior component separation",
+          "IPOM plus",
+          "Open sublay repair",
+          "Onlay repair",
+          "IPOM",
+          "Open Intraperitoneal onlay mesh",
+          "Anatomical repair",
+          "Mesh hernioplasty",
+          "Primary anatomical closure",
+          "Sugarbaker technique"
+        ],
+        "patient_advice": [
+          "Ventral hernias should generally be repaired, as untreated hernias are at risk of life threatening complications"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+
+===== PAGE 1 =====
+1
+1
+1
+1
+1
+Standard Treatment Workﬂow (STW) for the Management of
+RESPIRATORY FAILURE
+      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+HYPOXIA (SPO2 <90%)
+DIAGNOSIS
+OXYGEN
+BRONCHODILATORS
+DIURETICS
+ANTIBIOTICS
+STEROIDS
+LMWH
+REFERRAL
+No relief OR Need for mechanical ventilation OR life threatening features:
+Stabilize CAB, transfer to higher center 
+Start oxygen therapy at SpO2 < 90%
+Monitor SpO2 during oxygen therapy to titrate ﬂow rate: target SpO2 < 96% Oxygen delivery usign Nasal cannulae/ Simple 
+face mask/ Venturi mask/ Non re-breathing mask
+(Note: for patients with AECOPD, keep lower target SpO2 = 88-92%)
+Heart 
+failure
+SOS
+SOS
+SOS
+SOS
+SOS
+SOS
+SOS
+SOS
+Prophylactic, 
+if indicated
+Prophylactic, 
+if indicated
+Prophylactic, 
+if indicated
+Prophylactic, 
+if indicated
+Prophylactic, 
+if indicated
+Yes
+(IV 
+Furosemide 
+40 mg or 
+Torsemide 
+20 mg)
+Acute Severe 
+Asthma 
+If high suspicion 
+with low risk of 
+bleeding: UFH (if 
+thrombolysis 
+anticipated), OR 
+LMWH
+Pulmonary
+embolism
+AE COPD
+ARI
+Pneumonia 
+LRTI
+SABA ± SAMA 
+(Salbutamol ± 
+Ipratropium neb 
+q20 min X 1 hr 
+then prn)
+SABA + SAMA
+(Salbutamol neb 
+hourly + Ipratropi-
+um neb 4 hourly)
+SABA + 
+SAMA
+Yes
+(Methylpredniolone 
+IV 40 to 60 mg or 
+Prednisolone PO 
+60 mg)
+Yes
+(Methylprednisolone 
+IV 60 to 125 mg IV 
+q6-12 hourly)
+Severe CAP (ﬁO2 > 0.5 
+AND pH <7.3 OR lactate 
+>4 mmolL-1 OR CRP > 
+150 mgL-1): 
+Methylprednisolone IV 
+0.5 mg/kg q12h
+Yes
+Mild/Mod cases: 
+Amoxycillin PO/IV or 
+Ceftriaxone IV
+Severe Cases: 
+Amoxycillin IV or 
+Ceftriaxone IV
+Atypical pneumonia: 
+Azithromycin IV/PO or 
+Doxycycline IV/PO
+No risk factor 
+Pseudomonas: Ceftriaxone 
+or levoﬂoxacin or 
+moxiﬂoxacin
+Pseudomonas risk factor: 
+levoﬂoxacin or piperacillin 
+tazobactam or ceftazidime 
+or cefepime
+Inﬂuenza suspect: 
+Oseltamivir
+TREATMENT 
+ABBREVIATIONS
+• LRTI : Lower Respiratory Tract Infection
+• LMWH: Low Molecular Weight Heparin
+• SABA : Short Acting Beta Agonist
+• SAMA: Short Acting Muscarinic Antagonist
+• CAP: Community Acquired Pneumonia
+• UFH : Unfractionated Heparin
+AE OF COPD
+BRONCHIOLITIS
+ACUTE ASTHMA
+  SYMPTOMS 
+• Wheeze
+• Shortness of 
+Breath
+• Chest Tightness
+• Cough
+  SIGNS 
+• Tachypnea
+• Tachycardia
+• Fall in SPO2  
+• Use of Accessory 
+Muscle 
+  SYMPTOMS 
+• Worsening of 
+Dyspnea 
+• Increase in 
+Sputum 
+Production 
+• Increased Cough
+  SIGNS
+• Tachypnea
+• Hypoxemia 
+• Hypercarbia
+• Confusion
+• Drowsy 
+• Peripheral Edema
+  SYMPTOMS
+• Cough 
+• Shortness of 
+Breath
+• Wheezing
+  SIGNS
+• Cyanosis
+• Nasal Flares 
+• Tachypnea 
+• Paradoxical Breathing 
+(children)
+• Crackles and or Rattling 
+sounds in Lung
+  SIGNS
+• Tachycardia
+• Pulsus Alterans 
+• Weak Rapid Thready Pulse
+• Pink Frothy Sputum
+• Cyanosis 
+• Pallor
+• Distended Neck Veins 
+SYMPTOMS
+• Dyspnea or 
+  exertion or rest
+• Chest Pain
+• Wheezing
+• Fatigue 
+HEART FAILURE
+  SYMPTOMS
+• Cough with or 
+without Sputum
+• Chest Pain
+• Fever with Chills, 
+Fatigue, Malaise 
+  SIGNS
+• Tachypnea
+• Tachycardia
+• Crackles and Rhonchi 
+• Hypoxemia 
+• Pleuritic Chest Pain 
+PNEUMONIA/ LRTI
+  SYMPTOMS
+• Sudden Shortness 
+of Breath
+• Chest Pain
+• Calf Pain & or 
+Swelling
+• Hemoptysis 
+  SIGNS
+• Syncope 
+• Arrhythmia
+• Tachycardia
+PULMONARY EMBOLISM
+ICD 10 : J96.0
+---
+---
+---
+---
+---
+---
+AIRWAY DISEASE
+INVESTIGATIONS
+Chest Xray
+SYMPTOMS
+ Cough
+Shortness of 
+breath
+Wheezing
+Chest 
+tightness
+SIGNS
+  Tachycardia
+Restlessness 
+Anxiety 
+Confusion
+Seizure
+Cyanosis 
+Asterexis
+Arrhythmia  
+Look for underlying causes in hypercapnia, headache, bounding pulse, tremor/ﬂap, papilloedema, coma. 
+ABG, CRP, FBC, U&E
+Sputum culture, Blood culture (if febrile)
+Spirometry(COPD, Neuromuscular disease 
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+October/ 2019
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+stw.icmr.org.in

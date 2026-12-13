@@ -1,0 +1,219 @@
+
+===== PAGE 1 =====
+Standard Treatment Workﬂow (STW) for the Management of
+ASTHMA
+ICD-10-J45
+TRY AND RULE OUT
+•  Other obstructive airway 
+disorders – see Table 1 for 
+features that favour asthma 
+over COPD
+•  Other mimics – presence of 
+fever, constitutional symptoms, 
+purulent sputum, hemoptysis, 
+focal chest signs on physical 
+examination, foreign body 
+aspiration, abnormal chest 
+radiograph, etc.
+  Classic symptoms
+• Recurrent/episodic wheezing
+• Breathlessness
+• Cough and/or chest tightness 
+Supportive features
+•  History of atopy, family history of 
+asthma, presence of triggers, 
+presence of rhonchi on chest 
+auscultation
+•  No alternative explanation for 
+these symptoms
+GUIDING PRINCIPLES
+• Mainstay of pharmacotherapy: Inhaled drugs
+• Frequency of symptoms determine treatment initiation (see ﬁgure 1 for details)
+• Reassess at 3-4 weeks – good response : in favour of asthma diagnosis
+• Patient education for compliance, warning signs, triggers, inhaler technique, PEF 
+monitoring
+• Inhaler technique to be monitored
+• Follow-up at 4-12 weeks, assess diseases control by clinical parameters (see Table 2)
+• Step-up or step-down treatment as per level of asthma control (see ﬁgure 1)
+• Follow up three-monthly and modulate treatment as needed
+• Refer for further evaluation and management if asthma remains poorly controlled
+WHEN TO SUSPECT EXACERBATION
+• Suspect if acute symptomatic worsening , or reduction in 
+PEF to below 80% of personal best , while on continued 
+treatment
+• Take two additional puffs of the inhaler used if symptoms 
+persist, and repeat if needed
+• If no response after 24 hours, or symptomatic worsening, 
+or further reduction in PEF, contact physician
+• Physician to assess severity of exacerbation and manage 
+accordingly
+REFERENCES
+1. Agarwal R, et al. Guidelines for diagnosis and management of bronchial asthma: Joint ICS/NCCP(I) recommendations. Lung India 2015;32(Suppl 1):S3-S42.
+2. Global Initiative for Asthma (GINA). Global strategy for asthma management and prevention. 2018.
+3. National Institute for Health and Care Excellence (NICE). Asthma: diagnosis, monitoring and chronic asthma management. 2017.
+SEVERE ACUTE ASTHMA (PATIENT TO BE ADMITTED)
+• Inability to complete sentences, agitation, use of accessory muscles, respiratory 
+rate >30/min, heart rate >110/min, pulsus paradoxus >25 mm Hg, silent chest, 
+and/or room air sPo2 <92% 
+• Oxygen supplementation to maintain spO2 92-95%
+• Nebulized levosalbutamol/ipratropium (1.25 mg/0.5 mg) three doses at 20-minute 
+interval, then 4-6 hourly or as needed
+• Injection hydrocortisone 200 mg intravenously, then oral prednisolone 0.5 mg/kg 
+daily for ﬁve days 
+• Refer if no improvement
+• Discharge only when symptoms improve, wheezing absent or signiﬁcantly 
+reduced, heart rate <100 bpm, respiratory rate <30/min, room air sPo2 >94%
+• Schedule follow-up outpatient visit at one week
+LIFE-THREATENING EXACERBATION  
+Altered sensorium, orthopnea, cyanosis, 
+paradoxical breathing, hypotension, and/or 
+bradycardia (heart rate <60 bpm) – immediately 
+refer to higher centre with ICU facility
+APPROACH TO DIAGNOSIS
+•  Clinical assessment is the 
+mainstay
+•  Airway obstruction, and 
+bronchodilator 
+reversibility, on 
+spirometry (if available) 
+may support diagnosis
+•  Refer patients for further 
+work-up if diagnosis is in 
+doubt
+DISEASE EXACERBATION
+TABLE 2. LEVEL OF CURRENT ASTHMA CONTROL (OVER THE 
+PRECEDING FOUR WEEKS)
+Components
+Inadequately 
+controlled
+(any one)
+Adequately controlled 
+(all should be present)
+Daytime symptoms or 
+use of rescue 
+medication 
+More than twice a 
+week
+Twice or less in a 
+week
+Night-time 
+symptoms/ 
+awakening
+Any
+Any
+None
+None
+Limitation of 
+activities
+Pulmonary function 
+(if available)
+FEV1 <80% of 
+predicted or PEF 
+<80% of personal 
+best
+FEV1 >80% of 
+predicted or PEF 
+>80% of personal 
+best
+FEV1 Forced Expiratory Volume in ﬁrst second, PEF Peak Expiratory Flow
+TABLE 1. DIFFERENTIATING BETWEEN ASTHMA AND CHRONIC OBSTRUCTIVE 
+AIRWAY DISEASE (COPD)
+Course
+Wheeze
+Asthma 
+COPD
+Age of Onset
+Smoking, other 
+Nasal Symptoms, Atopy
+Triggers 
+More often in childhood or 
+early adulthood; variable
+Usually later in life (4th 
+or 5th decade)
+Episodic
+Progressive
+Uncommon
+Uncommon
+Common
+Common
+Rare
+Often
+Often Identiﬁed
+Prominent and almost 
+universal
+None
+May or may not be 
+present
+Family History 
+      KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+INITIATION AND MODULATION OF
+ASTHMA PHARMACOTHERAPY
+Regular 
+Symptoms 
+(<2 per week 
+but >2 per 
+month)
+Budesonide 
+(100µg) 2 puffs 
+BD plus  
+Levosabutamol 
+(50µg) 2 puffs 
+sos
+Regular 
+Symptoms (>2 
+per week) or 
+exacerbation 
+in past one 
+year
+Formoterol/ 
+Budesonide 
+(6/200µg) as a 
+single inhaler 
+2 puffs BD and 
+sos 
+Add tiotropium 
+(9µg) 2 puffs OD 
+and low dose 
+oral 
+methylxanthine
+Add low dose 
+oral 
+corticosteroids
+Refer
+Infrequent & 
+Intermittent 
+symptoms
+Levosalbutamol 
+(50ug)  
+OR
+Salbutamol 
+(100 ug), 
+2 puffs sos
+Good
+Control
+Poor
+Control
+Good
+Control
+Poor
+Control
+Good
+Control
+Poor
+Control
+Poor
+Control
+NON-SEVERE ACUTE ASTHMA
+• If none of the above features present – manage on outpatient basis
+• Continue additional inhaler doses as needed
+• Oral prednisolone 0.5 mg/kg daily for ﬁve days
+• Schedule follow-up outpatient visit at one week
+SYMPTOMS
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+October/ 2019
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are 
+based on expert opinions and available scientiﬁc evidence. There may be variations in the management of an individual patient based on his/her speciﬁc condition, as decided by the 
+treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+stw.icmr.org.in
