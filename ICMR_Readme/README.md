@@ -9,7 +9,8 @@ The system reads **161 official ICMR Standard Treatment Workflows (STWs)**, turn
  
 > **Note:** This is a learning project for clinical decision support. It is not a replacement for clinical judgement. Always verify with the full ICMR STW.
  
-![Architecture](docs/architecture.png)
+![Architecture](../architecture.png)
+
  
 ---
  
