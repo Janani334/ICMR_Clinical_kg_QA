@@ -12,6 +12,7 @@ The system reads **161 official ICMR Standard Treatment Workflows (STWs)**, turn
 
 ![System Architecture](../architecture.png)
  
+
 ---
  
 ## Key results
