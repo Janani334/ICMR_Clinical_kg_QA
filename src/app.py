@@ -39,14 +39,15 @@ BG = background_css()
 # (needs  [server] enableStaticServing = true  in .streamlit/config.toml)
 HAS_VIDEO = (Path(__file__).parent / "static" / "background.mp4").exists()
 if HAS_VIDEO:
-    BG = "#FFFFFF"   # white under the video acts as a soft veil
+    BG = "transparent"   # the white page behind the video acts as a soft veil
 VIDEO_CSS = """
 #bgvid {
     position: fixed; inset: 0; width: 100vw; height: 100vh;
     object-fit: cover; z-index: -1; opacity: .72; pointer-events: none;
 }
-[data-testid="stAppViewContainer"] { position: relative; z-index: 0; background: transparent; }
-[data-testid="stMain"], [data-testid="stMainBlockContainer"] { background: transparent; }
+html, body { background: #FFFFFF; }
+[data-testid="stAppViewContainer"], [data-testid="stMain"],
+[data-testid="stMainBlockContainer"] { background: transparent; }
 """ if HAS_VIDEO else ""
 
 # ---------------------------------------------------------------- styles (glass look)
@@ -62,10 +63,11 @@ st.markdown(
 
 /* sidebar: frosted glass */
 [data-testid="stSidebar"] {{ background: transparent; border-right: 1px solid rgba(255,255,255,.7); }}
-[data-testid="stSidebar"] > div:first-child {{
-    background: rgba(255,255,255,.42);
-    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+[data-testid="stSidebarContent"] {{
+    background: rgba(255,255,255,.72);
+    overflow-y: auto !important; overscroll-behavior: contain;
 }}
+[data-testid="stSidebar"] [data-testid="stMetricValue"] {{ font-size: 1.5rem !important; }}
 
 /* glass panels: form, bordered containers, expanders, status box */
 [data-testid="stForm"],
@@ -459,10 +461,9 @@ def render_answer(p, key):
 
 
 # ---------------------------------------------------------------- who is this / which chat
-uid = st.query_params.get("u")
-if not uid:
-    uid = uuid.uuid4().hex[:12]
-    st.query_params["u"] = uid
+# One shared history for everyone who opens the app (no login needed).
+# Optional private history: open the app with ?u=your-own-name in the address.
+uid = st.query_params.get("u") or "shared"
 
 if "chat_id" not in st.session_state:
     st.session_state.chat_id = st.query_params.get("c")
@@ -514,10 +515,10 @@ with st.sidebar:
 
     st.divider()
     with st.expander("Knowledge graph", icon=":material/hub:"):
-        c1, c2 = st.columns(2)
-        c1.metric("Nodes", f"{total_nodes:,}")
-        c2.metric("Relations", f"{rels:,}")
-        st.dataframe(rows, hide_index=True)
+        st.metric("Nodes", f"{total_nodes:,}")
+        st.metric("Relationships", f"{rels:,}")
+        st.markdown("\n".join(["| Node type | Count |", "|---|---:|"] +
+                               [f"| {r['type']} | {r['count']:,} |" for r in rows]))
     with st.expander("How it works", icon=":material/route:"):
         st.markdown(
             "1. **Understand**: Gemini maps the question to clinical terms and intent\n"
@@ -526,7 +527,7 @@ with st.sidebar:
             "4. **Ground**: Cypher pulls doses, steps, referral criteria and red flags\n"
             "5. **Answer**: every statement is cited to the STW page"
         )
-    st.caption("Your chats are saved to this browser link. Bookmark the page to come back to them.")
+    st.caption("Chats are saved automatically and stay here until you delete them.")
     st.caption("Source: 161 official ICMR Standard Treatment Workflows (DHR, MoHFW). "
                "For clinical decision support only.")
 
